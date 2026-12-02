@@ -1,128 +1,51 @@
 @import "tailwindcss";
 
 /*
- * NEXORA-Designsystem "Premium European Retail" - siehe docs/DESIGN.md.
- * Grundfarben: Deep Emerald #102B27, Modern Green #176B53, Warm Ivory #F6F5F0, Pure White #FFFFFF, Anthracite #202323
- * (Quelle: src/components/brand/palette.ts). Alle Tokens unten sind daraus abgeleitet.
- * Farben stehen als CSS-Variablen in drei Bloecken (hell, dunkel per System, dunkel per Umschalter).
- * Die Bloecke "dark" muessen identisch bleiben; src/lib/ui/tokens.test.ts und src/components/brand/palette.test.ts
- * pruefen das und die WCAG-AA-Kontraste.
+ * OMLIVO-Designsystem "Infinite Possibilities" - siehe docs/DESIGN.md.
+ * Verbindliche Grundfarben (Quelle: src/components/brand/palette.ts): Luxury Black #141414 (Hintergrund),
+ * Soft Anthracite #202020 (Karten), Deep Black #101010 (Navigation), Signature Gold #D4AF37 (Marke),
+ * Gold Highlight #F5D778, Warm Ivory #F5F2EB (Text), Silver Grey #A6A6A6 (Nebeninfo), Rahmen #343434.
+ * Standard ist die dunkle Markendarstellung. "Hell" (data-theme="light") und "System" bei heller
+ * Systemeinstellung nutzen die helle Variante. src/lib/ui/tokens.test.ts und src/components/brand/palette.test.ts
+ * pruefen die Bloecke und die WCAG-AA-Kontraste.
  */
 
-/* dark: greift bei data-theme="dark" oder bei dunkler Systemeinstellung ohne data-theme="light". */
+/* dark: alles ausser "Hell" - und "System" nur bei dunkler Systemeinstellung. */
 @custom-variant dark {
-  &:where([data-theme="dark"], [data-theme="dark"] *) {
+  &:where(
+    :root:not([data-theme="light"], [data-theme="system"]),
+    :root:not([data-theme="light"], [data-theme="system"]) *
+  ) {
     @slot;
   }
   @media (prefers-color-scheme: dark) {
-    &:where(
-      :root:not([data-theme="light"]),
-      :root:not([data-theme="light"]) *
-    ) {
+    &:where(:root[data-theme="system"], :root[data-theme="system"] *) {
       @slot;
     }
   }
 }
 
-/* tokens:light */
+/* tokens:dark */
 :root {
-  color-scheme: light;
-  --bg: #f6f5f0;
-  --surface: #ffffff;
-  --surface-muted: #eceae2;
-  --border: #e0ddd3;
-  --border-strong: #858a84;
-  --fg: #202323;
-  --fg-muted: #4c5250;
-  --fg-subtle: #5d6461;
-  --accent: #176b53;
-  --accent-hover: #11523f;
-  --accent-soft: #e2eee8;
-  --accent-fg: #ffffff;
-  --brand: #102b27;
-  --brand-fg: #f6f5f0;
-  --brand-muted: #b9cdc6;
-  --logo-mark: #102b27;
-  --logo-mark-fg: #f6f5f0;
-  --logo-accent: #5ccaa3;
-  --success: #1c6638;
-  --success-soft: #e4f2e9;
-  --warning: #7c5200;
-  --warning-soft: #faefd8;
-  --danger: #a8231c;
-  --danger-hover: #8a1c16;
-  --danger-soft: #fae8e6;
-  --danger-fg: #ffffff;
-  --info: #1c4c85;
-  --info-soft: #e5edf7;
-  --ring: #176b53;
-  --overlay: rgb(16 43 39 / 0.45);
-  --shadow-color: 16 43 39;
-  --shadow-strength: 1;
-}
-/* /tokens:light */
-
-@media (prefers-color-scheme: dark) {
-  /* tokens:dark-system */
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-    --bg: #0c1513;
-    --surface: #121e1b;
-    --surface-muted: #192825;
-    --border: #263834;
-    --border-strong: #667a74;
-    --fg: #f6f5f0;
-    --fg-muted: #bcc5c1;
-    --fg-subtle: #9ea9a4;
-    --accent: #5ccaa3;
-    --accent-hover: #7fd7b8;
-    --accent-soft: #123329;
-    --accent-fg: #0c1513;
-    --brand: #143a33;
-    --brand-fg: #f6f5f0;
-    --brand-muted: #b9cdc6;
-    --logo-mark: #176b53;
-    --logo-mark-fg: #ffffff;
-    --logo-accent: #a6e8cf;
-    --success: #6fd08f;
-    --success-soft: #12301d;
-    --warning: #f0c060;
-    --warning-soft: #33270b;
-    --danger: #ff8a80;
-    --danger-hover: #ffa49c;
-    --danger-soft: #3a1614;
-    --danger-fg: #1d0806;
-    --info: #8ab8f0;
-    --info-soft: #13263d;
-    --ring: #5ccaa3;
-    --overlay: rgb(0 0 0 / 0.6);
-    --shadow-color: 0 0 0;
-    --shadow-strength: 3;
-  }
-  /* /tokens:dark-system */
-}
-
-/* tokens:dark-toggle */
-:root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0c1513;
-  --surface: #121e1b;
-  --surface-muted: #192825;
-  --border: #263834;
-  --border-strong: #667a74;
-  --fg: #f6f5f0;
-  --fg-muted: #bcc5c1;
-  --fg-subtle: #9ea9a4;
-  --accent: #5ccaa3;
-  --accent-hover: #7fd7b8;
-  --accent-soft: #123329;
-  --accent-fg: #0c1513;
-  --brand: #143a33;
-  --brand-fg: #f6f5f0;
-  --brand-muted: #b9cdc6;
-  --logo-mark: #176b53;
-  --logo-mark-fg: #ffffff;
-  --logo-accent: #a6e8cf;
+  --bg: #141414;
+  --surface: #202020;
+  --surface-muted: #2a2a2a;
+  --border: #343434;
+  --border-strong: #707070;
+  --fg: #f5f2eb;
+  --fg-muted: #cfcac0;
+  --fg-subtle: #a6a6a6;
+  --accent: #d4af37;
+  --accent-hover: #f5d778;
+  --accent-soft: #2b2414;
+  --accent-fg: #141414;
+  --brand: #101010;
+  --brand-fg: #f5f2eb;
+  --brand-muted: #a6a6a6;
+  --logo-mark: #101010;
+  --logo-mark-fg: #f5f2eb;
+  --logo-accent: #d4af37;
   --success: #6fd08f;
   --success-soft: #12301d;
   --warning: #f0c060;
@@ -133,12 +56,99 @@
   --danger-fg: #1d0806;
   --info: #8ab8f0;
   --info-soft: #13263d;
-  --ring: #5ccaa3;
-  --overlay: rgb(0 0 0 / 0.6);
+  --ring: #d4af37;
+  --gold-hi: #f5d778;
+  --gold: #d4af37;
+  --gold-deep: #a8862a;
+  --overlay: rgb(0 0 0 / 0.66);
   --shadow-color: 0 0 0;
   --shadow-strength: 3;
 }
-/* /tokens:dark-toggle */
+/* /tokens:dark */
+
+/* tokens:light */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f7f4ec;
+  --surface: #ffffff;
+  --surface-muted: #efe9dc;
+  --border: #e5dfd1;
+  --border-strong: #8c8577;
+  --fg: #1d1b17;
+  --fg-muted: #514b42;
+  --fg-subtle: #625b50;
+  --accent: #7f5c12;
+  --accent-hover: #64480c;
+  --accent-soft: #f3ead6;
+  --accent-fg: #ffffff;
+  --brand: #101010;
+  --brand-fg: #f5f2eb;
+  --brand-muted: #c9c2b3;
+  --logo-mark: #101010;
+  --logo-mark-fg: #f5f2eb;
+  --logo-accent: #d4af37;
+  --success: #1c6638;
+  --success-soft: #e4f2e9;
+  --warning: #7c5200;
+  --warning-soft: #faefd8;
+  --danger: #a8231c;
+  --danger-hover: #8a1c16;
+  --danger-soft: #fae8e6;
+  --danger-fg: #ffffff;
+  --info: #1c4c85;
+  --info-soft: #e5edf7;
+  --ring: #7f5c12;
+  --gold-hi: #b58a22;
+  --gold: #8f6a14;
+  --gold-deep: #6e500c;
+  --overlay: rgb(16 16 16 / 0.45);
+  --shadow-color: 16 16 16;
+  --shadow-strength: 1;
+}
+/* /tokens:light */
+
+@media (prefers-color-scheme: light) {
+  /* tokens:light-system */
+  :root[data-theme="system"] {
+    color-scheme: light;
+    --bg: #f7f4ec;
+    --surface: #ffffff;
+    --surface-muted: #efe9dc;
+    --border: #e5dfd1;
+    --border-strong: #8c8577;
+    --fg: #1d1b17;
+    --fg-muted: #514b42;
+    --fg-subtle: #625b50;
+    --accent: #7f5c12;
+    --accent-hover: #64480c;
+    --accent-soft: #f3ead6;
+    --accent-fg: #ffffff;
+    --brand: #101010;
+    --brand-fg: #f5f2eb;
+    --brand-muted: #c9c2b3;
+    --logo-mark: #101010;
+    --logo-mark-fg: #f5f2eb;
+    --logo-accent: #d4af37;
+    --success: #1c6638;
+    --success-soft: #e4f2e9;
+    --warning: #7c5200;
+    --warning-soft: #faefd8;
+    --danger: #a8231c;
+    --danger-hover: #8a1c16;
+    --danger-soft: #fae8e6;
+    --danger-fg: #ffffff;
+    --info: #1c4c85;
+    --info-soft: #e5edf7;
+    --ring: #7f5c12;
+    --gold-hi: #b58a22;
+    --gold: #8f6a14;
+    --gold-deep: #6e500c;
+    --overlay: rgb(16 16 16 / 0.45);
+    --shadow-color: 16 16 16;
+    --shadow-strength: 1;
+  }
+  /* /tokens:light-system */
+}
 
 /* Farb-Utilities: bg-background, text-foreground, border-border, bg-accent, bg-brand, text-danger ... */
 @theme inline {
@@ -154,7 +164,7 @@
   --color-accent-hover: var(--accent-hover);
   --color-accent-soft: var(--accent-soft);
   --color-accent-foreground: var(--accent-fg);
-  /* Markenflaeche Deep Emerald (Baender, Hero, Logo-Hintergrund) mit Ivory-Schrift */
+  /* Markenflaeche Deep Black (Navigation, Baender) mit Ivory-Schrift */
   --color-brand: var(--brand);
   --color-brand-foreground: var(--brand-fg);
   --color-brand-muted: var(--brand-muted);
@@ -169,6 +179,8 @@
   --color-info: var(--info);
   --color-info-soft: var(--info-soft);
   --color-ring: var(--ring);
+  --color-gold: var(--gold);
+  --color-gold-hi: var(--gold-hi);
   --color-overlay: var(--overlay);
 
   --shadow-xs: 0 1px 2px
@@ -188,22 +200,24 @@
 }
 
 @theme {
-  /* Typografie: nur Systemschriften - keine externen Font-Anfragen (DSGVO), keine Ladezeit. */
+  /* Typografie: Manrope (Text) und Space Grotesk (Ueberschriften, Marke), lokal aus @fontsource-variable
+     eingebunden (OFL-1.1) - keine Anfragen an fremde Server (DSGVO). Systemschriften als Rueckfall. */
   --font-sans:
-    ui-sans-serif, system-ui, -apple-system, "Segoe UI Variable Text",
-    "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif,
-    "Apple Color Emoji", "Segoe UI Emoji";
+    "Manrope Variable", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI Variable Text", "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   --font-display:
-    "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua",
-    "Noto Serif", Georgia, "Times New Roman", serif;
+    "Space Grotesk Variable", "Manrope Variable", ui-sans-serif, system-ui,
+    "Segoe UI", Roboto, Arial, sans-serif;
   --font-mono:
     ui-monospace, "SF Mono", "Cascadia Mono", "Segoe UI Mono", Menlo, Consolas,
     "Liberation Mono", monospace;
 
-  --tracking-display: -0.022em;
+  --tracking-display: -0.025em;
   --tracking-eyebrow: 0.14em;
-  /* Laufweite fuer Markenschriftzuege in Text (E-Mail, Fallback) */
-  --tracking-brand: 0.28em;
+  /* Laufweite fuer den Schriftzug OMLIVO (breit gesetzt) und den Slogan (fein, weit gesperrt). */
+  --tracking-brand: 0.34em;
+  --tracking-slogan: 0.42em;
 
   /* Radien */
   --radius-xs: 0.25rem;
@@ -291,6 +305,8 @@
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
     scroll-padding-top: 5rem;
+    /* Sanftes Scrollen zu Ankern (bei reduzierter Bewegung abgeschaltet, siehe unten). */
+    scroll-behavior: smooth;
   }
 
   body {
@@ -365,45 +381,131 @@
 }
 
 /*
- * Logo-Plakette: dunkle, leicht gewoelbte Platte mit Goldkante, auf der das goldene Logo "aufliegt".
- * Innenlicht oben, Innenschatten unten, gestaffelter Schlagschatten nach aussen = plastische Wirkung.
- * Gleich im Hell- und Dunkelmodus (das Logo ist fuer dunklen Grund gestaltet).
+ * Markenbuehne: Bereiche, die in jeder Darstellung schwarz-gold bleiben (Hero, Ladebildschirm). Setzt die
+ * Farbtokens innerhalb des Bereichs auf die dunkle OMLIVO-Palette (Werte wie tokens:dark).
  */
-@utility logo-plaque {
-  background: radial-gradient(
-    130% 160% at 28% -10%,
-    #3a352d 0%,
-    #17150f 42%,
-    #080807 100%
+@utility brand-stage {
+  color-scheme: dark;
+  --bg: #141414;
+  --surface: #202020;
+  --surface-muted: #2a2a2a;
+  --border: #343434;
+  --border-strong: #707070;
+  --fg: #f5f2eb;
+  --fg-muted: #cfcac0;
+  --fg-subtle: #a6a6a6;
+  --accent: #d4af37;
+  --accent-hover: #f5d778;
+  --accent-soft: #2b2414;
+  --accent-fg: #141414;
+  --ring: #d4af37;
+  --gold-hi: #f5d778;
+  --gold: #d4af37;
+  --gold-deep: #a8862a;
+  --shadow-color: 0 0 0;
+  background-color: #101010;
+  color: var(--fg);
+}
+
+/*
+ * Metallisches Gold fuer Schriftzug, Monogramm und einzelne Hervorhebungen: ein kurzer, ruhiger Verlauf
+ * (Highlight -> Signature Gold -> tiefes Gold) wie auf dem Logo - kein Leuchten.
+ */
+@utility text-gold {
+  background-image: linear-gradient(
+    180deg,
+    var(--gold-hi) 0%,
+    var(--gold) 58%,
+    var(--gold-deep) 100%
   );
-  border: 1px solid rgb(212 168 78 / 0.4);
-  box-shadow:
-    inset 0 1px 0 rgb(255 236 190 / 0.24),
-    inset 0 -2px 3px rgb(0 0 0 / 0.55),
-    0 1px 1px rgb(0 0 0 / 0.22),
-    0 4px 8px -2px rgb(0 0 0 / 0.3),
-    0 14px 26px -12px rgb(0 0 0 / 0.5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Relief: feiner Schatten, damit Gold plastisch auf der Flaeche "aufliegt". */
+@utility logo-relief {
+  filter: drop-shadow(0 1px 0 rgb(var(--shadow-color) / 0.35))
+    drop-shadow(0 3px 6px rgb(var(--shadow-color) / 0.25));
   transition:
     transform 200ms ease,
-    box-shadow 200ms ease;
+    filter 200ms ease;
 }
 
-/* Relief des Logos auf der Plakette (Kante unten, kurzer Schatten). */
-@utility logo-relief {
-  filter: drop-shadow(0 1px 0 rgb(0 0 0 / 0.7))
-    drop-shadow(0 2px 2px rgb(0 0 0 / 0.45));
-}
-
-/* Leichtes Anheben der Plakette, wenn der Logo-Link fokussiert oder ueberfahren wird. */
-a:hover .logo-plaque,
-a:focus-visible .logo-plaque {
+/* Leichtes Anheben des Logos, wenn der Logo-Link fokussiert oder ueberfahren wird. */
+a:hover .logo-relief,
+a:focus-visible .logo-relief {
   transform: translateY(-1px);
-  box-shadow:
-    inset 0 1px 0 rgb(255 236 190 / 0.3),
-    inset 0 -2px 3px rgb(0 0 0 / 0.55),
-    0 2px 2px rgb(0 0 0 / 0.22),
-    0 8px 14px -4px rgb(0 0 0 / 0.32),
-    0 20px 32px -14px rgb(0 0 0 / 0.55);
+}
+
+/*
+ * Dezente goldene Lichtreflexion: ein schmaler heller Streifen zieht beim Ueberfahren einmal ueber die
+ * Flaeche (goldene Buttons). Ohne Hover und bei reduzierter Bewegung unsichtbar.
+ */
+@utility gold-sheen {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+      110deg,
+      transparent 30%,
+      rgb(255 247 214 / 0.38) 48%,
+      transparent 66%
+    );
+    transform: translateX(-120%);
+    transition: transform 700ms var(--ease-out-soft);
+    pointer-events: none;
+  }
+  &:hover::after,
+  &:focus-visible::after {
+    transform: translateX(120%);
+  }
+}
+
+/* Ladebildschirm (src/components/brand/splash.tsx): kurz sichtbar, dann sanft ausgeblendet. */
+.brand-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  animation: brand-splash-out 500ms var(--ease-in-out-soft) 900ms both;
+}
+.brand-splash-line {
+  display: block;
+  height: 1px;
+  width: 10rem;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  transform-origin: center;
+  animation: brand-splash-line 900ms var(--ease-out-soft) both;
+}
+@keyframes brand-splash-out {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes brand-splash-line {
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .brand-splash {
+    display: none;
+  }
 }
 
 /* Bewegung reduzieren, wenn das System es verlangt. */

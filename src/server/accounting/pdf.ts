@@ -8,6 +8,7 @@ import { formatMoney, formatRate, roundHalfUp } from "@/lib/money";
 import { DomainError, type AccountingModule } from "@/server/contracts";
 import { formatIsoDate, parseInput, romeDate, sellerSnapshotSchema, uuidSchema } from "./shared";
 import { PDF_LABELS, documentLocale } from "./texts";
+import { BRAND_NAME, BRAND_TAGLINE, isBrandName } from "@/components/brand/geometry";
 
 const PAGE_WIDTH = 595.28;
 const PAGE_HEIGHT = 841.89;
@@ -20,6 +21,8 @@ const BLACK = rgb(0.1, 0.1, 0.1);
 const GREY = rgb(0.42, 0.42, 0.42);
 const RULE = rgb(0.78, 0.78, 0.78);
 const BAND = rgb(0.94, 0.94, 0.94);
+/** Signature Gold #D4AF37 (Markenkopf). */
+const GOLD = rgb(0.831, 0.686, 0.216);
 
 /** Ersatz fuer Zeichen, die Helvetica (WinAnsi) nicht darstellen kann. */
 const PDF_REPLACEMENTS: Record<string, string> = {
@@ -201,6 +204,21 @@ export const renderInvoicePdf: AccountingModule["renderInvoicePdf"] = async (inv
   doc.setAuthor(c.safe(seller.legalName || seller.shopName));
   doc.setCreationDate(invoice.issuedAt);
   doc.setModificationDate(invoice.issuedAt);
+
+  /* ---------------- Markenkopf (nur fuer die Marke OMLIVO; rein gestalterisch) ---------------- */
+  if (isBrandName(seller.shopName)) {
+    const spaced = (text: string, x: number, y: number, size: number, tracking: number, bold: boolean, color = BLACK) => {
+      let cursor = x;
+      for (const char of text) {
+        c.text(char, cursor, y, size, { bold, color });
+        cursor += c.width(char, size, bold) + tracking;
+      }
+    };
+    spaced(BRAND_NAME, MARGIN, c.y - 16, 20, 7, true, GOLD);
+    spaced(BRAND_TAGLINE, MARGIN + 1, c.y - 30, 6.5, 2.6, false, GREY);
+    c.page.drawLine({ start: { x: MARGIN, y: c.y - 40 }, end: { x: RIGHT, y: c.y - 40 }, thickness: 0.6, color: GOLD });
+    c.y -= 62;
+  }
 
   /* ---------------- Kopf: Verkaeufer links, Dokumentdaten rechts ---------------- */
   const top = c.y;

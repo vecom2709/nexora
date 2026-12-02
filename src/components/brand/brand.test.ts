@@ -4,7 +4,7 @@ import { createElement as h } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { installTsxLoader, loadModule } from "@/lib/ui/test-loader";
-import { BRAND_TAGLINE, isNexoraName } from "./geometry";
+import { BRAND_NAME, BRAND_TAGLINE, isBrandName } from "./geometry";
 
 const root = process.cwd();
 const read = (...parts: string[]) => readFileSync(path.join(root, ...parts));
@@ -26,6 +26,23 @@ function pngHeader(file: Buffer): {
   };
 }
 
+describe("Marke", () => {
+  it("erkennt den Markennamen", () => {
+    expect(isBrandName("OMLIVO")).toBe(true);
+    expect(isBrandName("  Omlivo – Infinite Possibilities ")).toBe(true);
+    expect(isBrandName("omlivo shop")).toBe(true);
+    expect(isBrandName("Omlivos")).toBe(false);
+    expect(isBrandName("NEXORA")).toBe(false);
+    expect(isBrandName("")).toBe(false);
+    expect(isBrandName(null)).toBe(false);
+  });
+
+  it("Name und englischer Slogan sind in allen Sprachen gleich", () => {
+    expect(BRAND_NAME).toBe("OMLIVO");
+    expect(BRAND_TAGLINE).toBe("INFINITE POSSIBILITIES");
+  });
+});
+
 /** Breite, Hoehe und Alpha-Kennung einer erweiterten WebP-Datei (VP8X). */
 function webpHeader(file: Buffer): {
   width: number;
@@ -36,53 +53,42 @@ function webpHeader(file: Buffer): {
   expect(file.subarray(8, 12).toString("ascii")).toBe("WEBP");
   expect(file.subarray(12, 16).toString("ascii")).toBe("VP8X");
   const flags = file[20] ?? 0;
-  const width = 1 + file.readUIntLE(24, 3);
-  const height = 1 + file.readUIntLE(27, 3);
-  return { width, height, alpha: (flags & 0x10) !== 0 };
+  return {
+    width: 1 + file.readUIntLE(24, 3),
+    height: 1 + file.readUIntLE(27, 3),
+    alpha: (flags & 0x10) !== 0,
+  };
 }
 
-describe("Marke", () => {
-  it("erkennt den Markennamen", () => {
-    expect(isNexoraName("NEXORA")).toBe(true);
-    expect(isNexoraName("  Nexora – Beyond Tomorrow ")).toBe(true);
-    expect(isNexoraName("nexora shop")).toBe(true);
-    expect(isNexoraName("Nexorama")).toBe(false);
-    expect(isNexoraName("Mein Laden")).toBe(false);
-    expect(isNexoraName("")).toBe(false);
-    expect(isNexoraName(null)).toBe(false);
-  });
-
-  it("verwendet den Markenzusatz aus dem Firmenlogo", () => {
-    expect(BRAND_TAGLINE).toBe("Beyond Tomorrow");
-  });
-});
-
-describe("Logo-Dateien", () => {
+describe("Logo-Dateien (originales OMLIVO-Logo, freigestellt)", () => {
   it.each([
-    ["nexora-mark.webp", 213, 128],
-    ["nexora-wordmark.webp", 505, 48],
-    ["nexora-logo.webp", 720, 433],
+    ["omlivo-mark.webp", 197, 192],
+    ["omlivo-wordmark.webp", 411, 64],
+    ["omlivo-slogan.webp", 556, 24],
+    ["omlivo-logo.webp", 720, 725],
   ])(
     "public/brand/%s ist ein freigestelltes WebP in %ix%i (entspricht logo.tsx)",
     (file, width, height) => {
-      const info = webpHeader(read("public", "brand", file));
-      expect(info).toEqual({ width, height, alpha: true });
-      // Leerraum vereinheitlichen, damit Zeilenumbrueche des Formatierers keine Rolle spielen.
+      expect(webpHeader(read("public", "brand", file))).toEqual({
+        width,
+        height,
+        alpha: true,
+      });
       const source = read("src", "components", "brand", "logo.tsx")
         .toString("utf8")
         .replace(/\s+/g, " ");
       expect(source).toMatch(
         new RegExp(
-          `"/brand/${file.replace(".", "\\.")}", width: ${width}, height: ${height},? \\}`,
+          `"/brand/${file.replace(".", "\.")}", width: ${width}, height: ${height},? \}`,
         ),
       );
     },
   );
 
-  it("die Originalvorlage und das Erzeugungsskript liegen im Projekt", () => {
+  it("Originalvorlage und Erzeugungsskript liegen im Projekt", () => {
     expect(
       existsSync(
-        path.join(root, "assets", "brand", "nexora-logo-original.jpg"),
+        path.join(root, "assets", "brand", "omlivo-logo-original.jpg"),
       ),
     ).toBe(true);
     expect(
@@ -110,7 +116,10 @@ describe("Icon-Dateien", () => {
     expect(ico.readUInt16LE(4)).toBeGreaterThanOrEqual(2);
   });
 
-  it("die alten SVG-Icons sind entfernt (sonst gewinnen sie gegenueber den PNG-Icons)", () => {
+  it("keine SVG-Icons und keine alten NEXORA-Logodateien (sonst gewinnen sie bzw. tauchen wieder auf)", () => {
+    expect(
+      existsSync(path.join(root, "public", "brand", "nexora-logo.webp")),
+    ).toBe(false);
     expect(existsSync(path.join(root, "src", "app", "icon.svg"))).toBe(false);
     expect(existsSync(path.join(root, "public", "favicon.svg"))).toBe(false);
   });
@@ -120,51 +129,46 @@ const canLoad = installTsxLoader();
 const describeRender = canLoad ? describe : describe.skip;
 
 describeRender("Logo-Komponenten", () => {
-  const { BrandLogo, NexoraMark } = canLoad
+  const { BrandLogo, OmlivoMark } = canLoad
     ? loadModule<typeof import("./logo")>("src/components/brand/logo.tsx")
     : ({} as typeof import("./logo"));
 
-  it("zeigt fuer NEXORA Zeichen und Schriftzug auf der Plakette und behaelt den Namen als Text", () => {
+  it("zeigt fuer OMLIVO Zeichen und Schriftzug als dekorative Bilder, der Name bleibt einmal lesbar", () => {
     const html = renderToStaticMarkup(
-      h(BrandLogo, { name: "NEXORA", tagline: "Verwaltung" }),
+      h(BrandLogo, { name: "OMLIVO", tagline: "Verwaltung" }),
     );
-    expect(html).toContain("logo-plaque");
-    expect(html).toContain("/brand/nexora-mark.webp");
-    expect(html).toContain("/brand/nexora-wordmark.webp");
-    expect(html).toContain('<span class="sr-only">NEXORA</span>');
+    expect(html).toContain("/brand/omlivo-mark.webp");
+    expect(html).toContain("/brand/omlivo-wordmark.webp");
+    expect(html).toContain('alt=""');
+    expect(html).toContain('<span class="sr-only">OMLIVO</span>');
     expect(html).toContain("Verwaltung");
-  });
-
-  it("zeigt bei anderem Shopnamen den Namen als Text statt des Schriftzugs (ohne doppelte Ansage)", () => {
-    const html = renderToStaticMarkup(h(BrandLogo, { name: "Bottega Rossi" }));
-    expect(html).toContain("Bottega Rossi");
-    expect(html).not.toContain("nexora-wordmark");
-    expect(html).not.toContain("sr-only");
   });
 
   it("die volle Variante zeigt das ganze Logo", () => {
     const html = renderToStaticMarkup(
-      h(BrandLogo, { name: "NEXORA", variant: "full" }),
+      h(BrandLogo, { name: "OMLIVO", variant: "full" }),
     );
-    expect(html).toContain("/brand/nexora-logo.webp");
-    expect(html).toContain('<span class="sr-only">NEXORA</span>');
+    expect(html).toContain("/brand/omlivo-logo.webp");
+    expect(html).not.toContain("omlivo-wordmark");
+    expect(html).toContain('<span class="sr-only">OMLIVO</span>');
   });
 
-  it("Grafiken ohne Titel sind dekorativ, mit Titel benannt", () => {
-    const plain = renderToStaticMarkup(h(NexoraMark, {}));
-    expect(plain).toContain('alt=""');
-    expect(plain).toContain('aria-hidden="true"');
-    const titled = renderToStaticMarkup(h(NexoraMark, { title: "NEXORA" }));
-    expect(titled).toContain('alt="NEXORA"');
-    expect(titled).not.toContain("aria-hidden");
+  it("zeigt bei anderem Shopnamen den Namen als Text (ohne doppelte Ansage, ohne Logo)", () => {
+    const html = renderToStaticMarkup(h(BrandLogo, { name: "Bottega Rossi" }));
+    expect(html).toContain("Bottega Rossi");
+    expect(html).not.toContain("/brand/");
+    expect(html).not.toContain("sr-only");
   });
 
-  it("nur Zeichen: Name bleibt fuer Screenreader", () => {
+  it("nur Zeichen: Name bleibt fuer Screenreader; Grafik mit Titel ist benannt", () => {
     const html = renderToStaticMarkup(
-      h(BrandLogo, { name: "NEXORA", markOnly: true }),
+      h(BrandLogo, { name: "OMLIVO", markOnly: true }),
     );
-    expect(html).toContain("nexora-mark");
-    expect(html).not.toContain("nexora-wordmark");
-    expect(html).toContain('<span class="sr-only">NEXORA</span>');
+    expect(html).toContain("omlivo-mark");
+    expect(html).not.toContain("omlivo-wordmark");
+    expect(html).toContain('<span class="sr-only">OMLIVO</span>');
+    const titled = renderToStaticMarkup(h(OmlivoMark, { title: "OMLIVO" }));
+    expect(titled).toContain('alt="OMLIVO"');
+    expect(titled).not.toContain("aria-hidden");
   });
 });

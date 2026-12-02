@@ -8,7 +8,7 @@ import { adminErrorMessage, errorMessageKey, KNOWN_ERROR_CODES } from "./errors"
 import { pageCountOf, paginationRange } from "./pagination";
 import { ADMIN_ROUTES, robotsDisallowedPaths, SHOP_ROUTES } from "./routes";
 import { shopOrderStatusKey, STATUS_META, statusMeta } from "./status";
-import { nextTheme, themeAttribute } from "./theme";
+import { DEFAULT_THEME, nextTheme, themeAttribute } from "./theme";
 import { ADMIN_NAV_SECTIONS, isActiveAdminPath } from "@/components/admin/shell/nav-items";
 
 describe("cn", () => {
@@ -160,18 +160,20 @@ describe("Fehlercodes", () => {
 });
 
 describe("Darstellung", () => {
-  it("akzeptiert nur gueltige Cookie-Werte", () => {
+  it("akzeptiert nur gueltige Cookie-Werte; Standard ist die dunkle Markendarstellung", () => {
     expect(themeAttribute("dark")).toBe("dark");
     expect(themeAttribute("light")).toBe("light");
-    expect(themeAttribute("pink")).toBeUndefined();
-    expect(themeAttribute('dark" onload="x')).toBeUndefined();
-    expect(themeAttribute(undefined)).toBeUndefined();
+    expect(themeAttribute("system")).toBe("system");
+    expect(themeAttribute("pink")).toBe("dark");
+    expect(themeAttribute('dark" onload="x')).toBe("dark");
+    expect(themeAttribute(undefined)).toBe("dark");
+    expect(DEFAULT_THEME).toBe("dark");
   });
 
-  it("schaltet System -> Hell -> Dunkel -> System", () => {
-    expect(nextTheme("system")).toBe("light");
-    expect(nextTheme("light")).toBe("dark");
-    expect(nextTheme("dark")).toBe("system");
+  it("schaltet Dunkel -> Hell -> System -> Dunkel", () => {
+    expect(nextTheme("dark")).toBe("light");
+    expect(nextTheme("light")).toBe("system");
+    expect(nextTheme("system")).toBe("dark");
   });
 });
 

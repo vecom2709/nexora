@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { BRAND_COLORS, EMAIL_COLORS_DARK } from "@/components/brand/palette";
+import { EMAIL_COLORS, EMAIL_COLORS_DARK } from "@/components/brand/palette";
 import { renderHtml, renderText, type Block, type LayoutInfo } from "./layout";
 
-const info: LayoutInfo = { locale: "it", shopName: "NEXORA", preheader: "Ordine confermato", footerLines: ["NEXORA S.r.l.", "P. IVA 00000000000"] };
+const info: LayoutInfo = { locale: "it", shopName: "OMLIVO", preheader: "Ordine confermato", footerLines: ["OMLIVO S.r.l.", "P. IVA 00000000000"] };
 
 const blocks: Block[] = [
   { kind: "heading", text: "Grazie per il tuo ordine" },
@@ -13,7 +13,7 @@ const blocks: Block[] = [
   { kind: "pre", text: "stack" },
 ];
 
-describe("E-Mail-Layout NEXORA", () => {
+describe("E-Mail-Layout OMLIVO", () => {
   const html = renderHtml(blocks, info);
 
   it("ist tabellenbasiert mit Inline-Styles und ohne Skripte, Bilder oder externe Ressourcen", () => {
@@ -25,11 +25,11 @@ describe("E-Mail-Layout NEXORA", () => {
   });
 
   it("verwendet die Markenfarben im hellen Grundentwurf", () => {
-    expect(html).toContain(`background:${BRAND_COLORS.warmIvory}`);
-    expect(html).toContain(`background:${BRAND_COLORS.pureWhite}`);
-    expect(html).toContain(`color:${BRAND_COLORS.anthracite}`);
-    expect(html).toContain(`background:${BRAND_COLORS.modernGreen}`);
-    expect(html).toContain(`background:${BRAND_COLORS.deepEmerald}`);
+    expect(html).toContain(`background:${EMAIL_COLORS.page}`);
+    expect(html).toContain(`background:${EMAIL_COLORS.card}`);
+    expect(html).toContain(`color:${EMAIL_COLORS.text}`);
+    expect(html).toContain(`background:${EMAIL_COLORS.accent}`);
+    expect(html).toContain(`background:${EMAIL_COLORS.brand}`);
   });
 
   it("ist dunkelmodus-tauglich (color-scheme, Medienabfrage, Outlook-Selektor)", () => {
@@ -43,10 +43,10 @@ describe("E-Mail-Layout NEXORA", () => {
     expect(html).toMatch(/class="nx-mark"/);
   });
 
-  it("zeigt den Markenkopf mit Initiale und Schriftzug, ohne gefaelschte Logos oder Siegel", () => {
-    expect(html).toContain(">N</td>");
-    expect(html).toContain("letter-spacing:.28em;");
-    expect(html).toContain(">NEXORA</td>");
+  it("zeigt den Markenkopf mit goldenem Schriftzug und Slogan, ohne gefaelschte Logos oder Siegel", () => {
+    expect(html).toContain("letter-spacing:.34em;");
+    expect(html).toContain(`color:${EMAIL_COLORS.brandText};">OMLIVO</div>`);
+    expect(html).toContain(">INFINITE POSSIBILITIES</div>");
     expect(html).not.toMatch(/siegel|trusted|zertifi|certific/i);
   });
 
@@ -54,7 +54,7 @@ describe("E-Mail-Layout NEXORA", () => {
     const other = renderHtml(blocks, { ...info, shopName: "Bottega <Rossi>" });
     expect(other).toContain(">B</td>");
     expect(other).toContain("Bottega &lt;Rossi&gt;");
-    expect(other).not.toContain(">NEXORA</td>");
+    expect(other).not.toContain(">OMLIVO</div>");
   });
 
   it("escaped alle Inhalte", () => {
@@ -66,6 +66,6 @@ describe("E-Mail-Layout NEXORA", () => {
   it("Textfassung bleibt unveraendert schlicht", () => {
     const text = renderText(blocks, info);
     expect(text).toContain("Vedi ordine:\nhttps://example.test/it/account");
-    expect(text.endsWith("-- \nNEXORA S.r.l.\nP. IVA 00000000000\n")).toBe(true);
+    expect(text.endsWith("-- \nOMLIVO S.r.l.\nP. IVA 00000000000\n")).toBe(true);
   });
 });

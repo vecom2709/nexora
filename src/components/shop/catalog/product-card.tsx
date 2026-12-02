@@ -35,7 +35,7 @@ export function ProductCard({ product, headingLevel = "h3", priority = false }: 
   const reduced = showsReduction(product.fromPriceCents, product.compareAtCents);
 
   return (
-    <ProductTile muted={!product.available}>
+    <ProductTile framed muted={!product.available}>
       <ProductTileMedia emptyLabel={t("card.noImage")}>
         {product.imageUrl ? (
           <Image
@@ -61,7 +61,7 @@ export function ProductCard({ product, headingLevel = "h3", priority = false }: 
             {product.name}
           </Link>
         </ProductTileTitle>
-        <OmnibusPrice cents={product.fromPriceCents} compareAtCents={product.compareAtCents} className="mt-0.5" />
+        <OmnibusPrice cents={product.fromPriceCents} compareAtCents={product.compareAtCents} className="mt-1 font-display text-lg tracking-tight" />
       </ProductTileBody>
     </ProductTile>
   );

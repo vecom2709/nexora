@@ -27,7 +27,7 @@ const headerButton =
   "inline-flex h-10 items-center gap-2 rounded-md px-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground";
 
 /**
- * Rahmen der Verwaltung im NEXORA-Stil: Seitenleiste mit Logo und rollenabhaengiger Navigation, Kopfzeile mit
+ * Rahmen der Verwaltung im OMLIVO-Stil: Seitenleiste mit Logo und rollenabhaengiger Navigation, Kopfzeile mit
  * Sprachumschalter (DE/IT), Hell/Dunkel-Umschalter, Benutzer und Abmelden. Texte aus dem Admin-Namensraum "nav"
  * in der Verwaltungssprache des Kontos. Zeigt je Rolle nur Bereiche, deren Berechtigung sie hat.
  */

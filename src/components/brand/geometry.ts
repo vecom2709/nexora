@@ -1,16 +1,19 @@
 /**
- * Markenangaben des NEXORA-Logos (rein, ohne React). Die Grafiken selbst liegen in public/brand/ (siehe logo.tsx).
+ * Markenangaben von OMLIVO (rein, ohne React - auch fuer E-Mails, Rechnungen und Tests).
  */
 
-/** Markenzusatz (in allen Sprachen gleich, Teil der Marke - keine Uebersetzung). */
-export const BRAND_TAGLINE = "Beyond Tomorrow";
+/** Markenname (in allen Sprachen gleich). */
+export const BRAND_NAME = "OMLIVO";
+
+/** Slogan (in allen Sprachen gleich, englisch, Teil der Marke - keine Uebersetzung). */
+export const BRAND_TAGLINE = "INFINITE POSSIBILITIES";
 
 /**
- * true, wenn der konfigurierte Shopname die Marke NEXORA ist (z. B. "NEXORA", "Nexora – Smart Shopping").
- * Nur dann zeigt das Logo den goldenen Schriftzug; sonst steht der Shopname als Text neben dem Zeichen.
+ * true, wenn der konfigurierte Shopname die Marke OMLIVO ist (z. B. "OMLIVO", "Omlivo – Infinite Possibilities").
+ * Nur dann erscheint der Markenschriftzug mit Slogan; sonst steht der Shopname als Text.
  */
-export function isNexoraName(name: string | null | undefined): boolean {
+export function isBrandName(name: string | null | undefined): boolean {
   if (!name) return false;
   const normalized = name.normalize("NFKC").trim().toLowerCase();
-  return /^nexora(?![a-z0-9])/.test(normalized);
+  return /^omlivo(?![a-z0-9])/.test(normalized);
 }

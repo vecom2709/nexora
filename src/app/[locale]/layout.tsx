@@ -23,7 +23,10 @@ import { getCart } from "@/server/checkout";
 import { getSettings, shopSettingsSchema } from "@/server/settings";
 import { countWishlistItems } from "@/server/wishlist";
 import { metaDescriptionKey } from "./layout-meta";
+import "@fontsource-variable/manrope";
+import "@fontsource-variable/space-grotesk";
 import "../globals.css";
+import { BrandSplash } from "@/components/brand/splash";
 
 type LayoutParams = { params: Promise<{ locale: string }> };
 
@@ -43,10 +46,8 @@ function baseUrl(): URL {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f6f5f0" },
-    { media: "(prefers-color-scheme: dark)", color: "#0c1513" },
-  ],
+  // Browserleiste in Deep Black (Navigation) - passend zur dunklen OMLIVO-Markendarstellung.
+  themeColor: "#101010",
 };
 
 export async function generateMetadata({ params }: LayoutParams): Promise<Metadata> {
@@ -102,6 +103,7 @@ export default async function LocaleLayout({ children, params }: LayoutParams & 
       <body className="flex min-h-dvh flex-col">
         <NextIntlClientProvider>
           <ToastProvider regionLabel={t("a11y.notifications")} dismissLabel={t("a11y.dismiss")}>
+            <BrandSplash shopName={settings.shop.name} />
             <SkipLink label={t("a11y.skipToContent")} />
             <Header
               shopName={settings.shop.name}

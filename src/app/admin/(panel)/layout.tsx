@@ -22,7 +22,7 @@ export default async function AdminPanelLayout({ children }: { children: ReactNo
   const user = await requireBackofficeOrLogin();
   const [theme, shopName] = await Promise.all([
     readTheme(),
-    loadOr("Einstellungen", async () => (await getSettings()).shop.name, "NEXORA"),
+    loadOr("Einstellungen", async () => (await getSettings()).shop.name, "OMLIVO"),
   ]);
 
   return (

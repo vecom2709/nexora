@@ -37,7 +37,7 @@ const iconLink =
   "relative inline-flex size-10 items-center justify-center rounded-md text-foreground transition-colors duration-150 hover:bg-muted";
 
 const navLink =
-  "inline-flex h-10 items-center rounded-md px-3 text-sm font-medium whitespace-nowrap text-muted-foreground transition-colors duration-150 hover:bg-muted hover:text-foreground";
+  "relative inline-flex h-10 items-center rounded-md px-3 text-[0.8125rem] font-medium tracking-wide whitespace-nowrap text-muted-foreground transition-colors duration-200 after:absolute after:inset-x-3 after:bottom-1.5 after:h-px after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-foreground hover:after:scale-x-100 motion-reduce:after:transition-none";
 
 const countBadge =
   "absolute top-0.5 right-0 flex h-[1.125rem] min-w-[1.125rem] items-center justify-center rounded-full bg-accent px-1 text-[0.6875rem] leading-none font-semibold text-accent-foreground tabular-nums";
@@ -62,7 +62,8 @@ export function Header({
   return (
     <header
       data-print-hidden
-      className="sticky top-0 z-40 border-b border-border bg-background/85 backdrop-blur-md"
+      // Navigation in Deep Black (in jeder Darstellung schwarz-gold), leicht durchscheinend beim Scrollen.
+      className="brand-stage sticky top-0 z-40 border-b border-border bg-[#101010]/92 backdrop-blur-md backdrop-saturate-150"
     >
       <Container className="flex h-16 items-center gap-2 sm:gap-4">
         <MobileMenu
@@ -79,7 +80,13 @@ export function Header({
           aria-label={t("homeLabel", { shop: shopName })}
           className="flex shrink-0 items-center rounded-md py-1"
         >
-          <BrandLogo name={shopName} size="md" />
+          <BrandLogo
+            name={shopName}
+            size="md"
+            priority
+            // Auf schmalen Bildschirmen etwas kleiner, damit alle Symbole Platz haben.
+            className="max-sm:[&_img:first-child]:h-7 max-sm:[&_img:last-child]:h-3"
+          />
         </Link>
 
         {inline.length + extra.length > 0 ? (

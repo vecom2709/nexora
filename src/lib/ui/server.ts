@@ -5,10 +5,10 @@ import { THEME_COOKIE } from "./routes";
 import { themeAttribute, type ThemeChoice } from "./theme";
 
 /** Darstellungswahl aus dem Cookie: Attributwert fuer <html data-theme> und Auswahl fuer den Umschalter. */
-export async function readTheme(): Promise<{ attribute: "light" | "dark" | undefined; choice: ThemeChoice }> {
+export async function readTheme(): Promise<{ attribute: ThemeChoice; choice: ThemeChoice }> {
   const store = await cookies();
-  const attribute = themeAttribute(store.get(THEME_COOKIE)?.value);
-  return { attribute, choice: attribute ?? "system" };
+  const choice = themeAttribute(store.get(THEME_COOKIE)?.value);
+  return { attribute: choice, choice };
 }
 
 /**

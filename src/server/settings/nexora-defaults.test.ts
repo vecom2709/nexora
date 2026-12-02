@@ -5,9 +5,9 @@ import { shopSettingsSchema } from "./index";
 describe("Einstellungen NEXORA 1.0", () => {
   const defaults = shopSettingsSchema.parse({});
 
-  it("Markenname und Claim", () => {
-    expect(defaults.shop.name).toBe("NEXORA");
-    expect(defaults.shop.tagline).toBe("Beyond Tomorrow");
+  it("Markenname und Slogan (OMLIVO)", () => {
+    expect(defaults.shop.name).toBe("OMLIVO");
+    expect(defaults.shop.tagline).toBe("INFINITE POSSIBILITIES");
   });
 
   it("Control Center startet sicher: manuell, kein Not-Aus, alle Limits gesperrt, Freigabe noetig", () => {

@@ -5,8 +5,10 @@
   "hero": {
     "eyebrow": "Online shop",
     "text": "Explore our range – with clear prices, secure payment and delivery straight to your door.",
-    "cta": "View products",
-    "categories": "Browse categories"
+    "cta": "Discover now",
+    "categories": "Browse categories",
+    "headline": "Discover limitless possibilities.",
+    "subline": "Selected products. Exceptional quality."
   },
   "featured": {
     "eyebrow": "In focus",

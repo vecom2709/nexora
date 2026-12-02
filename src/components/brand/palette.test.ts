@@ -2,13 +2,28 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { contrastRatio } from "@/lib/ui/contrast";
-import { BRAND_COLORS, EMAIL_COLORS, EMAIL_COLORS_DARK, LOGO_COLORS, WCAG_AA, contrast, luminance, meetsAA } from "./palette";
+import {
+  BRAND_COLORS,
+  EMAIL_COLORS,
+  EMAIL_COLORS_DARK,
+  LOGO_COLORS,
+  WCAG_AA,
+  contrast,
+  luminance,
+  meetsAA,
+} from "./palette";
 
-const css = readFileSync(path.join(process.cwd(), "src", "app", "globals.css"), "utf8");
+const css = readFileSync(
+  path.join(process.cwd(), "src", "app", "globals.css"),
+  "utf8",
+);
 
 function block(name: string): Record<string, string> {
-  const match = new RegExp(`/\\* tokens:${name} \\*/([\\s\\S]*?)/\\* /tokens:${name} \\*/`).exec(css);
-  if (!match?.[1]) throw new Error(`Token-Block "${name}" fehlt in globals.css`);
+  const match = new RegExp(
+    `/\\* tokens:${name} \\*/([\\s\\S]*?)/\\* /tokens:${name} \\*/`,
+  ).exec(css);
+  if (!match?.[1])
+    throw new Error(`Token-Block "${name}" fehlt in globals.css`);
   const tokens: Record<string, string> = {};
   for (const declaration of match[1].matchAll(/--([a-z0-9-]+):\s*([^;]+);/g)) {
     const [, key, value] = declaration;
@@ -18,7 +33,7 @@ function block(name: string): Record<string, string> {
 }
 
 const light = block("light");
-const dark = block("dark-system");
+const dark = block("dark");
 const lower = (hex: string) => hex.toLowerCase();
 
 describe("Kontrastfunktion", () => {
@@ -31,8 +46,8 @@ describe("Kontrastfunktion", () => {
 
   it("ist symmetrisch und stimmt mit der bestehenden Pruefung in lib/ui ueberein", () => {
     for (const [a, b] of [
-      ["#176B53", "#FFFFFF"],
-      ["#102B27", "#F6F5F0"],
+      ["#D4AF37", "#141414"],
+      ["#101010", "#F5F2EB"],
       ["#5d6461", "#eceae2"],
     ] as const) {
       expect(contrast(a, b)).toBeCloseTo(contrast(b, a), 10);
@@ -49,47 +64,87 @@ describe("Kontrastfunktion", () => {
   });
 });
 
-describe("NEXORA-Grundfarben", () => {
-  it("sind exakt die vorgegebenen fuenf Farben", () => {
+describe("OMLIVO-Grundfarben", () => {
+  it("sind exakt die verbindlich vorgegebenen acht Farben", () => {
     expect(BRAND_COLORS).toEqual({
-      deepEmerald: "#102B27",
-      modernGreen: "#176B53",
-      warmIvory: "#F6F5F0",
-      pureWhite: "#FFFFFF",
-      anthracite: "#202323",
+      luxuryBlack: "#141414",
+      softAnthracite: "#202020",
+      deepBlack: "#101010",
+      signatureGold: "#D4AF37",
+      goldHighlight: "#F5D778",
+      warmIvory: "#F5F2EB",
+      silverGrey: "#A6A6A6",
+      subtleBorder: "#343434",
     });
   });
 
   it.each([
-    ["Pure White auf Modern Green (Primaerbutton)", BRAND_COLORS.pureWhite, BRAND_COLORS.modernGreen],
-    ["Warm Ivory auf Deep Emerald (Markenband)", BRAND_COLORS.warmIvory, BRAND_COLORS.deepEmerald],
-    ["Anthracite auf Warm Ivory (Fliesstext)", BRAND_COLORS.anthracite, BRAND_COLORS.warmIvory],
-    ["Anthracite auf Pure White (Karten)", BRAND_COLORS.anthracite, BRAND_COLORS.pureWhite],
-    ["Modern Green auf Warm Ivory (Links)", BRAND_COLORS.modernGreen, BRAND_COLORS.warmIvory],
-    ["Modern Green auf Pure White (Links auf Karten)", BRAND_COLORS.modernGreen, BRAND_COLORS.pureWhite],
+    [
+      "Warm Ivory auf Luxury Black (Haupttext)",
+      BRAND_COLORS.warmIvory,
+      BRAND_COLORS.luxuryBlack,
+    ],
+    [
+      "Warm Ivory auf Soft Anthracite (Produktkarten)",
+      BRAND_COLORS.warmIvory,
+      BRAND_COLORS.softAnthracite,
+    ],
+    [
+      "Silver Grey auf Soft Anthracite (Nebeninfo)",
+      BRAND_COLORS.silverGrey,
+      BRAND_COLORS.softAnthracite,
+    ],
+    [
+      "Silver Grey auf Deep Black (Navigation)",
+      BRAND_COLORS.silverGrey,
+      BRAND_COLORS.deepBlack,
+    ],
+    [
+      "Signature Gold auf Luxury Black (Links)",
+      BRAND_COLORS.signatureGold,
+      BRAND_COLORS.luxuryBlack,
+    ],
+    [
+      "Luxury Black auf Signature Gold (goldener Button)",
+      BRAND_COLORS.luxuryBlack,
+      BRAND_COLORS.signatureGold,
+    ],
+    [
+      "Luxury Black auf Gold Highlight (Button-Hover)",
+      BRAND_COLORS.luxuryBlack,
+      BRAND_COLORS.goldHighlight,
+    ],
   ])("%s erfuellt WCAG AA fuer Text", (_name, fg, bg) => {
     expect(contrast(fg, bg)).toBeGreaterThanOrEqual(WCAG_AA.text);
   });
 });
 
 describe("Tokens in globals.css sind aus der Palette abgeleitet", () => {
-  it("heller Modus: Ivory-Hintergrund, weisse Karten, Anthrazit-Text, Modern Green als Akzent, Deep Emerald als Marke", () => {
-    expect(light.bg).toBe(lower(BRAND_COLORS.warmIvory));
-    expect(light.surface).toBe(lower(BRAND_COLORS.pureWhite));
-    expect(light.fg).toBe(lower(BRAND_COLORS.anthracite));
-    expect(light.accent).toBe(lower(BRAND_COLORS.modernGreen));
-    expect(light.ring).toBe(lower(BRAND_COLORS.modernGreen));
-    expect(light["accent-fg"]).toBe(lower(BRAND_COLORS.pureWhite));
-    expect(light.brand).toBe(lower(BRAND_COLORS.deepEmerald));
-    expect(light["brand-fg"]).toBe(lower(BRAND_COLORS.warmIvory));
+  it("dunkle Markendarstellung (Standard): exakt die vorgegebenen Farben", () => {
+    expect(dark.bg).toBe(lower(BRAND_COLORS.luxuryBlack));
+    expect(dark.surface).toBe(lower(BRAND_COLORS.softAnthracite));
+    expect(dark.brand).toBe(lower(BRAND_COLORS.deepBlack));
+    expect(dark.accent).toBe(lower(BRAND_COLORS.signatureGold));
+    expect(dark["accent-hover"]).toBe(lower(BRAND_COLORS.goldHighlight));
+    expect(dark.ring).toBe(lower(BRAND_COLORS.signatureGold));
+    expect(dark.fg).toBe(lower(BRAND_COLORS.warmIvory));
+    expect(dark["fg-subtle"]).toBe(lower(BRAND_COLORS.silverGrey));
+    expect(dark.border).toBe(lower(BRAND_COLORS.subtleBorder));
+    expect(dark["accent-fg"]).toBe(lower(BRAND_COLORS.luxuryBlack));
   });
 
-  it("dunkler Modus: Ivory-Schrift auf emerald-getoentem Grund", () => {
-    expect(dark.fg).toBe(lower(BRAND_COLORS.warmIvory));
-    expect(dark["brand-fg"]).toBe(lower(BRAND_COLORS.warmIvory));
-    // Hintergrund dunkler als Karten, Karten dunkler als gedaempfte Flaechen (Tiefenstaffelung).
-    expect(luminance(dark.bg as string)).toBeLessThan(luminance(dark.surface as string));
-    expect(luminance(dark.surface as string)).toBeLessThan(luminance(dark["surface-muted"] as string));
+  it("helle Variante: Tiefenstaffelung und schwarze Markenflaeche", () => {
+    expect(light.brand).toBe(lower(BRAND_COLORS.deepBlack));
+    expect(light["brand-fg"]).toBe(lower(BRAND_COLORS.warmIvory));
+    expect(luminance(light.bg as string)).toBeLessThan(
+      luminance(light.surface as string),
+    );
+    expect(luminance(dark.bg as string)).toBeLessThan(
+      luminance(dark.surface as string),
+    );
+    expect(luminance(dark.surface as string)).toBeLessThan(
+      luminance(dark["surface-muted"] as string),
+    );
   });
 
   it("Logo-Tokens entsprechen LOGO_COLORS", () => {
@@ -120,7 +175,10 @@ describe("Tokens in globals.css sind aus der Palette abgeleitet", () => {
       const b = tokens[bg];
       expect(f, fg).toBeDefined();
       expect(b, bg).toBeDefined();
-      expect(contrast(f as string, b as string), `${f} auf ${b}`).toBeGreaterThanOrEqual(minimum);
+      expect(
+        contrast(f as string, b as string),
+        `${f} auf ${b}`,
+      ).toBeGreaterThanOrEqual(minimum);
     });
   }
 });
@@ -140,15 +198,18 @@ describe("E-Mail-Farben", () => {
       ["text", "codeBackground"],
       ["accent", "card"],
     ] as const)(`${mode}: %s auf %s erfuellt AA`, (fg, bg) => {
-      expect(contrast(colors[fg], colors[bg])).toBeGreaterThanOrEqual(WCAG_AA.text);
+      expect(contrast(colors[fg], colors[bg])).toBeGreaterThanOrEqual(
+        WCAG_AA.text,
+      );
     });
   }
 
-  it("verwendet im hellen Entwurf die Grundfarben", () => {
+  it("verwendet die OMLIVO-Grundfarben", () => {
     expect(EMAIL_COLORS.page).toBe(BRAND_COLORS.warmIvory);
-    expect(EMAIL_COLORS.card).toBe(BRAND_COLORS.pureWhite);
-    expect(EMAIL_COLORS.text).toBe(BRAND_COLORS.anthracite);
-    expect(EMAIL_COLORS.accent).toBe(BRAND_COLORS.modernGreen);
-    expect(EMAIL_COLORS.brand).toBe(BRAND_COLORS.deepEmerald);
+    expect(EMAIL_COLORS.brand).toBe(BRAND_COLORS.deepBlack);
+    expect(EMAIL_COLORS.brandText).toBe(BRAND_COLORS.signatureGold);
+    expect(EMAIL_COLORS_DARK.page).toBe(BRAND_COLORS.luxuryBlack);
+    expect(EMAIL_COLORS_DARK.card).toBe(BRAND_COLORS.softAnthracite);
+    expect(EMAIL_COLORS_DARK.accent).toBe(BRAND_COLORS.signatureGold);
   });
 });

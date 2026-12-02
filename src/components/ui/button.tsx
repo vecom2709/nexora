@@ -13,7 +13,7 @@ const base =
   "aria-disabled:pointer-events-none aria-disabled:opacity-50 [&_svg]:shrink-0";
 
 const variants: Record<ButtonVariant, string> = {
-  primary: "bg-accent text-accent-foreground shadow-xs hover:bg-accent-hover",
+  primary: "bg-accent font-semibold tracking-[0.01em] text-accent-foreground shadow-xs hover:bg-accent-hover",
   secondary: "bg-foreground text-background shadow-xs hover:bg-foreground/85",
   outline: "border border-border-strong bg-transparent text-foreground hover:bg-muted",
   ghost: "bg-transparent text-foreground hover:bg-muted",

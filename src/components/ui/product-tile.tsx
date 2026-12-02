@@ -4,7 +4,7 @@ import { cn } from "@/lib/ui/cn";
 import { Skeleton } from "./layout";
 
 /**
- * Basis fuer Produktkarten (Shop, Wunschliste, Vergleich, Empfehlungen) im NEXORA-Stil: ruhige Bildflaeche,
+ * Basis fuer Produktkarten (Shop, Wunschliste, Vergleich, Empfehlungen) im OMLIVO-Stil: ruhige Bildflaeche,
  * grosszuegige Abstaende, dezentes Anheben beim Ueberfahren (abgeschaltet bei prefers-reduced-motion).
  * Bausteine statt Konfiguration - Bild (next/image), Link-Komponente und Texte liefert der Aufrufer.
  *
@@ -36,7 +36,7 @@ export function ProductTile({ muted = false, framed = false, className, ...props
       className={cn(
         "group/tile relative flex flex-col gap-4",
         framed &&
-          "rounded-2xl border border-border bg-surface p-3 shadow-xs transition-[box-shadow,border-color,transform] duration-300 ease-out-soft hover:-translate-y-0.5 hover:border-border-strong hover:shadow-md motion-reduce:hover:translate-y-0",
+          "rounded-2xl border border-border bg-surface p-3 pb-4 shadow-xs transition-[box-shadow,border-color,transform] duration-300 ease-out-soft hover:-translate-y-1 hover:border-gold/45 hover:shadow-lg motion-reduce:hover:translate-y-0",
         className,
       )}
       {...props}

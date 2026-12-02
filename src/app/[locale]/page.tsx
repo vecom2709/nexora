@@ -3,8 +3,10 @@ import { notFound } from "next/navigation";
 import { PackageOpen } from "lucide-react";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { NexoraFullLogo } from "@/components/brand/logo";
-import { isNexoraName } from "@/components/brand/geometry";
+import Image from "next/image";
+import { BrandLogo } from "@/components/brand/logo";
+import { isBrandName } from "@/components/brand/geometry";
+import { cn } from "@/lib/ui/cn";
 import { CategoryGrid } from "@/components/shop/catalog/category-grid";
 import { loadCategories } from "@/components/shop/catalog/data";
 import { ProductGrid } from "@/components/shop/catalog/product-card";
@@ -31,6 +33,13 @@ const FEATURED_COUNT = 4;
 const LATEST_COUNT = 8;
 const BESTSELLER_COUNT = 4;
 const OFFERS_COUNT = 4;
+
+/** Lage der (bis zu drei) Produktbilder im Hero: gestaffelt, leicht ueberlappend. */
+const HERO_FRAMES = [
+  "top-0 right-6 h-[22rem] w-[17rem] rotate-[2deg]",
+  "bottom-0 left-0 h-[16rem] w-[13rem] -rotate-[3deg]",
+  "bottom-10 right-0 h-[12rem] w-[10rem] rotate-[4deg]",
+] as const;
 
 export async function generateMetadata({
   params,
@@ -71,6 +80,10 @@ export default async function HomePage({ params }: PageProps) {
       }),
     ]);
 
+  const brand = isBrandName(settings.shop.name);
+  const heroImages = featured.items
+    .filter((product) => product.imageUrl)
+    .slice(0, HERO_FRAMES.length);
   const topCategories = categories.filter(
     (category) => category.parentId === null,
   );
@@ -90,31 +103,67 @@ export default async function HomePage({ params }: PageProps) {
     <>
       <section
         aria-labelledby="hero-heading"
-        className="relative overflow-hidden border-b border-border"
+        className="brand-stage relative isolate overflow-hidden"
       >
+        {/* Lichtgestaltung: ein weicher goldener Lichtkegel von oben und eine feine Horizontlinie wie im Logo. */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-b from-accent-soft/60 via-background to-background"
+          className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(55%_60%_at_50%_-8%,rgb(212_175_55/0.16),transparent_70%)]"
         />
-        <Container className="relative grid items-center gap-10 py-section lg:grid-cols-[1fr_auto]">
-          <div className="flex flex-col items-start gap-6">
-            <p className="animate-fade-in text-xs font-semibold tracking-eyebrow text-accent uppercase">
-              {t("hero.eyebrow")}
-            </p>
-            <h1
-              id="hero-heading"
-              className="max-w-3xl animate-slide-up font-display text-5xl leading-[1.05] font-medium tracking-display text-balance text-foreground sm:text-6xl lg:text-7xl"
-            >
-              {settings.shop.name}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-32 bg-gradient-to-b from-transparent to-background"
+        />
+        <Container
+          className={cn(
+            "relative grid min-h-[min(46rem,82svh)] items-center gap-12 py-section",
+            heroImages.length > 0 && "lg:grid-cols-[1.1fr_1fr]",
+          )}
+        >
+          <div
+            className={cn(
+              "flex flex-col gap-7",
+              heroImages.length > 0
+                ? "items-center text-center lg:items-start lg:text-left"
+                : "items-center text-center",
+            )}
+          >
+            <h1 id="hero-heading" className="animate-fade-in">
+              {brand ? (
+                <BrandLogo
+                  name={settings.shop.name}
+                  variant="full"
+                  size="lg"
+                  priority
+                  className={cn(
+                    "[&_img]:w-60 sm:[&_img]:w-80 lg:[&_img]:w-[22rem]",
+                    heroImages.length > 0
+                      ? "items-center lg:items-start"
+                      : "items-center",
+                  )}
+                />
+              ) : (
+                <span className="font-display text-5xl font-medium tracking-display text-foreground sm:text-7xl">
+                  {settings.shop.name}
+                </span>
+              )}
             </h1>
-            <p className="max-w-xl animate-slide-up text-lg leading-relaxed text-pretty text-muted-foreground sm:text-xl">
-              {t("hero.text")}
-            </p>
+            <div className="flex animate-slide-up flex-col gap-3">
+              <p className="font-display text-2xl leading-tight font-medium tracking-display text-balance text-foreground sm:text-4xl">
+                {t("hero.headline")}
+              </p>
+              <p className="text-base tracking-wide text-muted-foreground sm:text-lg">
+                {t("hero.subline")}
+              </p>
+            </div>
             {hasProducts ? (
-              <div className="mt-2 flex animate-slide-up flex-wrap items-center gap-3">
+              <div className="mt-1 flex animate-slide-up flex-wrap items-center justify-center gap-3 lg:justify-start">
                 <a
                   href={hasFeatured ? "#featured" : "#latest"}
-                  className={buttonVariants({ size: "lg" })}
+                  className={cn(
+                    buttonVariants({ size: "lg" }),
+                    "gold-sheen px-8",
+                  )}
                 >
                   {t("hero.cta")}
                 </a>
@@ -132,12 +181,30 @@ export default async function HomePage({ params }: PageProps) {
               </div>
             ) : null}
           </div>
-          {isNexoraName(settings.shop.name) ? (
-            // Dekorativ (der Name steht in der Ueberschrift): das Firmenlogo als aufgelegte, leicht geneigte Plakette.
-            <div aria-hidden="true" className="hidden animate-fade-in lg:block">
-              <div className="logo-plaque rounded-3xl px-10 py-8 [transform:perspective(1200px)_rotateY(-10deg)_rotateX(4deg)]">
-                <NexoraFullLogo className="w-72 xl:w-80" />
-              </div>
+          {heroImages.length > 0 ? (
+            // Echte Produktbilder der hervorgehobenen Produkte (keine Stockfotos, keine Platzhalter).
+            <div
+              aria-hidden="true"
+              className="relative hidden h-[30rem] animate-fade-in lg:block"
+            >
+              {heroImages.map((product, index) => (
+                <div
+                  key={product.id}
+                  className={cn(
+                    "absolute overflow-hidden rounded-2xl border border-border bg-surface shadow-xl",
+                    HERO_FRAMES[index],
+                  )}
+                >
+                  <Image
+                    src={product.imageUrl as string}
+                    alt=""
+                    fill
+                    priority={index === 0}
+                    sizes="(min-width: 1024px) 22rem, 0px"
+                    className="object-cover"
+                  />
+                </div>
+              ))}
             </div>
           ) : null}
         </Container>

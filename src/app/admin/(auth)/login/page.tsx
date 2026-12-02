@@ -18,7 +18,7 @@ export default async function AdminLoginPage() {
 
   // Mitarbeiter mit aktivem zweiten Faktor, der in dieser Sitzung noch fehlt.
   const needsCode = isStaff;
-  const shopName = await loadOr("Einstellungen", async () => (await getSettings()).shop.name, "NEXORA");
+  const shopName = await loadOr("Einstellungen", async () => (await getSettings()).shop.name, "OMLIVO");
   const Icon = needsCode ? ShieldCheck : LockKeyhole;
 
   return (

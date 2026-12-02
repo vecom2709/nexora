@@ -130,7 +130,7 @@ export function Footer({
     <footer
       data-print-hidden
       aria-label={t("label")}
-      className="mt-section border-t border-border bg-muted/50"
+      className="brand-stage mt-section border-t border-border"
     >
       <Container className="pt-14">
         <BrandLogo name={shopName} size="md" variant="full" />

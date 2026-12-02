@@ -3,6 +3,8 @@ import type { Metadata, Viewport } from "next";
 import { ToastProvider } from "@/components/ui/toast";
 import { getAdminLocale, getAdminTranslations } from "@/i18n/admin";
 import { readTheme } from "@/lib/ui/server";
+import "@fontsource-variable/manrope";
+import "@fontsource-variable/space-grotesk";
 import "../globals.css";
 
 /** Icons kommen per Dateikonvention (src/app/icon.svg, src/app/apple-icon.png). */

@@ -5,8 +5,10 @@
   "hero": {
     "eyebrow": "Online-Shop",
     "text": "Entdecken Sie unser Sortiment – mit klaren Preisen, sicherer Bezahlung und Lieferung direkt zu Ihnen nach Hause.",
-    "cta": "Produkte ansehen",
-    "categories": "Zu den Kategorien"
+    "cta": "Jetzt entdecken",
+    "categories": "Zu den Kategorien",
+    "headline": "Entdecke grenzenlose Möglichkeiten.",
+    "subline": "Ausgewählte Produkte. Besondere Qualität."
   },
   "featured": {
     "eyebrow": "Im Fokus",

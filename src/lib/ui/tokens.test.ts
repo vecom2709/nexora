@@ -17,9 +17,9 @@ function block(name: string): Record<string, string> {
   return tokens;
 }
 
+const dark = block("dark");
 const light = block("light");
-const darkSystem = block("dark-system");
-const darkToggle = block("dark-toggle");
+const lightSystem = block("light-system");
 
 /** [Vordergrund, Hintergrund, Mindestkontrast] */
 const TEXT = 4.5;
@@ -65,22 +65,23 @@ const pairs: [string, string, number][] = [
 
 describe("Farbtokens", () => {
   it("definiert in allen drei Bloecken dieselben Tokens", () => {
-    expect(Object.keys(darkSystem).sort()).toEqual(Object.keys(light).sort());
-    expect(Object.keys(darkToggle).sort()).toEqual(Object.keys(light).sort());
+    expect(Object.keys(light).sort()).toEqual(Object.keys(dark).sort());
+    expect(Object.keys(lightSystem).sort()).toEqual(Object.keys(dark).sort());
   });
 
-  it("haelt beide Dunkel-Bloecke (System und Umschalter) identisch", () => {
-    expect(darkToggle).toEqual(darkSystem);
+  it("haelt beide Hell-Bloecke (Umschalter und System) identisch", () => {
+    expect(lightSystem).toEqual(light);
   });
 
-  it("setzt das passende color-scheme", () => {
-    expect(css).toMatch(/tokens:light \*\/\s*:root \{\s*color-scheme: light;/);
-    expect(css).toMatch(/:root\[data-theme="dark"\] \{\s*color-scheme: dark;/);
+  it("setzt das passende color-scheme; Standard ist dunkel", () => {
+    expect(css).toMatch(/tokens:dark \*\/\s*:root \{\s*color-scheme: dark;/);
+    expect(css).toMatch(/:root\[data-theme="light"\] \{\s*color-scheme: light;/);
+    expect(css).toMatch(/:root\[data-theme="system"\] \{\s*color-scheme: light;/);
   });
 
   for (const [themeName, tokens] of [
     ["hell", light],
-    ["dunkel", darkSystem],
+    ["dunkel", dark],
   ] as const) {
     describe(`WCAG-AA-Kontraste (${themeName})`, () => {
       it.each(pairs)("%s auf %s >= %s:1", (foreground, background, minimum) => {

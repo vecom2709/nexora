@@ -34,7 +34,7 @@ export default async function AdminAuthLayout({
         <div className="w-full max-w-sm">
           <div className="mb-8 flex justify-center">
             <BrandLogo
-              name="NEXORA"
+              name="OMLIVO"
               tagline={t("shell.area")}
               size="lg"
               variant="full"

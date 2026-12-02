@@ -1,60 +1,76 @@
 /**
- * NEXORA-Markenpalette "Premium European Retail" (rein, ohne Abhaengigkeiten - auch fuer E-Mails und Tests).
+ * OMLIVO-Markenpalette (rein, ohne Abhaengigkeiten - auch fuer E-Mails und Tests).
  *
- * Die fuenf Grundfarben sind fest vorgegeben. Alle Oberflaechen-Tokens in src/app/globals.css sind daraus
+ * Die acht Grundfarben sind verbindlich vorgegeben. Alle Oberflaechen-Tokens in src/app/globals.css sind daraus
  * abgeleitet; E-Mails verwenden EMAIL_COLORS, weil Mail-Programme keine CSS-Variablen kennen.
  * Kontraste (WCAG 2.x AA) werden in palette.test.ts nachgewiesen.
  */
 
 export const BRAND_COLORS = {
-  /** Deep Emerald - Markenflaechen, Logo-Zeichen, dunkle Akzentbaender. */
-  deepEmerald: "#102B27",
-  /** Modern Green - Primaeraktionen, Links, Fokus (heller Modus). */
-  modernGreen: "#176B53",
-  /** Warm Ivory - Seitenhintergrund (heller Modus), Schrift auf Deep Emerald. */
-  warmIvory: "#F6F5F0",
-  /** Pure White - Karten, Dialoge, Schrift auf Modern Green. */
-  pureWhite: "#FFFFFF",
-  /** Anthracite - Fliesstext (heller Modus). */
-  anthracite: "#202323",
+  /** Luxury Black - Haupthintergrund. */
+  luxuryBlack: "#141414",
+  /** Soft Anthracite - Produktkarten und Flaechen. */
+  softAnthracite: "#202020",
+  /** Deep Black - Navigation, Markenbaender. */
+  deepBlack: "#101010",
+  /** Signature Gold - Markenfarbe, Primaeraktionen, Fokus. */
+  signatureGold: "#D4AF37",
+  /** Gold Highlight - goldene Hervorhebungen, Hover. */
+  goldHighlight: "#F5D778",
+  /** Warm Ivory - Haupttexte. */
+  warmIvory: "#F5F2EB",
+  /** Silver Grey - Nebeninformationen. */
+  silverGrey: "#A6A6A6",
+  /** Dezente Rahmen. */
+  subtleBorder: "#343434",
 } as const;
 
 export type BrandColor = keyof typeof BRAND_COLORS;
 
-/** Farben des Logo-Zeichens je Modus (entspricht --logo-mark, --logo-mark-fg, --logo-accent in globals.css). */
+/** Farben der Markenflaeche je Modus (entspricht --logo-mark, --logo-mark-fg, --logo-accent in globals.css). */
 export const LOGO_COLORS = {
-  light: { mark: BRAND_COLORS.deepEmerald, markForeground: BRAND_COLORS.warmIvory, accent: "#5CCAA3" },
-  dark: { mark: BRAND_COLORS.modernGreen, markForeground: BRAND_COLORS.pureWhite, accent: "#A6E8CF" },
+  light: {
+    mark: BRAND_COLORS.deepBlack,
+    markForeground: BRAND_COLORS.warmIvory,
+    accent: BRAND_COLORS.signatureGold,
+  },
+  dark: {
+    mark: BRAND_COLORS.deepBlack,
+    markForeground: BRAND_COLORS.warmIvory,
+    accent: BRAND_COLORS.signatureGold,
+  },
 } as const;
 
 /**
- * Farben fuer HTML-E-Mails (nur Inline-Styles). Heller Grundentwurf; Mail-Programme mit Dunkelmodus
- * erhalten ueber @media (prefers-color-scheme: dark) die Werte aus EMAIL_COLORS_DARK.
+ * Farben fuer HTML-E-Mails (nur Inline-Styles). Grundentwurf hell (in jedem Mail-Programm gut lesbar) mit
+ * schwarzem Markenkopf in Gold; Mail-Programme mit Dunkelmodus erhalten ueber
+ * @media (prefers-color-scheme: dark) die OMLIVO-Farben aus EMAIL_COLORS_DARK.
  */
 export const EMAIL_COLORS = {
   page: BRAND_COLORS.warmIvory,
-  card: BRAND_COLORS.pureWhite,
-  text: BRAND_COLORS.anthracite,
-  muted: "#4C5250",
-  line: "#E0DDD3",
-  accent: BRAND_COLORS.modernGreen,
-  accentText: BRAND_COLORS.pureWhite,
-  brand: BRAND_COLORS.deepEmerald,
-  brandText: BRAND_COLORS.warmIvory,
-  codeBackground: "#ECEAE2",
+  card: "#FFFFFF",
+  text: "#1D1B17",
+  muted: "#514B42",
+  line: "#E5DFD1",
+  /** Dunkles Gold: Schrift- und Buttonfarbe auf hellem Grund (Signature Gold waere als Text zu hell). */
+  accent: "#7F5C12",
+  accentText: "#FFFFFF",
+  brand: BRAND_COLORS.deepBlack,
+  brandText: BRAND_COLORS.signatureGold,
+  codeBackground: "#EFE9DC",
 } as const;
 
 export const EMAIL_COLORS_DARK = {
-  page: "#0C1513",
-  card: "#121E1B",
+  page: BRAND_COLORS.luxuryBlack,
+  card: BRAND_COLORS.softAnthracite,
   text: BRAND_COLORS.warmIvory,
-  muted: "#BCC5C1",
-  line: "#263834",
-  accent: "#5CCAA3",
-  accentText: "#0C1513",
-  brand: "#143A33",
-  brandText: BRAND_COLORS.warmIvory,
-  codeBackground: "#192825",
+  muted: "#CFCAC0",
+  line: BRAND_COLORS.subtleBorder,
+  accent: BRAND_COLORS.signatureGold,
+  accentText: BRAND_COLORS.luxuryBlack,
+  brand: BRAND_COLORS.deepBlack,
+  brandText: BRAND_COLORS.signatureGold,
+  codeBackground: "#2A2A2A",
 } as const satisfies Record<keyof typeof EMAIL_COLORS, string>;
 
 /* ------------------------------------------------------------------ */
@@ -75,7 +91,11 @@ function channels(hex: string): [number, number, number] {
   const raw = match?.[1];
   if (!raw) throw new Error(`Keine Hex-Farbe: "${hex}"`);
   const full = raw.length === 3 ? [...raw].map((c) => c + c).join("") : raw;
-  return [parseInt(full.slice(0, 2), 16), parseInt(full.slice(2, 4), 16), parseInt(full.slice(4, 6), 16)];
+  return [
+    parseInt(full.slice(0, 2), 16),
+    parseInt(full.slice(2, 4), 16),
+    parseInt(full.slice(4, 6), 16),
+  ];
 }
 
 function linearize(channel: number): number {
@@ -97,6 +117,10 @@ export function contrast(foreground: string, background: string): number {
 }
 
 /** true, wenn die Kombination WCAG AA fuer die Verwendungsart erfuellt. */
-export function meetsAA(foreground: string, background: string, use: keyof typeof WCAG_AA = "text"): boolean {
+export function meetsAA(
+  foreground: string,
+  background: string,
+  use: keyof typeof WCAG_AA = "text",
+): boolean {
   return contrast(foreground, background) >= WCAG_AA[use];
 }

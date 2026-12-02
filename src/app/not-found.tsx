@@ -6,6 +6,8 @@ import { loadMessages, messageAt } from "@/i18n/messages";
 import { PATHNAME_HEADER } from "@/lib/ui/csp";
 import { ADMIN_ROUTES } from "@/lib/ui/routes";
 import { readTheme } from "@/lib/ui/server";
+import "@fontsource-variable/manrope";
+import "@fontsource-variable/space-grotesk";
 import "./globals.css";
 
 export const metadata: Metadata = { title: "404", robots: { index: false, follow: false } };

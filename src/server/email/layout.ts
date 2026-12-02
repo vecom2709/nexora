@@ -1,14 +1,14 @@
 /**
- * Gemeinsames Mail-Layout im NEXORA-Stil. Templates beschreiben ihren Inhalt als Bloecke aus reinem Text;
+ * Gemeinsames Mail-Layout im OMLIVO-Stil. Templates beschreiben ihren Inhalt als Bloecke aus reinem Text;
  * HTML- und Textfassung entstehen daraus an genau einer Stelle - dort wird auch escaped.
  *
- * HTML: tabellenbasiert, alle Farben als Inline-Styles (Grundentwurf hell: Warm Ivory, Pure White, Anthracite,
- * Modern Green, Deep Emerald). Mail-Programme mit Dunkelmodus erhalten ueber einen <style>-Block mit
+ * HTML: tabellenbasiert, alle Farben als Inline-Styles (Grundentwurf hell: Warm Ivory, Weiss, dunkles Gold,
+ * schwarzer Markenkopf in Signature Gold). Mail-Programme mit Dunkelmodus erhalten ueber einen <style>-Block mit
  * @media (prefers-color-scheme: dark) die dunklen Farben (EMAIL_COLORS_DARK); Programme ohne <style>-
  * Unterstuetzung zeigen den hellen Entwurf. Keine Bilder, keine externen Schriften, kein Tracking.
  */
 
-import { isNexoraName } from "@/components/brand/geometry";
+import { BRAND_NAME, BRAND_TAGLINE, isBrandName } from "@/components/brand/geometry";
 import { EMAIL_COLORS as COLOR, EMAIL_COLORS_DARK as DARK } from "@/components/brand/palette";
 
 export function escapeHtml(value: string): string {
@@ -158,21 +158,25 @@ function blockToHtml(block: Block): string {
 }
 
 /**
- * Markenkopf: Zeichen (Deep-Emerald-Feld mit Initiale - Bilder werden von vielen Programmen blockiert) und
- * Schriftzug. Fuer NEXORA in Versalien mit weiter Laufweite wie die Wortmarke, sonst der Shopname.
+ * Markenkopf (Text statt Bild - Bilder werden von vielen Programmen blockiert). Fuer OMLIVO: schwarzes Band mit
+ * goldenem, breit gesetztem Schriftzug und dem Slogan wie im Shop. Sonst Initiale und Shopname.
  */
 function brandHeader(shopName: string): string {
-  const name = shopName.trim() || "NEXORA";
-  const nexora = isNexoraName(name);
-  const initial = escapeHtml((Array.from(name)[0] ?? "N").toUpperCase());
-  const label = nexora ? "NEXORA" : escapeHtml(name);
-  const wordStyle = nexora
-    ? `font-size:15px;font-weight:600;letter-spacing:.28em;`
-    : `font-family:Georgia,'Times New Roman',serif;font-size:19px;font-weight:500;letter-spacing:-0.01em;`;
+  const name = shopName.trim() || BRAND_NAME;
+  if (isBrandName(name)) {
+    return (
+      `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>` +
+      `<td class="nx-mark" align="center" style="padding:22px 16px 20px;border-radius:12px;background:${COLOR.brand};font-family:${FONT};">` +
+      `<div style="font-size:24px;font-weight:600;line-height:1.1;letter-spacing:.34em;margin-right:-.34em;color:${COLOR.brandText};">${BRAND_NAME}</div>` +
+      `<div style="padding-top:8px;font-size:9px;font-weight:500;line-height:1.2;letter-spacing:.42em;margin-right:-.42em;color:#A6A6A6;">${BRAND_TAGLINE}</div>` +
+      `</td></tr></table>`
+    );
+  }
+  const initial = escapeHtml((Array.from(name)[0] ?? "O").toUpperCase());
   return (
     `<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>` +
     `<td class="nx-mark" width="34" height="34" align="center" valign="middle" style="width:34px;height:34px;border-radius:9px;background:${COLOR.brand};color:${COLOR.brandText};font-family:${FONT};font-size:17px;font-weight:700;line-height:34px;">${initial}</td>` +
-    `<td ${TEXT} style="padding-left:12px;font-family:${FONT};${wordStyle}line-height:1.2;color:${COLOR.text};">${label}</td>` +
+    `<td ${TEXT} style="padding-left:12px;font-family:${FONT};font-size:19px;font-weight:600;letter-spacing:-0.01em;line-height:1.2;color:${COLOR.text};">${escapeHtml(name)}</td>` +
     `</tr></table>`
   );
 }

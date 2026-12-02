@@ -5,8 +5,10 @@
   "hero": {
     "eyebrow": "Boutique en ligne",
     "text": "Découvrez notre assortiment, avec des prix clairs, un paiement sécurisé et une livraison directement chez vous.",
-    "cta": "Voir les produits",
-    "categories": "Parcourir les catégories"
+    "cta": "Découvrir maintenant",
+    "categories": "Parcourir les catégories",
+    "headline": "Découvrez des possibilités infinies.",
+    "subline": "Produits sélectionnés. Qualité remarquable."
   },
   "featured": {
     "eyebrow": "À la une",

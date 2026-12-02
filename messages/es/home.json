@@ -5,8 +5,10 @@
   "hero": {
     "eyebrow": "Tienda online",
     "text": "Descubre nuestro surtido, con precios claros, pago seguro y entrega directamente en tu casa.",
-    "cta": "Ver productos",
-    "categories": "Ir a las categorías"
+    "cta": "Descubrir ahora",
+    "categories": "Ir a las categorías",
+    "headline": "Descubre posibilidades sin límites.",
+    "subline": "Productos seleccionados. Calidad especial."
   },
   "featured": {
     "eyebrow": "Destacados",

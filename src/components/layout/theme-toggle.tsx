@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Monitor, Moon, Sun } from "lucide-react";
 import { cn } from "@/lib/ui/cn";
 import { THEME_COOKIE } from "@/lib/ui/routes";
-import { nextTheme, type ThemeChoice } from "@/lib/ui/theme";
+import { DEFAULT_THEME, nextTheme, type ThemeChoice } from "@/lib/ui/theme";
 
 export type ThemeLabels = { label: string; light: string; dark: string; system: string };
 
@@ -12,17 +12,18 @@ const defaultLabels: ThemeLabels = { label: "Darstellung", light: "Hell", dark: 
 
 const icons = { light: Sun, dark: Moon, system: Monitor } as const;
 
-/** Wahl dauerhaft merken (technisch notwendiges Einstellungs-Cookie, ein Jahr) und sofort anwenden. */
+/**
+ * Wahl sofort anwenden und merken (technisch notwendiges Einstellungs-Cookie, ein Jahr). Der Standard (dunkle
+ * Markendarstellung) braucht kein Cookie - es wird dann geloescht.
+ */
 function applyTheme(choice: ThemeChoice): void {
   const root = document.documentElement;
   const secure = window.location.protocol === "https:" ? "; Secure" : "";
-  if (choice === "system") {
-    delete root.dataset.theme;
-    document.cookie = `${THEME_COOKIE}=; Path=/; Max-Age=0; SameSite=Lax${secure}`;
-  } else {
-    root.dataset.theme = choice;
-    document.cookie = `${THEME_COOKIE}=${choice}; Path=/; Max-Age=31536000; SameSite=Lax${secure}`;
-  }
+  root.dataset.theme = choice;
+  document.cookie =
+    choice === DEFAULT_THEME
+      ? `${THEME_COOKIE}=; Path=/; Max-Age=0; SameSite=Lax${secure}`
+      : `${THEME_COOKIE}=${choice}; Path=/; Max-Age=31536000; SameSite=Lax${secure}`;
 }
 
 export type ThemeToggleProps = {
@@ -35,8 +36,8 @@ export type ThemeToggleProps = {
   className?: string;
 };
 
-/** Schaltet zwischen System, Hell und Dunkel um. */
-export function ThemeToggle({ initial = "system", labels = defaultLabels, showLabel = false, className }: ThemeToggleProps) {
+/** Schaltet zwischen Dunkel (Marke), Hell und System um. */
+export function ThemeToggle({ initial = DEFAULT_THEME, labels = defaultLabels, showLabel = false, className }: ThemeToggleProps) {
   const [choice, setChoice] = useState<ThemeChoice>(initial);
   const Icon = icons[choice];
 
