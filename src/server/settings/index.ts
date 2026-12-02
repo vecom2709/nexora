@@ -19,7 +19,7 @@ export const shopSettingsSchema = z.object({
   shop: z
     .object({
       name: z.string().default("NEXORA"),
-      tagline: z.string().default("Smart Shopping"),
+      tagline: z.string().default("Beyond Tomorrow"),
       defaultLocale: z.enum(SUPPORTED_LOCALES).default("it"),
       locales: z.array(z.enum(SUPPORTED_LOCALES)).min(1).default([...SUPPORTED_LOCALES]),
       supportEmail: z.string().default(""),

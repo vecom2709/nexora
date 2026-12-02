@@ -7,7 +7,12 @@ import { SHOP_ROUTES } from "@/lib/ui/routes";
 import type { ThemeChoice } from "@/lib/ui/theme";
 import { LocaleSwitcher } from "./locale-switcher";
 import { MobileMenu } from "./mobile-menu";
-import { badgeCount, discoverLinks, inlineCategoryCount, type DiscoverAvailability } from "./nav-links";
+import {
+  badgeCount,
+  discoverLinks,
+  inlineCategoryCount,
+  type DiscoverAvailability,
+} from "./nav-links";
 import { SearchForm } from "./search-form";
 import { ThemeToggle } from "./theme-toggle";
 
@@ -38,14 +43,27 @@ const countBadge =
   "absolute top-0.5 right-0 flex h-[1.125rem] min-w-[1.125rem] items-center justify-center rounded-full bg-accent px-1 text-[0.6875rem] leading-none font-semibold text-accent-foreground tabular-nums";
 
 /** Kopfzeile des Shops: Logo, Kategorien, Bestseller/Angebote, Suche, Sprache, Darstellung, Vergleich, Wunschliste, Konto, Warenkorb. */
-export function Header({ shopName, categories, cartCount, wishlistCount, discover, theme }: HeaderProps) {
+export function Header({
+  shopName,
+  categories,
+  cartCount,
+  wishlistCount,
+  discover,
+  theme,
+}: HeaderProps) {
   const t = useTranslations("nav");
   const common = useTranslations("common");
   const extra = discoverLinks(discover);
-  const inline = categories.slice(0, inlineCategoryCount(categories.length, extra.length));
+  const inline = categories.slice(
+    0,
+    inlineCategoryCount(categories.length, extra.length),
+  );
 
   return (
-    <header data-print-hidden className="sticky top-0 z-40 border-b border-border bg-background/85 backdrop-blur-md">
+    <header
+      data-print-hidden
+      className="sticky top-0 z-40 border-b border-border bg-background/85 backdrop-blur-md"
+    >
       <Container className="flex h-16 items-center gap-2 sm:gap-4">
         <MobileMenu
           categories={categories}
@@ -56,16 +74,26 @@ export function Header({ shopName, categories, cartCount, wishlistCount, discove
           className="lg:hidden"
         />
 
-        <Link href={SHOP_ROUTES.home} aria-label={t("homeLabel", { shop: shopName })} className="flex min-w-0 shrink items-center rounded-md py-1">
+        <Link
+          href={SHOP_ROUTES.home}
+          aria-label={t("homeLabel", { shop: shopName })}
+          className="flex shrink-0 items-center rounded-md py-1"
+        >
           <BrandLogo name={shopName} size="md" />
         </Link>
 
         {inline.length + extra.length > 0 ? (
-          <nav aria-label={t("main")} className="ml-4 hidden min-w-0 lg:block">
+          <nav
+            aria-label={t("main")}
+            className="ml-4 hidden min-w-0 overflow-x-auto overscroll-x-contain [scrollbar-width:none] [mask-image:linear-gradient(to_right,#000_calc(100%-2rem),transparent)] lg:block"
+          >
             <ul className="flex items-center gap-1">
               {inline.map((category) => (
                 <li key={category.slug}>
-                  <Link href={SHOP_ROUTES.category(category.slug)} className={navLink}>
+                  <Link
+                    href={SHOP_ROUTES.category(category.slug)}
+                    className={navLink}
+                  >
                     {category.name}
                   </Link>
                 </li>
@@ -94,7 +122,12 @@ export function Header({ shopName, categories, cartCount, wishlistCount, discove
               system: common("theme.system"),
             }}
           />
-          <Link href={SHOP_ROUTES.compare} aria-label={t("compare")} title={t("compare")} className={`${iconLink} hidden lg:inline-flex`}>
+          <Link
+            href={SHOP_ROUTES.compare}
+            aria-label={t("compare")}
+            title={t("compare")}
+            className={`${iconLink} hidden lg:inline-flex`}
+          >
             <GitCompareArrows aria-hidden="true" className="size-5" />
           </Link>
           <Link
@@ -110,10 +143,18 @@ export function Header({ shopName, categories, cartCount, wishlistCount, discove
               </span>
             ) : null}
           </Link>
-          <Link href={SHOP_ROUTES.account} aria-label={t("account")} className={`${iconLink} hidden sm:inline-flex`}>
+          <Link
+            href={SHOP_ROUTES.account}
+            aria-label={t("account")}
+            className={`${iconLink} hidden sm:inline-flex`}
+          >
             <User aria-hidden="true" className="size-5" />
           </Link>
-          <Link href={SHOP_ROUTES.cart} aria-label={t("cartCount", { count: cartCount })} className={iconLink}>
+          <Link
+            href={SHOP_ROUTES.cart}
+            aria-label={t("cartCount", { count: cartCount })}
+            className={iconLink}
+          >
             <ShoppingBag aria-hidden="true" className="size-5" />
             {cartCount > 0 ? (
               <span aria-hidden="true" className={countBadge}>

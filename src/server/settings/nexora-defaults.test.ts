@@ -7,7 +7,7 @@ describe("Einstellungen NEXORA 1.0", () => {
 
   it("Markenname und Claim", () => {
     expect(defaults.shop.name).toBe("NEXORA");
-    expect(defaults.shop.tagline).toBe("Smart Shopping");
+    expect(defaults.shop.tagline).toBe("Beyond Tomorrow");
   });
 
   it("Control Center startet sicher: manuell, kein Not-Aus, alle Limits gesperrt, Freigabe noetig", () => {

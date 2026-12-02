@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import { Globe, ShieldCheck } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
-import { BRAND_TAGLINE, isNexoraName } from "@/components/brand/geometry";
 import { BrandLogo } from "@/components/brand/logo";
 import { taxHint, type TaxHint } from "@/components/shop/catalog/listing";
 import { Container } from "@/components/ui/layout";
@@ -15,7 +14,13 @@ export type FooterCompany = {
   legalName: string;
   vatNumber: string;
   codiceFiscale: string;
-  address: { line1: string; postalCode: string; city: string; province: string; country: string };
+  address: {
+    line1: string;
+    postalCode: string;
+    city: string;
+    province: string;
+    country: string;
+  };
   email: string;
   pec: string;
   phone: string;
@@ -34,9 +39,13 @@ export type FooterProps = {
   year: number;
 };
 
-export type FooterTaxSettings = { regime: "forfettario" | "ordinario"; pricesIncludeVat: boolean };
+export type FooterTaxSettings = {
+  regime: "forfettario" | "ordinario";
+  pricesIncludeVat: boolean;
+};
 
-export type FooterPriceNoteKey = "pricesInclVat" | "pricesNet" | "pricesFinal" | "pricesAtCheckout";
+export type FooterPriceNoteKey =
+  "pricesInclVat" | "pricesNet" | "pricesFinal" | "pricesAtCheckout";
 
 const PRICE_NOTE_KEYS: Readonly<Record<TaxHint, FooterPriceNoteKey>> = {
   inclVat: "pricesInclVat",
@@ -66,25 +75,47 @@ export const FOOTER_SERVICE_LINKS = [
   { key: "newsletter", href: "/newsletter" },
 ] as const;
 
-const footerLink = "rounded-xs text-sm text-muted-foreground underline-offset-4 transition-colors duration-150 hover:text-foreground hover:underline";
+const footerLink =
+  "rounded-xs text-sm text-muted-foreground underline-offset-4 transition-colors duration-150 hover:text-foreground hover:underline";
 
-function Column({ heading, children }: { heading: string; children: ReactNode }) {
+function Column({
+  heading,
+  children,
+}: {
+  heading: string;
+  children: ReactNode;
+}) {
   return (
     <div className="flex flex-col gap-4">
-      <h2 className="text-xs font-semibold tracking-eyebrow text-foreground uppercase">{heading}</h2>
+      <h2 className="text-xs font-semibold tracking-eyebrow text-foreground uppercase">
+        {heading}
+      </h2>
       {children}
     </div>
   );
 }
 
 /** Fussbereich: Sortiment, Rechtslinks, Service und die gesetzlich geforderten Anbieterangaben. */
-export function Footer({ shopName, company, supportEmail, categories, tax, year }: FooterProps) {
+export function Footer({
+  shopName,
+  company,
+  supportEmail,
+  categories,
+  tax,
+  year,
+}: FooterProps) {
   const t = useTranslations("footer");
   const locale = useLocale();
   const contactEmail = supportEmail || company.email;
   const displayName = company.legalName || shopName;
   const { address } = company;
-  const cityLine = [address.postalCode, address.city, address.province ? `(${address.province})` : ""].filter(Boolean).join(" ");
+  const cityLine = [
+    address.postalCode,
+    address.city,
+    address.province ? `(${address.province})` : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
   const hasAddress = Boolean(address.line1 || cityLine);
 
   const legalLinks = [
@@ -96,14 +127,20 @@ export function Footer({ shopName, company, supportEmail, categories, tax, year 
   ];
 
   return (
-    <footer data-print-hidden aria-label={t("label")} className="mt-section border-t border-border bg-muted/50">
+    <footer
+      data-print-hidden
+      aria-label={t("label")}
+      className="mt-section border-t border-border bg-muted/50"
+    >
       <Container className="pt-14">
-        <BrandLogo name={shopName} size="lg" tagline={isNexoraName(shopName) ? BRAND_TAGLINE : undefined} />
+        <BrandLogo name={shopName} size="md" variant="full" />
       </Container>
       <Container className="grid gap-x-10 gap-y-12 pt-10 pb-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <Column heading={t("companyHeading")}>
           <address className="flex flex-col gap-1 text-sm text-muted-foreground not-italic">
-            <span className="font-display text-lg font-medium tracking-display text-foreground">{displayName}</span>
+            <span className="font-display text-lg font-medium tracking-display text-foreground">
+              {displayName}
+            </span>
             {hasAddress ? (
               <>
                 {address.line1 ? <span>{address.line1}</span> : null}
@@ -137,7 +174,10 @@ export function Footer({ shopName, company, supportEmail, categories, tax, year 
             <ul className="flex flex-col gap-2.5">
               {categories.map((category) => (
                 <li key={category.slug}>
-                  <Link href={SHOP_ROUTES.category(category.slug)} className={footerLink}>
+                  <Link
+                    href={SHOP_ROUTES.category(category.slug)}
+                    className={footerLink}
+                  >
                     {category.name}
                   </Link>
                 </li>
@@ -178,7 +218,10 @@ export function Footer({ shopName, company, supportEmail, categories, tax, year 
             {company.phone ? (
               <li className="text-sm text-muted-foreground">
                 {t("phone")}:{" "}
-                <a href={`tel:${company.phone.replace(/[^\d+]/g, "")}`} className={footerLink}>
+                <a
+                  href={`tel:${company.phone.replace(/[^\d+]/g, "")}`}
+                  className={footerLink}
+                >
                   {company.phone}
                 </a>
               </li>
