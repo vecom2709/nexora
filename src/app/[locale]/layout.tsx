@@ -17,6 +17,7 @@ import { env } from "@/lib/env";
 import { PATHNAME_HEADER } from "@/lib/ui/csp";
 import { CART_COOKIE } from "@/lib/ui/routes";
 import { loadOr, readTheme } from "@/lib/ui/server";
+import { isBackofficeRole } from "@/lib/permissions";
 import { getCurrentUser } from "@/server/auth";
 import { listBestsellers, listCategories, listProducts } from "@/server/catalog";
 import { getCart } from "@/server/checkout";
@@ -112,6 +113,7 @@ export default async function LocaleLayout({ children, params }: LayoutParams & 
               wishlistCount={wishlistCount}
               discover={{ bestsellers: hasBestsellers, offers: hasOffers }}
               theme={theme.choice}
+              backoffice={user !== null && isBackofficeRole(user.role)}
             />
             <main id="main" tabIndex={-1} className="flex-1 outline-none">
               {children}

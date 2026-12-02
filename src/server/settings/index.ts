@@ -3,9 +3,23 @@ import { z } from "zod";
 import { getDb } from "@/db";
 import { settings as settingsTable } from "@/db/schema";
 import { EU_COUNTRIES, SUPPORTED_LOCALES } from "@/lib/countries";
+import { MEDIA_NAME_RE } from "@/lib/media";
 
 /** manual = alles von Hand, semi = Vorschlaege mit Freigabe, autopilot = automatisch innerhalb der Limits. */
 const CONTROL_MODES = ["manual", "semi", "autopilot"] as const;
+
+/** Dateiname aus der Medienbibliothek oder leer. */
+const mediaNameSchema = z.union([z.literal(""), z.string().regex(MEDIA_NAME_RE)]).default("");
+
+/** Freitext je Shop-Sprache (fehlende Sprachen = leer). */
+function localizedTextSchema(max: number) {
+  return z
+    .object(Object.fromEntries(SUPPORTED_LOCALES.map((locale) => [locale, z.string().max(max).default("")])) as Record<
+      (typeof SUPPORTED_LOCALES)[number],
+      z.ZodDefault<z.ZodString>
+    >)
+    .prefault({});
+}
 
 const addressSchema = z.object({
   line1: z.string().default(""),
@@ -163,6 +177,31 @@ export const shopSettingsSchema = z.object({
     .object({
       /** Produkte ohne vollstaendige GPSR-Angaben nicht verkaufen. */
       blockWithoutGpsr: z.boolean().default(true),
+    })
+    .prefault({}),
+
+  /**
+   * Gestaltung der Startseite mit eigenen Bildern aus der Medienbibliothek (Dateiname, leer = nicht gesetzt).
+   * Ohne Bild bzw. ohne Text erscheint der jeweilige Teil nicht - es gibt keine Platzhalter.
+   */
+  storefront: z
+    .object({
+      hero: z
+        .object({
+          image: mediaNameSchema,
+          /** Wie deutlich das Hintergrundbild hinter dem Logo sichtbar ist. */
+          intensity: z.enum(["subtle", "medium", "strong"]).default("medium"),
+        })
+        .prefault({}),
+      brand: z
+        .object({
+          image: mediaNameSchema,
+          /** Texte je Sprache; fehlt eine Sprache, gilt die Standardsprache des Shops. */
+          eyebrow: localizedTextSchema(60),
+          title: localizedTextSchema(120),
+          text: localizedTextSchema(600),
+        })
+        .prefault({}),
     })
     .prefault({}),
 });

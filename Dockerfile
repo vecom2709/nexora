@@ -64,6 +64,8 @@ COPY --from=build --chown=node:node /app/scripts/healthcheck.mjs ./ops/healthche
 RUN mkdir -p .next/cache && chown node:node .next/cache
 # Zielordner der Sicherungen (in docker-compose.yml als Volume "backups" eingebunden; das Volume erbt diese Rechte).
 RUN mkdir -p /app/backups && chown node:node /app/backups && chmod 700 /app/backups
+# Medienbibliothek (in docker-compose.yml als Volume "media" eingebunden; das Volume erbt diese Rechte).
+RUN mkdir -p /app/media && chown node:node /app/media
 
 # Commit des Programmstands fuer den Systemstatus der Verwaltung (leer = "unbekannt"). Bewusst spaet im Ablauf,
 # damit ein neuer Commit die zwischengespeicherten Schichten davor nicht ungueltig macht.

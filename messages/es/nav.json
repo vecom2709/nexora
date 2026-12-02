@@ -10,6 +10,7 @@
     "open": "Abrir la búsqueda"
   },
   "account": "Cuenta",
+  "admin": "Administración",
   "cart": "Cesta",
   "cartCount": "{count, plural, =0 {Cesta, vacía} one {Cesta, # artículo} other {Cesta, # artículos}}",
   "wishlist": "Favoritos",

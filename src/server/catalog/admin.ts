@@ -13,6 +13,7 @@ import {
   variants,
 } from "@/db/schema";
 import type { Locale } from "@/lib/countries";
+import { isMediaUrl } from "@/lib/media";
 import { netFromGross, roundHalfUp } from "@/lib/money";
 import { DomainError, type VatClass } from "@/server/contracts";
 import { getSettings } from "@/server/settings";
@@ -156,6 +157,13 @@ export function isHttpsUrl(value: string): boolean {
 }
 
 const httpsUrlSchema = z.string().trim().min(1).max(2048).refine(isHttpsUrl, { message: "Nur https-URLs sind erlaubt" });
+/** Kategoriebild: https-URL oder ein Bild aus der eigenen Medienbibliothek ("/media/<name>"). */
+const categoryImageSchema = z
+  .string()
+  .trim()
+  .min(1)
+  .max(2048)
+  .refine((value) => isHttpsUrl(value) || isMediaUrl(value), { message: "Nur https-URLs oder Bilder aus der Medienbibliothek (/media/…) sind erlaubt" });
 
 const vatClassSchema = z.enum(["standard", "reduced", "super_reduced", "zero"]);
 const statusSchema = z.enum(["draft", "active", "archived"]);
@@ -251,7 +259,7 @@ const createCategorySchema = z.object({
   slug: z.string().trim().min(1).max(200).optional(),
   parentId: uuidSchema.nullable().optional(),
   position: z.number().int().min(0).max(100_000).default(0),
-  imageUrl: httpsUrlSchema.nullable().optional(),
+  imageUrl: categoryImageSchema.nullable().optional(),
   active: z.boolean().default(true),
   translations: z.array(categoryTranslationSchema).min(1).max(20),
 });
@@ -260,7 +268,7 @@ const updateCategorySchema = z.object({
   slug: z.string().trim().min(1).max(200).optional(),
   parentId: uuidSchema.nullable().optional(),
   position: z.number().int().min(0).max(100_000).optional(),
-  imageUrl: httpsUrlSchema.nullable().optional(),
+  imageUrl: categoryImageSchema.nullable().optional(),
   active: z.boolean().optional(),
 });
 

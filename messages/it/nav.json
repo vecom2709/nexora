@@ -10,6 +10,7 @@
     "open": "Apri la ricerca"
   },
   "account": "Account",
+  "admin": "Area amministrazione",
   "cart": "Carrello",
   "cartCount": "{count, plural, =0 {Carrello, vuoto} one {Carrello, # articolo} other {Carrello, # articoli}}",
   "wishlist": "Preferiti",

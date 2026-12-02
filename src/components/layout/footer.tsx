@@ -6,7 +6,7 @@ import { taxHint, type TaxHint } from "@/components/shop/catalog/listing";
 import { Container } from "@/components/ui/layout";
 import { Link } from "@/i18n/navigation";
 import { countryName } from "@/lib/countries";
-import { SHOP_ROUTES } from "@/lib/ui/routes";
+import { ADMIN_ROUTES, SHOP_ROUTES } from "@/lib/ui/routes";
 import { LocaleSwitcher } from "./locale-switcher";
 
 /** Firmenangaben aus den Einstellungen (settings.company); leere Felder werden nicht angezeigt. */
@@ -207,6 +207,12 @@ export function Footer({
                 </Link>
               </li>
             ))}
+            <li>
+              {/* Verwaltung ist nicht sprachabhaengig: normaler Link statt des i18n-Links; ohne Anmeldung fuehrt er zur Anmeldeseite. */}
+              <a href={ADMIN_ROUTES.dashboard} className={footerLink} rel="nofollow">
+                {t("admin")}
+              </a>
+            </li>
             {contactEmail ? (
               <li className="text-sm text-muted-foreground">
                 {t("email")}:{" "}

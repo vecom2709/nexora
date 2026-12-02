@@ -3,6 +3,7 @@
   "tabsLabel": "Sezioni delle impostazioni",
   "tabs": {
     "shop": "Negozio",
+    "storefront": "Pagina iniziale",
     "company": "Azienda",
     "tax": "Imposte",
     "vatRates": "Aliquote IVA",

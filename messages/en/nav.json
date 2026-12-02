@@ -10,6 +10,7 @@
     "open": "Open search"
   },
   "account": "Account",
+  "admin": "Admin area",
   "cart": "Cart",
   "cartCount": "{count, plural, =0 {Cart, empty} one {Cart, # item} other {Cart, # items}}",
   "wishlist": "Wishlist",

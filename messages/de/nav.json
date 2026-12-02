@@ -10,6 +10,7 @@
     "open": "Suche öffnen"
   },
   "account": "Konto",
+  "admin": "Verwaltung",
   "cart": "Warenkorb",
   "cartCount": "{count, plural, =0 {Warenkorb, leer} one {Warenkorb, # Artikel} other {Warenkorb, # Artikel}}",
   "wishlist": "Wunschliste",

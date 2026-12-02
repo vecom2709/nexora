@@ -1,9 +1,9 @@
-import { GitCompareArrows, Heart, ShoppingBag, User } from "lucide-react";
+import { GitCompareArrows, Heart, LayoutDashboard, ShoppingBag, User } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { BrandLogo } from "@/components/brand/logo";
 import { Container } from "@/components/ui/layout";
 import { Link } from "@/i18n/navigation";
-import { SHOP_ROUTES } from "@/lib/ui/routes";
+import { ADMIN_ROUTES, SHOP_ROUTES } from "@/lib/ui/routes";
 import type { ThemeChoice } from "@/lib/ui/theme";
 import { LocaleSwitcher } from "./locale-switcher";
 import { MobileMenu } from "./mobile-menu";
@@ -31,6 +31,8 @@ export type HeaderProps = {
   discover: DiscoverAvailability;
   /** Aktuelle Darstellungswahl laut Cookie. */
   theme: ThemeChoice;
+  /** Angemeldetes Konto der Verwaltung (Eigentuemer, Admin, Mitarbeiter): zeigt den Weg in die Verwaltung. */
+  backoffice?: boolean;
 };
 
 const iconLink =
@@ -50,6 +52,7 @@ export function Header({
   wishlistCount,
   discover,
   theme,
+  backoffice = false,
 }: HeaderProps) {
   const t = useTranslations("nav");
   const common = useTranslations("common");
@@ -150,6 +153,12 @@ export function Header({
               </span>
             ) : null}
           </Link>
+          {backoffice ? (
+            // Verwaltung ist nicht sprachabhaengig: normaler Link statt des i18n-Links.
+            <a href={ADMIN_ROUTES.dashboard} aria-label={t("admin")} title={t("admin")} className={`${iconLink} text-gold`}>
+              <LayoutDashboard aria-hidden="true" className="size-5" />
+            </a>
+          ) : null}
           <Link
             href={SHOP_ROUTES.account}
             aria-label={t("account")}

@@ -201,6 +201,10 @@ const MODULE_ERROR_CODES = [
  * messages/<locale>/errors.json (alle fuenf Sprachen) - sonst schlaegt tests/integration/error-codes.test.ts fehl.
  */
 const NEXORA_ERROR_CODES = [
+  // media
+  "media_invalid_image",
+  "media_not_found",
+  "media_in_use",
   // auth
   "last_owner",
   // control

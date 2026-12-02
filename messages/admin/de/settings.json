@@ -3,6 +3,7 @@
   "tabsLabel": "Bereiche der Einstellungen",
   "tabs": {
     "shop": "Shop",
+    "storefront": "Startseite",
     "company": "Unternehmen",
     "tax": "Steuern",
     "vatRates": "Steuersätze",

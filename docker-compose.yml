@@ -36,6 +36,8 @@ x-app-env: &app-env
   TRUST_PROXY: "true"
   # Zielordner der Sicherungen (Volume "backups", in app und worker eingebunden).
   BACKUP_DIR: /app/backups
+  # Eigene Bilder aus der Medienbibliothek (Volume "media", nur im Dienst app eingebunden).
+  MEDIA_DIR: /app/media
 
 services:
   db:
@@ -95,6 +97,7 @@ services:
     # "Jetzt sichern" ohne laufenden Worker sichert direkt im Shop-Prozess - in dasselbe Volume wie der Worker.
     volumes:
       - backups:/app/backups
+      - media:/app/media
     depends_on:
       db:
         condition: service_healthy
@@ -167,5 +170,6 @@ networks:
 volumes:
   db-data:
   backups:
+  media:
   caddy-data:
   caddy-config:

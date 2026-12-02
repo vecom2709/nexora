@@ -22,6 +22,7 @@ const S = OPS_ROUTES.settings;
 /** Reiter der Einstellungen (bestehende plus NEXORA-Bereiche). */
 export const SETTINGS_TABS = {
   shop: S,
+  storefront: `${S}/storefront`,
   company: `${S}/company`,
   tax: `${S}/tax`,
   vatRates: `${S}/vat-rates`,

@@ -5,6 +5,7 @@
  */
 import { z } from "zod";
 import { SUPPORTED_LOCALES } from "@/lib/countries";
+import { isMediaUrl } from "@/lib/media";
 import { parseDecimalToCents } from "@/lib/money";
 import { zonedDateTimeToUtc } from "./dates";
 
@@ -218,14 +219,15 @@ export const optionalDateTimeField = z
     return date;
   });
 
-const optionalHttpsUrl = z
+/** Kategoriebild: https-Adresse oder eigenes Bild aus der Medienbibliothek. */
+const optionalImageUrl = z
   .string()
   .trim()
   .max(2048, "Höchstens 2048 Zeichen.")
   .transform((value, ctx): string | null => {
     if (value === "") return null;
-    if (!isHttpsUrl(value)) {
-      ctx.addIssue({ code: "custom", message: "Nur https-Adressen sind erlaubt." });
+    if (!isHttpsUrl(value) && !isMediaUrl(value)) {
+      ctx.addIssue({ code: "custom", message: "Nur https-Adressen oder Bilder aus der Medienbibliothek (/media/…) sind erlaubt." });
       return z.NEVER;
     }
     return value;
@@ -526,7 +528,7 @@ const categoryBaseShape = {
   slug: slugField,
   parentId: optionalIdField,
   position: intField({ fallback: 0, max: 100_000 }),
-  imageUrl: optionalHttpsUrl,
+  imageUrl: optionalImageUrl,
   active: checkboxField,
 };
 

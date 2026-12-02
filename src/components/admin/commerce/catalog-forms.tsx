@@ -80,8 +80,8 @@ export function CategoryForm({
         <Field label="Position" hint="Kleinere Zahlen stehen weiter vorn. Die Reihenfolge lässt sich auch in der Liste ändern." error={error("position")}>
           <Input name="position" defaultValue={values.position} inputMode="numeric" autoComplete="off" className="tabular-nums" />
         </Field>
-        <Field label="Bild-Adresse" optionalLabel="optional" hint="Nur https-Adressen." error={error("imageUrl")}>
-          <Input name="imageUrl" type="url" defaultValue={values.imageUrl} maxLength={2048} autoComplete="off" spellCheck={false} />
+        <Field label="Bild-Adresse" optionalLabel="optional" hint="https-Adresse oder ein Bild aus der Medienbibliothek (Einstellungen → Startseite → „Adresse kopieren“, beginnt mit /media/)." error={error("imageUrl")}>
+          <Input name="imageUrl" type="text" defaultValue={values.imageUrl} maxLength={2048} autoComplete="off" spellCheck={false} />
         </Field>
       </FormGrid>
       <Checkbox

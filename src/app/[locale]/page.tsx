@@ -22,6 +22,8 @@ import {
   listBestsellers,
   listProducts,
 } from "@/server/catalog";
+import { mediaUrl } from "@/lib/media";
+import { mediaExists } from "@/server/media";
 import { getSettings } from "@/server/settings";
 
 type PageProps = { params: Promise<{ locale: string }> };
@@ -33,6 +35,9 @@ const FEATURED_COUNT = 4;
 const LATEST_COUNT = 8;
 const BESTSELLER_COUNT = 4;
 const OFFERS_COUNT = 4;
+
+/** Deckkraft des eigenen Hintergrundbildes im Hero (Einstellungen -> Startseite). */
+const HERO_IMAGE_OPACITY = { subtle: "opacity-30", medium: "opacity-50", strong: "opacity-75" } as const;
 
 /** Lage der (bis zu drei) Produktbilder im Hero: gestaffelt, leicht ueberlappend. */
 const HERO_FRAMES = [
@@ -81,6 +86,19 @@ export default async function HomePage({ params }: PageProps) {
     ]);
 
   const brand = isBrandName(settings.shop.name);
+
+  // Eigene Bilder der Startseite: nur zeigen, wenn die Datei wirklich vorhanden ist (kein kaputtes Bild).
+  const { hero: heroSettings, brand: brandSettings } = settings.storefront;
+  const pick = (texts: Record<string, string>) => (texts[locale] ?? "").trim() || (texts[settings.shop.defaultLocale] ?? "").trim();
+  const brandTitle = pick(brandSettings.title);
+  const [heroImageOk, brandImageOk] = await Promise.all([
+    heroSettings.image ? mediaExists(heroSettings.image) : Promise.resolve(false),
+    brandSettings.image && brandTitle ? mediaExists(brandSettings.image) : Promise.resolve(false),
+  ]);
+  const heroBackground = heroImageOk ? mediaUrl(heroSettings.image) : null;
+  const brandStory = brandImageOk
+    ? { image: mediaUrl(brandSettings.image), eyebrow: pick(brandSettings.eyebrow), title: brandTitle, text: pick(brandSettings.text) }
+    : null;
   const heroImages = featured.items
     .filter((product) => product.imageUrl)
     .slice(0, HERO_FRAMES.length);
@@ -105,6 +123,21 @@ export default async function HomePage({ params }: PageProps) {
         aria-labelledby="hero-heading"
         className="brand-stage relative isolate overflow-hidden"
       >
+        {heroBackground ? (
+          // Eigenes Stimmungsbild (Medienbibliothek), abgedunkelt, damit Logo und Text lesbar bleiben.
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-20 bg-[#0a0a0a]">
+            <Image
+              src={heroBackground}
+              alt=""
+              fill
+              priority
+              unoptimized
+              sizes="100vw"
+              className={cn("object-cover motion-safe:animate-fade-in", HERO_IMAGE_OPACITY[heroSettings.intensity])}
+            />
+            <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_65%_at_50%_45%,rgb(10_10_10/0.25),rgb(10_10_10/0.9))]" />
+          </div>
+        ) : null}
         {/* Lichtgestaltung: ein weicher goldener Lichtkegel von oben und eine feine Horizontlinie wie im Logo. */}
         <div
           aria-hidden="true"
@@ -242,6 +275,36 @@ export default async function HomePage({ params }: PageProps) {
             className="mt-10"
           />
         </Container>
+      ) : null}
+
+      {brandStory ? (
+        <section aria-labelledby="brand-story-heading" className="brand-stage relative isolate overflow-hidden border-y border-border">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(45%_70%_at_85%_50%,rgb(212_175_55/0.10),transparent_70%)]"
+          />
+          <Container className="grid items-center gap-10 py-section lg:grid-cols-2 lg:gap-16">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-gold/25 shadow-2xl sm:aspect-[4/3] lg:aspect-[4/5]">
+              <Image src={brandStory.image} alt="" fill unoptimized sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+              <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+            </div>
+            <div className="flex flex-col gap-5">
+              {brandStory.eyebrow ? (
+                <p className="text-xs font-semibold tracking-eyebrow text-gold uppercase">{brandStory.eyebrow}</p>
+              ) : null}
+              <h2
+                id="brand-story-heading"
+                className="font-display text-3xl leading-tight font-medium tracking-display text-balance text-foreground sm:text-5xl"
+              >
+                {brandStory.title}
+              </h2>
+              <span aria-hidden="true" className="h-px w-16 bg-gradient-to-r from-gold to-transparent" />
+              {brandStory.text ? (
+                <p className="max-w-prose text-base leading-relaxed whitespace-pre-line text-muted-foreground sm:text-lg">{brandStory.text}</p>
+              ) : null}
+            </div>
+          </Container>
+        </section>
       ) : null}
 
       {bestsellers.length > 0 ? (
