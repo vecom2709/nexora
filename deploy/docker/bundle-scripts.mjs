@@ -40,9 +40,17 @@ const result = await build({
   tsconfig: path.join(root, "tsconfig.json"),
   // Muss mit serverExternalPackages in next.config.ts uebereinstimmen.
   external: ["@electric-sql/pglite", "pg", "pg-native", "pdf-lib", "nodemailer"],
-  // Gebuendelte CommonJS-Pakete rufen require() auf; in ES-Modulen muss es bereitgestellt werden.
+  // Gebuendelte CommonJS-Pakete rufen require() auf und lesen __dirname/__filename (z. B. @next/env);
+  // in ES-Modulen gibt es beides nicht, deshalb stellt der Banner sie bereit.
   banner: {
-    js: 'import { createRequire as __opsCreateRequire } from "node:module";\nconst require = __opsCreateRequire(import.meta.url);',
+    js: [
+      'import { createRequire as __opsCreateRequire } from "node:module";',
+      'import { fileURLToPath as __opsFileURLToPath } from "node:url";',
+      'import { dirname as __opsDirname } from "node:path";',
+      "const require = __opsCreateRequire(import.meta.url);",
+      "const __filename = __opsFileURLToPath(import.meta.url);",
+      "const __dirname = __opsDirname(__filename);",
+    ].join("\n"),
   },
   legalComments: "none",
   logLevel: "warning",

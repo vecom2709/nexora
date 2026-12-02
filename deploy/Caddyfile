@@ -12,6 +12,11 @@
 	email {$ACME_EMAIL}
 }
 
+# www-Variante dauerhaft auf die Hauptdomain umleiten (braucht einen DNS-Eintrag fuer www).
+www.{$SHOP_DOMAIN} {
+	redir https://{$SHOP_DOMAIN}{uri} permanent
+}
+
 {$SHOP_DOMAIN} {
 	encode zstd gzip
 
