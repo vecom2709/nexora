@@ -1,0 +1,31 @@
+# Vorlage fuer lokale Abweichungen. Bei Bedarf kopieren:
+#
+#   cp docker-compose.override.example.yml docker-compose.override.yml
+#
+# "docker compose" liest docker-compose.override.yml automatisch zusaetzlich ein.
+# Die Kopie nicht einchecken. Nicht benoetigte Abschnitte loeschen oder auskommentieren.
+#
+# HINWEIS: Wie docker-compose.yml bis zum ersten Lauf mit Docker ungeprueft.
+#
+# Probelauf auf dem eigenen Rechner ohne Domain: dafuer ist keine Override-Datei noetig.
+# In .env SHOP_DOMAIN=localhost setzen; Caddy stellt dann ein selbst signiertes Zertifikat aus,
+# der Browser warnt einmalig. Aufruf: https://localhost
+
+services:
+  # Auf dem Server laeuft bereits ein eigener Reverse Proxy (z. B. nginx, siehe
+  # deploy/nginx.conf.example): Shop nur auf 127.0.0.1 veroeffentlichen und Caddy abschalten.
+  app:
+    ports:
+      - "127.0.0.1:3000:3000"
+    # Speichergrenze fuer einen kleinen Server (Wert anpassen).
+    mem_limit: 768m
+
+  caddy:
+    # Mit Profil startet Caddy nur noch auf ausdruecklichen Wunsch: docker compose --profile caddy up -d
+    profiles: ["caddy"]
+
+  worker:
+    mem_limit: 512m
+
+  db:
+    mem_limit: 512m

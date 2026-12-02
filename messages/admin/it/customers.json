@@ -1,0 +1,83 @@
+{
+  "list": {
+    "metaTitle": "Clienti",
+    "title": "Clienti",
+    "description": "Account cliente registrati con ordini, fatturato e richieste aperte.",
+    "filterLabel": "Cerca clienti",
+    "search": "Cerca",
+    "searchPlaceholder": "Nome o e-mail",
+    "filter": "Cerca",
+    "reset": "Azzera",
+    "emptyTitle": "Ancora nessun cliente",
+    "emptyFiltered": "Nessun cliente corrisponde alla ricerca.",
+    "emptyText": "Gli account cliente registrati compaiono qui.",
+    "unverified": "E-mail non confermata",
+    "none": "–",
+    "guestOrders": "Inoltre {count, plural, one {# ordine pagato come ospite} other {# ordini pagati come ospite}} senza account (non in questo elenco).",
+    "revenueHint": "Fatturato = ordini pagati meno rimborsi, esclusi quelli annullati e non pagati.",
+    "results": "{count, plural, =0 {Nessun cliente} one {# cliente} other {# clienti}}",
+    "previous": "Indietro",
+    "next": "Avanti",
+    "pageOf": "Pagina {page} di {pages}",
+    "columns": {
+      "customer": "Cliente",
+      "since": "Cliente dal",
+      "orders": "Ordini",
+      "revenue": "Fatturato",
+      "lastOrder": "Ultimo ordine",
+      "tickets": "Richieste aperte"
+    }
+  },
+  "detail": {
+    "metaTitle": "Cliente",
+    "back": "Clienti",
+    "profile": "Dati anagrafici",
+    "email": "E-mail",
+    "name": "Nome",
+    "noName": "non indicato",
+    "since": "Cliente dal",
+    "verified": "Conferma e-mail",
+    "verifiedAt": "confermata il {date}",
+    "notVerified": "non confermata",
+    "language": "Lingua per le e-mail",
+    "preferredLanguage": "Lingua del negozio scelta",
+    "notChosen": "non scelta",
+    "marketing": "Consenso marketing",
+    "marketingSince": "dato il {date}",
+    "marketingNone": "nessuno",
+    "kpis": {
+      "revenue": "Fatturato",
+      "revenueHint": "pagato meno rimborsi",
+      "paidOrders": "Ordini pagati",
+      "refunded": "Rimborsato",
+      "openTickets": "Richieste aperte"
+    },
+    "orders": "Ordini",
+    "ordersEmpty": "Nessun ordine.",
+    "tickets": "Richieste",
+    "ticketsEmpty": "Nessuna richiesta.",
+    "returns": "Resi e reclami",
+    "returnsEmpty": "Nessun reso.",
+    "columns": {
+      "number": "Numero",
+      "date": "Data",
+      "status": "Stato",
+      "total": "Totale",
+      "refunded": "Rimborsato",
+      "subject": "Oggetto",
+      "type": "Tipo",
+      "order": "Ordine",
+      "lastActivity": "Ultima attività"
+    },
+    "orderStatus": {
+      "pending_payment": "In attesa di pagamento",
+      "paid": "Pagato",
+      "processing": "In lavorazione",
+      "shipped": "Spedito",
+      "delivered": "Consegnato",
+      "cancelled": "Annullato",
+      "refunded": "Rimborsato",
+      "partially_refunded": "Parzialmente rimborsato"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+# Pruefung bei jedem Push und Pull Request: Typen, Lint, Tests, Bau.
+# Kein Deployment, keine Geheimnisse. Die Werte im Docker-Probelauf werden je Lauf zufaellig erzeugt
+# und existieren nur in der Wegwerf-Umgebung des Laufs.
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Typen, Lint, Tests, Bau
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      # Bewusst ohne --ignore-scripts: derselbe Befehl wie in der Installationsanleitung und im Dockerfile,
+      # damit die Pruefung genau den Weg abdeckt, den der Betreiber geht.
+      - name: Abhaengigkeiten installieren
+        run: npm ci --no-audit --no-fund
+
+      - name: Typpruefung
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      # Die Tests laufen gegen eine eingebettete PostgreSQL-Datenbank im Arbeitsspeicher (PGlite).
+      - name: Tests
+        run: npm test
+
+      - name: Bau
+        run: npm run build
+
+      - name: Betriebsskripte buendeln
+        run: node deploy/docker/bundle-scripts.mjs .next/ops
+
+      - name: Shell-Skripte pruefen
+        run: |
+          bash -n scripts/backup.sh
+          bash -n scripts/restore.sh
+          bash -n install.sh
+          node --check scripts/healthcheck.mjs
+
+  # Abhaengigkeitsscan: bricht ab, sobald eine bekannte Schwachstelle der Stufe "high" oder "critical" in den
+  # installierten Paketen steckt. Liest nur package-lock.json gegen die oeffentliche npm-Advisory-Datenbank;
+  # keine Geheimnisse, kein kostenpflichtiger Dienst.
+  audit:
+    name: Abhaengigkeitsscan (npm audit)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: npm audit
+        run: npm audit --audit-level=high
+
+  docker:
+    name: Docker-Image und Compose-Probelauf
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Wegwerf-Konfiguration erzeugen
+        run: |
+          grep -vE '^(APP_SECRET|CRON_SECRET)=' .env.example > .env
+          {
+            echo "SHOP_DOMAIN=localhost"
+            echo "ACME_EMAIL=ci@example.invalid"
+            echo "POSTGRES_PASSWORD=$(openssl rand -hex 24)"
+            echo "APP_SECRET=$(openssl rand -base64 48 | tr -d '\n=+/')"
+            echo "CRON_SECRET=$(openssl rand -hex 24)"
+          } >> .env
+
+      - name: Compose-Datei pruefen
+        run: docker compose config --quiet
+
+      - name: Image bauen
+        run: docker compose build app
+
+      # Startet auch den einmaligen Dienst "migrate" (Migration + Grunddaten), von dem app und worker abhaengen.
+      - name: Datenbank, Migration, Shop und Worker starten
+        run: docker compose up -d db app worker
+
+      - name: Auf den Healthcheck warten
+        run: |
+          for attempt in $(seq 1 45); do
+            if docker compose exec -T app node ops/healthcheck.mjs --quiet; then
+              echo "Shop antwortet nach Versuch $attempt."
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Shop wurde nicht gesund."
+          exit 1
+
+      - name: Worker laeuft
+        run: docker compose ps --status running --services | grep -qx worker
+
+      - name: Caddyfile pruefen
+        run: docker compose run --rm --no-deps caddy caddy validate --config /etc/caddy/Caddyfile
+
+      - name: Protokolle bei Fehler
+        if: failure()
+        run: docker compose logs --no-color --tail 200
+
+      - name: Aufraeumen
+        if: always()
+        run: docker compose down --volumes

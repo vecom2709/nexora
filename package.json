@@ -14,10 +14,10 @@
     "lint": "eslint .",
     "test": "vitest run",
     "db:generate": "drizzle-kit generate",
-    "db:migrate": "tsx scripts/migrate.ts",
-    "db:seed": "tsx scripts/seed.ts",
-    "worker": "tsx scripts/worker.ts",
-    "admin:create": "tsx scripts/create-admin.ts"
+    "db:migrate": "tsx --conditions=react-server scripts/migrate.ts",
+    "worker": "tsx --conditions=react-server scripts/worker.ts",
+    "admin:create": "tsx --conditions=react-server scripts/create-admin.ts",
+    "setup": "tsx --conditions=react-server scripts/setup.ts"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.1",

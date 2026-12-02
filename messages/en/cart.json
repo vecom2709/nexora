@@ -1,0 +1,45 @@
+{
+  "title": "Shopping cart",
+  "itemCount": "{count, plural, one {# item} other {# items}}",
+  "itemsHeading": "Items in your cart",
+  "continueShopping": "Continue shopping",
+  "checkout": "Proceed to checkout",
+  "checkoutBlocked": "Please remove or adjust the unavailable items to proceed to checkout.",
+  "empty": {
+    "title": "Your cart is empty",
+    "text": "You haven't added any items yet. Take a look around our range.",
+    "action": "Discover products"
+  },
+  "unavailable": {
+    "title": "Some items are no longer available",
+    "text": "{count, plural, one {One item in your cart is no longer available in the requested quantity.} other {# items in your cart are no longer available in the requested quantity.}} Please adjust the quantity or remove the affected items to continue."
+  },
+  "line": {
+    "unitPrice": "Unit price: {price}",
+    "total": "Line total",
+    "unavailable": "Unavailable",
+    "unavailableHint": "This item can no longer be ordered. Please remove it to continue.",
+    "insufficientStock": "Quantity not available",
+    "insufficientStockHint": "{count, plural, one {Only # left in stock.} other {Only # left in stock.}}",
+    "quantityOf": "Quantity of {name}",
+    "reduceTo": "{count, plural, one {Reduce to # piece} other {Reduce to # pieces}}",
+    "removeItem": "Remove {name} from cart"
+  },
+  "discount": {
+    "label": "Discount code",
+    "placeholder": "Enter code",
+    "apply": "Apply",
+    "applied": "Applied discount code",
+    "remove": "Remove discount code {code}",
+    "empty": "Please enter a discount code."
+  },
+  "summary": {
+    "title": "Summary",
+    "subtotal": "Subtotal",
+    "discount": "Discount ({code})",
+    "shipping": "Shipping",
+    "shippingAtCheckout": "Calculated at checkout",
+    "total": "Estimated total",
+    "note": "Shipping costs and the final amount, including any taxes, are calculated at checkout based on the delivery country."
+  }
+}

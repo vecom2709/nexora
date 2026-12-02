@@ -1,0 +1,39 @@
+{
+  "newsletter": {
+    "metaTitle": "Newsletter",
+    "eyebrow": "Newsletter",
+    "title": "News and offers by email",
+    "intro": "Sign up to receive product news and offers. You will first receive an email to confirm your subscription (double opt-in).",
+    "emailLabel": "Email address",
+    "consentLabel": "I agree to receive marketing emails. I can withdraw my consent at any time using the link in every email.",
+    "privacyHint": "How we process your data:",
+    "privacyLink": "Privacy policy",
+    "submit": "Subscribe",
+    "successTitle": "Please check your inbox",
+    "successText": "If the address is valid, we have sent you an email with a confirmation link. Your subscription only becomes active once confirmed.",
+    "honeypot": "Leave this field empty"
+  },
+  "confirm": {
+    "metaTitle": "Confirm subscription",
+    "title": "Confirm your subscription",
+    "intro": "Please confirm that you want to receive marketing emails.",
+    "button": "Confirm subscription",
+    "successTitle": "Subscription confirmed",
+    "successText": "Thank you! From now on you will receive our emails. You can unsubscribe at any time using the link in every email.",
+    "missingTitle": "Invalid link",
+    "missingText": "The confirmation link is incomplete. Open the link directly from the email or sign up again.",
+    "newsletterLink": "Go to sign-up",
+    "homeLink": "Back to the shop"
+  },
+  "unsubscribe": {
+    "metaTitle": "Unsubscribe",
+    "title": "Unsubscribe from marketing emails",
+    "intro": "You will no longer receive marketing emails. Emails about your orders will still be sent.",
+    "button": "Unsubscribe",
+    "successTitle": "You have been unsubscribed",
+    "successText": "Your withdrawal has been recorded. You will no longer receive marketing emails.",
+    "missingTitle": "Invalid link",
+    "missingText": "The unsubscribe link is incomplete. Open the link directly from the latest email you received.",
+    "homeLink": "Back to the shop"
+  }
+}

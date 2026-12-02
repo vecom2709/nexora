@@ -1,0 +1,20 @@
+{
+  "button": {
+    "add": "Guardar en favoritos",
+    "remove": "Quitar de favoritos",
+    "added": "{name} está en tus favoritos",
+    "removed": "{name} quitado de tus favoritos",
+    "view": "Ver favoritos"
+  },
+  "page": {
+    "title": "Mis favoritos",
+    "count": "{count, plural, one {# producto guardado} other {# productos guardados}}",
+    "guestHint": "Sin iniciar sesión, la lista solo se guarda en este navegador. Inicia sesión para verla en todos tus dispositivos: se traslada automáticamente.",
+    "empty": {
+      "title": "Tu lista de favoritos está vacía",
+      "text": "Guarda los productos que te interesen con el corazón de la página del producto.",
+      "cta": "Ver productos"
+    },
+    "remove": "Quitar"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "actions": {
+    "add": "Ajouter",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "confirm": "Confirmer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "back": "Retour",
+    "next": "Suivant",
+    "continue": "Continuer",
+    "retry": "Réessayer",
+    "search": "Rechercher",
+    "apply": "Appliquer",
+    "remove": "Retirer",
+    "showMore": "Afficher plus",
+    "showLess": "Afficher moins",
+    "submit": "Envoyer",
+    "view": "Voir",
+    "download": "Télécharger",
+    "copy": "Copier",
+    "copied": "Copié"
+  },
+  "a11y": {
+    "skipToContent": "Aller au contenu",
+    "loading": "Chargement…",
+    "required": "Champ obligatoire",
+    "optional": "facultatif",
+    "quantity": "Quantité",
+    "increaseQuantity": "Augmenter la quantité",
+    "decreaseQuantity": "Diminuer la quantité",
+    "dismiss": "Fermer le message",
+    "breadcrumb": "Fil d’Ariane",
+    "notifications": "Notifications",
+    "newWindow": "s’ouvre dans une nouvelle fenêtre",
+    "dataTable": "Données sous forme de tableau"
+  },
+  "pagination": {
+    "label": "Pagination",
+    "previous": "Page précédente",
+    "next": "Page suivante",
+    "page": "Page {page}",
+    "current": "Page {page}, page actuelle",
+    "summary": "Page {page} sur {total}"
+  },
+  "price": {
+    "from": "à partir de {price}",
+    "regular": "Prix habituel",
+    "sale": "Prix actuel",
+    "lowest30": "Prix le plus bas des 30 derniers jours",
+    "lowest30Value": "Prix le plus bas des 30 derniers jours : {price}",
+    "free": "Gratuit"
+  },
+  "theme": {
+    "label": "Apparence",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système",
+    "current": "Apparence : {theme}"
+  },
+  "locale": {
+    "label": "Langue",
+    "current": "Langue : {language}"
+  },
+  "cookie": {
+    "title": "Cookies strictement nécessaires",
+    "text": "Cette boutique utilise uniquement des cookies strictement nécessaires : panier, connexion, langue et apparence. Aucun suivi n’est effectué.",
+    "dismiss": "J’ai compris",
+    "more": "Politique de confidentialité"
+  },
+  "status": {
+    "order": {
+      "pending_payment": "En attente de paiement",
+      "paid": "Payée",
+      "processing": "En préparation",
+      "shipped": "Expédiée",
+      "delivered": "Livrée",
+      "cancelled": "Annulée",
+      "refunded": "Remboursée",
+      "partially_refunded": "Partiellement remboursée"
+    },
+    "stock": {
+      "inStock": "En stock",
+      "outOfStock": "Indisponible",
+      "backorder": "Disponible sur commande",
+      "low": "{count, plural, one {Plus que # exemplaire} other {Plus que # exemplaires}}"
+    }
+  },
+  "confirm": {
+    "title": "Confirmer l’opération ?",
+    "text": "Cette action est irréversible."
+  },
+  "empty": {
+    "title": "Aucun résultat",
+    "text": "Il n’y a rien à afficher pour le moment."
+  },
+  "form": {
+    "required": "Champ obligatoire",
+    "optional": "facultatif",
+    "saved": "Enregistré",
+    "sending": "Envoi en cours…"
+  },
+  "meta": {
+    "description": "Boutique en ligne. Paiement sécurisé et prix transparents.",
+    "descriptionEu": "Boutique en ligne avec livraison dans toute l’UE. Paiement sécurisé et prix transparents."
+  }
+}

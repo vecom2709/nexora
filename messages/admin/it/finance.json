@@ -1,0 +1,272 @@
+{
+  "access": {
+    "hint": "Questa pagina è riservata ai ruoli con permessi finanziari (titolare, amministratore, contabilità; commercialista in sola lettura)."
+  },
+  "readOnly": "Accesso in sola lettura – le modifiche spettano alla contabilità.",
+  "nav": {
+    "label": "Sezioni della finanza",
+    "dashboard": "Panoramica",
+    "journal": "Prima nota",
+    "periods": "Chiusura periodi",
+    "expenses": "Spese",
+    "reports": "Report",
+    "invoices": "Documenti",
+    "taxes": "Centro fiscale"
+  },
+  "presets": {
+    "label": "Scelta rapida del periodo",
+    "thisMonth": "Mese corrente",
+    "lastMonth": "Mese precedente",
+    "thisQuarter": "Trimestre corrente",
+    "thisYear": "Anno corrente",
+    "lastYear": "Anno precedente"
+  },
+  "filter": {
+    "label": "Filtri",
+    "from": "Dal",
+    "to": "Al",
+    "apply": "Applica",
+    "reset": "Reimposta",
+    "type": "Tipo di registrazione",
+    "allTypes": "Tutti i tipi",
+    "search": "Cerca nella descrizione",
+    "granularity": "Vista",
+    "invalidPeriod": "Il periodo non è valido (data iniziale dopo quella finale, data mancante o troppi giorni per la vista giornaliera) – viene mostrato il periodo predefinito."
+  },
+  "granularity": {
+    "day": "Giorno",
+    "week": "Settimana",
+    "month": "Mese",
+    "year": "Anno"
+  },
+  "regime": {
+    "forfettario": "Regime forfettario",
+    "ordinario": "Regime ordinario"
+  },
+  "ledgerTypes": {
+    "sale": "Vendita",
+    "refund": "Rimborso",
+    "stripe_fee": "Commissione Stripe",
+    "supplier_cost": "Acquisto merce",
+    "shipping_cost": "Spese di spedizione",
+    "expense": "Spesa",
+    "tax_payment": "Versamento imposte",
+    "payout": "Accredito",
+    "other": "Altro"
+  },
+  "metrics": {
+    "grossSalesCents": "Vendite lorde",
+    "refundsCents": "Resi/rimborsi",
+    "grossRevenueCents": "Ricavi lordi",
+    "outputVatCents": "IVA a debito",
+    "netRevenueCents": "Ricavi netti",
+    "purchaseCostCents": "Acquisto merce (fornitori)",
+    "shippingCostCents": "Spese di spedizione",
+    "stripeFeeCents": "Commissioni Stripe",
+    "contributionMarginCents": "Margine di contribuzione",
+    "advertisingCents": "Pubblicità",
+    "softwareHostingCents": "Software/hosting",
+    "otherExpensesCents": "Altre spese",
+    "operatingResultCents": "Risultato operativo"
+  },
+  "dashboard": {
+    "metaTitle": "Finanza",
+    "title": "Panoramica finanziaria",
+    "description": "Indicatori dalla prima nota per giorno, settimana, mese o anno. Ricavi al netto dei rimborsi, costi per tipo, margine di contribuzione e risultato operativo prima di imposte e contributi.",
+    "emptyTitle": "Nessuna registrazione nel periodo",
+    "emptyDescription": "Tra il {from} e il {to} non ci sono né ricavi né costi. La panoramica si popola con il primo ordine pagato o la prima spesa registrata.",
+    "toExpenses": "Vai alle spese",
+    "stats": {
+      "grossRevenueHint": "IVA inclusa, al netto dei rimborsi",
+      "netRevenueHint": "Senza IVA, al netto dei rimborsi",
+      "outputVatHint": "IVA esposta o IVA OSS",
+      "contributionHint": "Ricavi netti − acquisto merce − spedizione − Stripe",
+      "resultHint": "Margine di contribuzione − pubblicità − software/hosting − altre spese",
+      "taxReserve": "Accantonamento imposte (stima)",
+      "taxReserveConfigured": "Aliquota di accantonamento impostata {rate} sui ricavi netti",
+      "taxReserveForfettario": "Ricavi × coefficiente × imposta sostitutiva {rate}, senza deduzione INPS",
+      "taxReserveUnknown": "Sconosciuto – nel regime ordinario impostare un'aliquota di accantonamento (Impostazioni → Accantonamenti)",
+      "openLiabilities": "Debiti aperti",
+      "openLiabilitiesHint": "{count, plural, =0 {Nessun ordine fornitore aperto} one {# ordine fornitore aperto} other {# ordini fornitore aperti}} (in attesa, inviati, confermati) – situazione attuale"
+    },
+    "costBasisNet": "Costi al netto: nel regime ordinario l'IVA sugli acquisti è detraibile.",
+    "costBasisGross": "Costi al lordo: nel regime forfettario l'IVA sugli acquisti non è detraibile ed è quindi un costo.",
+    "chartRevenue": "Ricavi netti per periodo",
+    "chartResult": "Risultato operativo per periodo",
+    "chartTable": "Mostra i dati come tabella",
+    "chartEmpty": "Nessun dato nel periodo",
+    "period": "Periodo",
+    "tableTitle": "Indicatori per periodo",
+    "tableLabel": "Indicatori finanziari per periodo",
+    "total": "Totale",
+    "categoriesTitle": "Spese per categoria",
+    "categoriesDescription": "Attribuzione a pubblicità o software/hosting in base alla categoria della spesa.",
+    "category": "Categoria",
+    "group": "Gruppo",
+    "amount": "Importo",
+    "categoryUnknown": "sconosciuta (spesa eliminata)",
+    "noCategories": "Nessuna spesa nel periodo.",
+    "groups": {
+      "advertising": "Pubblicità",
+      "software_hosting": "Software/hosting",
+      "other": "Altro"
+    },
+    "lockedPeriods": "Mesi chiusi nel periodo: {periods}",
+    "disclaimer": "Analisi gestionale dalla prima nota. I valori fiscali sono stime e non un calcolo fiscale vincolante – da verificare con il commercialista.",
+    "export": "Esporta",
+    "exportPdf": "PDF",
+    "exportCsv": "CSV",
+    "exportXlsx": "Excel"
+  },
+  "export": {
+    "title": "Panoramica finanziaria",
+    "estimateNote": "Accantonamento imposte: stima.",
+    "generatedAt": "Generato il {date}",
+    "categoriesSheet": "Spese per categoria",
+    "unknown": "sconosciuto"
+  },
+  "journal": {
+    "metaTitle": "Prima nota",
+    "title": "Prima nota",
+    "description": "Tutte le registrazioni del periodo. Entrate positive, costi e rimborsi negativi; gli importi includono l'IVA esposta.",
+    "immutable": "Le registrazioni sono immodificabili. Le correzioni avvengono esclusivamente tramite storno (registrazione inversa) o registrazione di rettifica – entrambe con motivazione e protocollo.",
+    "empty": "Nessuna registrazione nel periodo.",
+    "csv": "Esporta CSV",
+    "columns": {
+      "date": "Data",
+      "type": "Tipo",
+      "description": "Descrizione",
+      "amount": "Importo",
+      "vat": "di cui IVA",
+      "references": "Documenti",
+      "status": "Stato",
+      "actions": "Azioni"
+    },
+    "refs": {
+      "order": "Ordine",
+      "invoice": "Documento",
+      "purchaseOrder": "Ordine fornitore",
+      "expense": "Spesa",
+      "payment": "Pagamento",
+      "refund": "Rimborso",
+      "none": "senza documento"
+    },
+    "badges": {
+      "reversed": "stornata",
+      "reversal": "Storno",
+      "manual": "Rettifica"
+    },
+    "sum": "Totale periodo",
+    "count": "{count, plural, one {# registrazione} other {# registrazioni}}",
+    "byType": "Totali per tipo di registrazione",
+    "reverse": {
+      "button": "Storna",
+      "summary": "Storno",
+      "reason": "Motivazione",
+      "reasonHint": "Almeno 5 caratteri; compare nella registrazione e nel protocollo.",
+      "date": "Data di registrazione dello storno",
+      "dateHint": "Vuoto = data della registrazione originale. Nei mesi chiusi lo storno non è possibile.",
+      "submit": "Registra storno",
+      "success": "Storno registrato."
+    },
+    "correction": {
+      "title": "Registrazione di rettifica",
+      "description": "Registrazione manuale di rettifica, ad es. spese bancarie o una commissione nota solo in seguito. Vendite e rimborsi nascono solo dai documenti.",
+      "date": "Data di registrazione",
+      "type": "Tipo di registrazione",
+      "text": "Descrizione",
+      "amount": "Importo in euro",
+      "amountHint": "Entrata positiva, uscita negativa (es. -12,50).",
+      "vat": "di cui IVA",
+      "vatHint": "Facoltativo, stesso segno dell'importo.",
+      "reason": "Motivazione",
+      "links": "Collegamento documenti (facoltativo)",
+      "linksHint": "ID del documento dalla relativa pagina di dettaglio; il collegamento viene verificato.",
+      "invoiceId": "ID documento",
+      "expenseId": "ID spesa",
+      "paymentId": "ID pagamento",
+      "orderId": "ID ordine",
+      "submit": "Registra rettifica",
+      "success": "Registrazione di rettifica creata."
+    }
+  },
+  "periods": {
+    "metaTitle": "Chiusura periodi",
+    "title": "Chiusura periodi",
+    "description": "I mesi chiusi non accettano nuove registrazioni né modifiche alle spese con data nel mese. Solo il titolare può riaprire; ogni modifica viene registrata nel protocollo.",
+    "year": "Anno",
+    "month": "Mese",
+    "status": "Stato",
+    "locked": "Chiuso",
+    "open": "Aperto",
+    "lockedAt": "Chiuso il",
+    "note": "Nota",
+    "actions": "Azioni",
+    "tableLabel": "Periodi contabili {year}",
+    "lock": {
+      "button": "Chiudi",
+      "note": "Nota (facoltativa)",
+      "confirmTitle": "Chiudere il mese {period}?",
+      "confirmText": "Dopo la chiusura non sono più possibili registrazioni e modifiche alle spese con data in questo mese, finché il titolare non lo riapre.",
+      "success": "Mese chiuso."
+    },
+    "unlock": {
+      "button": "Riapri",
+      "reason": "Motivazione",
+      "reasonHint": "Obbligatoria, almeno 5 caratteri; viene registrata nel protocollo.",
+      "success": "Mese riaperto.",
+      "ownerOnly": "Riapertura solo da parte del titolare"
+    }
+  },
+  "expenses": {
+    "historyTitle": "Cronologia modifiche",
+    "historyDescription": "Ogni modifica ed eliminazione con motivazione. La registrazione in prima nota non viene mai sovrascritta, ma stornata e registrata di nuovo.",
+    "historyEmpty": "Nessuna voce.",
+    "action": {
+      "create": "Creata",
+      "update": "Modificata",
+      "delete": "Eliminata"
+    },
+    "when": "Data e ora",
+    "what": "Modifica",
+    "reason": "Motivazione",
+    "changes": "Campi modificati",
+    "noReason": "–",
+    "reasonLabel": "Motivazione della modifica",
+    "reasonHint": "Obbligatoria, almeno 5 caratteri. Viene salvata nella cronologia modifiche.",
+    "deleteReasonLabel": "Motivazione dell'eliminazione",
+    "fields": {
+      "date": "Data",
+      "vendor": "Fornitore",
+      "description": "Descrizione",
+      "category": "Categoria",
+      "documentNumber": "Numero documento",
+      "netCents": "Imponibile",
+      "vatCents": "IVA",
+      "totalCents": "Totale",
+      "vendorCountry": "Paese"
+    }
+  },
+  "errors": {
+    "period_locked": "Il periodo contabile è chiuso. Registrazioni e modifiche con data in questo mese sono possibili solo dopo la riapertura da parte del titolare.",
+    "conflict": "La registrazione è già stata stornata oppure è essa stessa uno storno.",
+    "not_found": "Il record o il documento collegato non è stato trovato.",
+    "invalid_input": "I dati inseriti sono incompleti o non validi.",
+    "validation": "Controllare i campi evidenziati.",
+    "invalid_period": "Il periodo non è valido oppure non sono previsti versamenti.",
+    "invalid_transition": "Questo cambio di stato non è possibile.",
+    "forbidden": "Non si dispone dell'autorizzazione per questa azione.",
+    "unauthenticated": "Effettuare di nuovo l'accesso.",
+    "expense_not_found": "La spesa non è stata trovata.",
+    "expense_total_mismatch": "Il totale non corrisponde a imponibile e IVA.",
+    "f24_not_editable": "La bozza F24 è già approvata e non può più essere modificata.",
+    "f24_draft_not_found": "La bozza F24 non è stata trovata.",
+    "network": "Nessuna connessione al server. Riprovare.",
+    "field_invalid": "Controllare questo dato.",
+    "invalid_amount": "Inserire un importo come 123,45 (al massimo due decimali).",
+    "invalid_rate": "Inserire una percentuale come 24 o 24,48.",
+    "invalid_brackets": "Inserire gli scaglioni nel formato «limite;aliquota», ultima riga «;aliquota».",
+    "required": "Campo obbligatorio.",
+    "fallback": "L'azione non è riuscita. Riprovare."
+  }
+}

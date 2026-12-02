@@ -1,0 +1,151 @@
+{
+  "title": "Kasse",
+  "description": "Nur noch wenige Angaben, dann ist Ihre Bestellung vollständig.",
+  "submit": "Zahlungspflichtig bestellen",
+  "submitting": "Bestellung wird gesendet …",
+  "paymentNote": "Nach dem Klick werden Sie zur sicheren Zahlungsseite von Stripe weitergeleitet. Ihre Kartendaten werden nicht an unseren Shop übermittelt. Mehr dazu in der <privacy>Datenschutzerklärung</privacy>.",
+  "empty": {
+    "title": "Es gibt nichts zu bestellen",
+    "text": "Ihr Warenkorb ist leer. Legen Sie zuerst Artikel hinein, bevor Sie zur Kasse gehen.",
+    "action": "Produkte entdecken"
+  },
+  "cancelled": {
+    "title": "Zahlung abgebrochen",
+    "text": "Die Zahlung für die Bestellung {number} wurde nicht abgeschlossen, es wurde nichts abgebucht. Ihr Warenkorb ist weiterhin vorhanden – Sie können Ihre Angaben prüfen und es erneut versuchen."
+  },
+  "paymentUnavailable": {
+    "title": "Bestellungen sind derzeit nicht möglich",
+    "text": "Die Online-Zahlung steht im Moment nicht zur Verfügung, deshalb können wir keine Bestellungen annehmen. Ihr Warenkorb bleibt gespeichert – bitte versuchen Sie es später erneut.",
+    "short": "Bestellungen sind derzeit nicht möglich, weil die Online-Zahlung nicht zur Verfügung steht."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "description": "An diese Adresse senden wir die Bestellbestätigung und Neuigkeiten zum Versand.",
+    "email": "E-Mail-Adresse",
+    "emailHint": "Wir verwenden Ihre Adresse nur zur Abwicklung der Bestellung.",
+    "signInHint": "Sie haben bereits ein Konto? <link>Melden Sie sich an</link>, um Ihre gespeicherten Adressen zu verwenden."
+  },
+  "savedAddress": {
+    "label": "Gespeicherte Adresse",
+    "hint": "Wählen Sie eine Adresse aus Ihrem Konto oder füllen Sie die Felder unten aus.",
+    "placeholder": "Adresse auswählen"
+  },
+  "shipping": {
+    "title": "Lieferadresse"
+  },
+  "address": {
+    "country": "Land",
+    "countryPlaceholder": "Land auswählen",
+    "name": "Vor- und Nachname",
+    "company": "Firma",
+    "line1": "Straße und Hausnummer",
+    "line2": "Adresszusatz",
+    "postalCode": "Postleitzahl",
+    "postalCodeIt": "Postleitzahl (CAP)",
+    "city": "Ort",
+    "province": "Bundesland / Region",
+    "provinceIt": "Provinz",
+    "provinceItHint": "Kürzel mit zwei Buchstaben, z. B. MI",
+    "phone": "Telefon",
+    "phoneHint": "Für Rückfragen des Zustellers zur Lieferung."
+  },
+  "billing": {
+    "title": "Rechnung",
+    "customerType": "Ich bestelle als",
+    "private": "Privatperson",
+    "privateHint": "Kauf als Verbraucher",
+    "business": "Unternehmen",
+    "businessHint": "Kauf mit Umsatzsteuer-Identifikationsnummer",
+    "sameAsShipping": "Rechnungsadresse entspricht der Lieferadresse",
+    "addressTitle": "Rechnungsadresse"
+  },
+  "fiscal": {
+    "vatNumber": "Umsatzsteuer-Identifikationsnummer",
+    "vatNumberHint": "Mit Länderkürzel, z. B. DE123456789. Die Nummer wird im VIES-System der EU geprüft.",
+    "vatNumberIt": "Partita IVA (USt-IdNr.)",
+    "vatNumberItHint": "11 Ziffern, mit oder ohne Präfix IT.",
+    "sdiCode": "Codice destinatario (SdI-Code)",
+    "sdiCodeHint": "7 Zeichen. Alternativ die PEC-Adresse angeben.",
+    "pec": "PEC-Adresse",
+    "pecHint": "Alternativ zum Codice destinatario.",
+    "codiceFiscale": "Codice fiscale (Steuernummer)",
+    "codiceFiscaleHint": "Wird benötigt, um die Rechnung auf Ihren Namen auszustellen.",
+    "codiceFiscaleBusinessHint": "Nur angeben, wenn er von der Partita IVA abweicht.",
+    "invoiceRequested": "Ich möchte eine Rechnung erhalten",
+    "invoiceRequestedHint": "Ohne diese Option erhalten Sie einen Zahlungsbeleg."
+  },
+  "delivery": {
+    "title": "Versand",
+    "legend": "Versandart",
+    "days": "{count, plural, one {Voraussichtliche Lieferung in # Tag} other {Voraussichtliche Lieferung in # Tagen}}",
+    "daysRange": "Voraussichtliche Lieferung in {min}–{max} Tagen"
+  },
+  "note": {
+    "title": "Anmerkung",
+    "label": "Anmerkung zur Bestellung",
+    "hint": "Zum Beispiel Hinweise zur Zustellung. Höchstens {max} Zeichen."
+  },
+  "summary": {
+    "title": "Ihre Bestellung",
+    "quantityTimesPrice": "{quantity} × {price}",
+    "unavailable": "Nicht verfügbar",
+    "subtotal": "Zwischensumme",
+    "discount": "Rabatt ({code})",
+    "shipping": "Versand",
+    "shippingWith": "Versand ({method})",
+    "shippingPending": "Bitte Land wählen",
+    "free": "Kostenlos",
+    "vatAdded": "Zuzüglich Umsatzsteuer",
+    "vatRemoved": "Abzüglich Umsatzsteuer",
+    "total": "Gesamtbetrag",
+    "totalPending": "Der Gesamtbetrag wird berechnet, sobald Lieferland und Versandart gewählt sind."
+  },
+  "tax": {
+    "includedVat": "darin enthalten {rate} MwSt.",
+    "destinationVat": "Es gilt die Mehrwertsteuer des Bestimmungslandes: {country}.",
+    "reverseCharge": "Steuerschuldnerschaft des Leistungsempfängers (Reverse Charge): Der Betrag ist netto, die Umsatzsteuer schulden Sie in Ihrem Land.",
+    "noVat": "Der Betrag enthält keine Umsatzsteuer: Der Verkauf erfolgt nach der italienischen Pauschalregelung (regime forfettario) ohne Steuerausweis.",
+    "vatNotConfirmed": "Die Umsatzsteuer-Identifikationsnummer ist im VIES-System (noch) nicht bestätigt; deshalb wird Umsatzsteuer berechnet."
+  },
+  "unavailable": {
+    "title": "Artikel nicht verfügbar",
+    "text": "Mindestens ein Artikel ist nicht mehr in der gewünschten Menge verfügbar. Bitte passen Sie Ihren Warenkorb an, um die Bestellung abzuschließen.",
+    "action": "Warenkorb bearbeiten"
+  },
+  "terms": {
+    "label": "Ich habe die <terms>Allgemeinen Geschäftsbedingungen</terms> gelesen und akzeptiere sie; die <withdrawal>Widerrufsbelehrung</withdrawal> habe ich zur Kenntnis genommen."
+  },
+  "validation": {
+    "summary": "Bitte prüfen Sie die markierten Felder.",
+    "invalid": "Die Eingabe ist ungültig.",
+    "required": "Dieses Feld ist erforderlich.",
+    "tooLong": "Die Eingabe ist zu lang.",
+    "email": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+    "phone": "Bitte geben Sie eine gültige Telefonnummer ein.",
+    "postalCode": "Die Postleitzahl passt nicht zum gewählten Land.",
+    "postalCodeIt": "Die Postleitzahl (CAP) muss aus 5 Ziffern bestehen.",
+    "provinceIt": "Bitte geben Sie das Provinzkürzel an (zwei Buchstaben).",
+    "countryNotSupported": "In dieses Land liefern wir derzeit nicht.",
+    "companyRequired": "Bitte geben Sie den Firmennamen an.",
+    "vatNumberRequired": "Bitte geben Sie die Umsatzsteuer-Identifikationsnummer an.",
+    "vatNumber": "Die Umsatzsteuer-Identifikationsnummer hat kein gültiges Format.",
+    "vatNumberIt": "Die Partita IVA muss aus 11 Ziffern bestehen.",
+    "sdiOrPecRequired": "Bitte geben Sie den Codice destinatario oder die PEC-Adresse an.",
+    "codiceFiscaleRequired": "Für die Rechnung wird der Codice fiscale benötigt.",
+    "codiceFiscale": "Der Codice fiscale hat kein gültiges Format.",
+    "sdiCode": "Der Codice destinatario muss aus 7 Zeichen bestehen.",
+    "pec": "Bitte geben Sie eine gültige PEC-Adresse ein.",
+    "shippingRequired": "Bitte wählen Sie eine Versandart.",
+    "termsRequired": "Bitte akzeptieren Sie die AGB und bestätigen Sie, dass Sie die Widerrufsbelehrung zur Kenntnis genommen haben."
+  },
+  "errors": {
+    "order_total_too_low": "Der Bestellwert liegt unter dem Mindestbetrag, der online bezahlt werden kann.",
+    "vat_number_required": "Für Bestellungen als Unternehmen wird die Umsatzsteuer-Identifikationsnummer benötigt.",
+    "sdi_or_pec_required": "Für die elektronische Rechnung wird der Codice destinatario oder die PEC-Adresse benötigt.",
+    "codice_fiscale_required": "Für die Rechnung wird der Codice fiscale benötigt."
+  },
+  "marketingConsent": {
+    "label": "Ja, ich möchte Angebote und Neuigkeiten per E-Mail erhalten (freiwillig)",
+    "description": "Sie erhalten eine Bestätigungsmail. Die Einwilligung können Sie jederzeit widerrufen; sie hat keinen Einfluss auf die Bestellung."
+  }
+}

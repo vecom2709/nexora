@@ -1,0 +1,62 @@
+# Shop (Next.js, standalone) als systemd-Dienst - Betrieb OHNE Docker auf einem VPS.
+# Einrichtung: docs/INSTALLATION.md, Variante C.
+#
+# Annahmen (bei Abweichung anpassen):
+#   - Projekt liegt unter /opt/shop, gebaut mit "npm run build"
+#   - Benutzer "shop" (ohne Anmeldung) besitzt /opt/shop
+#   - /opt/shop/.env enthaelt die Konfiguration (Rechte 600, Besitzer shop)
+#   - DATABASE_URL zeigt auf PostgreSQL (die eingebettete Datenbank ist fuer diese Variante nicht vorgesehen)
+#   - Node.js liegt unter /usr/bin/node
+#
+# HINWEIS: Vorlage, auf dem Entwicklungsrechner (Windows) nicht ausgefuehrt.
+# Pruefen mit: systemd-analyze verify /etc/systemd/system/shop-app.service
+
+[Unit]
+Description=Shop (Next.js)
+After=network-online.target postgresql.service
+Wants=network-online.target
+# Hoechstens 10 Starts in 5 Minuten, danach bleibt der Dienst gestoppt (journalctl -u ... zeigt den Grund).
+StartLimitIntervalSec=300
+StartLimitBurst=10
+
+[Service]
+Type=simple
+User=shop
+Group=shop
+WorkingDirectory=/opt/shop/.next/standalone
+EnvironmentFile=/opt/shop/.env
+# ACHTUNG: Werte aus der EnvironmentFile (.env) haben bei systemd Vorrang vor den Environment=-Zeilen hier.
+# TRUST_PROXY=true und APP_URL=https://... muessen deshalb IN DER .env stehen (die Vorlage .env.example
+# enthaelt TRUST_PROXY=false). PORT, HOSTNAME und NODE_ENV duerfen in der .env nicht abweichend gesetzt sein.
+Environment=NODE_ENV=production
+Environment=NEXT_TELEMETRY_DISABLED=1
+Environment=PORT=3000
+# Nur lokal lauschen; nach aussen spricht der Reverse Proxy (Caddy oder nginx).
+Environment=HOSTNAME=127.0.0.1
+# Nach jedem "npm run build" muessen public/ und .next/static in den standalone-Ordner kopiert werden
+# (Befehle in docs/INSTALLATION.md, Variante C) - sonst fehlen Bilder, Stile und Skripte.
+ExecStart=/usr/bin/node server.js
+# Automatischer Neustart auch nach sauberem Beenden (z. B. durch einen Fehler im Startpfad, der mit Code 0 endet);
+# StartLimit* verhindert eine Endlosschleife bei dauerhaft kaputter Konfiguration.
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+
+# Absicherung
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+# Next.js schreibt Bild- und Seitenzwischenspeicher unter .next.
+# Sicherungen aus der Verwaltung ("Jetzt sichern" ohne laufenden Worker); "-" = Ordner darf fehlen.
+ReadWritePaths=/opt/shop/.next -/var/backups/shop
+Environment=BACKUP_DIR=/var/backups/shop
+
+[Install]
+WantedBy=multi-user.target

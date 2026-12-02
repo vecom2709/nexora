@@ -1,0 +1,20 @@
+{
+  "button": {
+    "add": "Ajouter à ma liste",
+    "remove": "Retirer de ma liste",
+    "added": "{name} est dans votre liste",
+    "removed": "{name} retiré de votre liste",
+    "view": "Voir ma liste"
+  },
+  "page": {
+    "title": "Ma liste d'envies",
+    "count": "{count, plural, one {# produit enregistré} other {# produits enregistrés}}",
+    "guestHint": "Sans connexion, la liste n'est enregistrée que dans ce navigateur. Connectez-vous pour la retrouver sur tous vos appareils : elle est reprise automatiquement.",
+    "empty": {
+      "title": "Votre liste est vide",
+      "text": "Enregistrez les produits qui vous plaisent avec le cœur sur la page produit.",
+      "cta": "Découvrir les produits"
+    },
+    "remove": "Retirer"
+  }
+}

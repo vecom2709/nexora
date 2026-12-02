@@ -1,0 +1,111 @@
+{
+  "card": {
+    "unavailable": "Indisponible",
+    "sale": "Promotion",
+    "noImage": "Aucune image disponible"
+  },
+  "listing": {
+    "products": "Produits",
+    "count": "{count, plural, one {# produit} other {# produits}}",
+    "sort": {
+      "label": "Trier par",
+      "newest": "Nouveautés",
+      "price_asc": "Prix croissant",
+      "price_desc": "Prix décroissant",
+      "name": "Nom",
+      "relevance": "Pertinence"
+    }
+  },
+  "category": {
+    "subcategories": "Sous-catégories",
+    "metaTitlePage": "{name} – Page {page}",
+    "metaDescription": "Tous les produits de la catégorie {name}.",
+    "empty": {
+      "title": "Pas encore de produits dans cette catégorie",
+      "text": "Rien n’est disponible ici pour le moment. N’hésitez pas à parcourir le reste de notre assortiment.",
+      "home": "Retour à l’accueil"
+    }
+  },
+  "search": {
+    "title": "Recherche",
+    "metaTitle": "Recherche : « {query} »",
+    "heading": "Résultats pour « {query} »",
+    "prompt": {
+      "title": "Que recherchez-vous ?",
+      "text": "Saisissez un nom de produit, une marque ou une référence."
+    },
+    "empty": {
+      "title": "Aucun résultat pour « {query} »",
+      "text": "Vérifiez l’orthographe ou essayez un terme plus général.",
+      "home": "Retour à l’accueil"
+    },
+    "beyond": {
+      "title": "Il n’y a plus de résultats sur cette page",
+      "first": "Aller à la première page de résultats"
+    }
+  },
+  "gallery": {
+    "label": "Images du produit",
+    "zoom": "Agrandir l’image",
+    "thumbnail": "Afficher l’image {index} sur {total}",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "position": "Image {index} sur {total}",
+    "dialogTitle": "{name} – vue agrandie"
+  },
+  "detail": {
+    "brand": "Marque",
+    "sku": "Référence",
+    "description": "Description",
+    "variant": "Variante",
+    "optionUnavailable": "indisponible",
+    "quantity": "Quantité",
+    "addToCart": "Ajouter au panier",
+    "adding": "Ajout en cours…",
+    "soldOut": "Actuellement indisponible",
+    "added": {
+      "title": "Ajouté au panier",
+      "text": "{quantity} × {name}",
+      "viewCart": "Voir le panier"
+    },
+    "deliverySingle": "Délai de livraison estimé : {days, plural, one {# jour} other {# jours}}",
+    "deliveryRange": "Délai de livraison estimé, selon le pays de destination : {min} à {max} jours"
+  },
+  "tax": {
+    "inclVat": "TVA incluse, <link>livraison</link> en sus",
+    "exclVat": "Hors TVA et hors <link>livraison</link>",
+    "finalPrice": "Prix final, <link>livraison</link> en sus",
+    "atCheckout": "<link>Livraison</link> en sus ; les taxes éventuelles sont indiquées lors du paiement"
+  },
+  "safety": {
+    "title": "Sécurité du produit",
+    "manufacturer": "Fabricant",
+    "euResponsible": "Personne responsable dans l'UE",
+    "ce": "Marquage CE",
+    "ceYes": "Le produit porte le marquage CE.",
+    "document": "Documentation",
+    "documentLink": "Fiche de sécurité / déclaration de conformité",
+    "newWindow": "s'ouvre dans une nouvelle fenêtre",
+    "warnings": "Avertissements de sécurité",
+    "care": "Conseils d'entretien"
+  },
+  "shipping": {
+    "title": "Livraison",
+    "none": "Les frais de livraison sont calculés lors de la commande selon le pays de livraison.",
+    "caption": "Modes de livraison avec frais et délais",
+    "method": "Mode",
+    "countries": "Pays",
+    "cost": "Frais",
+    "delivery": "Délai",
+    "allCountries": "Tous les pays desservis",
+    "free": "Gratuite",
+    "freeAbove": "gratuite dès {amount}",
+    "days": "{days, plural, one {# jour} other {# jours}}",
+    "daysRange": "{min} à {max} jours",
+    "leadTimeNote": "Les délais incluent {days, plural, one {# jour} other {# jours}} de préparation chez le fournisseur.",
+    "noLeadTimeNote": "Délais d'acheminement indicatifs à partir de l'expédition."
+  },
+  "related": {
+    "title": "Produits similaires"
+  }
+}

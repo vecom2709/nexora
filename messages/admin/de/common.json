@@ -1,0 +1,280 @@
+{
+  "app": {
+    "title": "Verwaltung",
+    "brand": "NEXORA",
+    "tagline": "Smart Shopping"
+  },
+  "nav": {
+    "label": "Hauptnavigation der Verwaltung",
+    "groups": {
+      "overview": "Überblick",
+      "sales": "Verkauf",
+      "catalog": "Sortiment",
+      "customers": "Kunden",
+      "finance": "Finanzen",
+      "marketing": "Marketing",
+      "automation": "Automatisierung",
+      "system": "System"
+    },
+    "dashboard": "Übersicht",
+    "orders": "Bestellungen",
+    "returns": "Retouren",
+    "complaints": "Reklamationen",
+    "customers": "Kunden",
+    "service": "Kundenservice",
+    "tickets": "Tickets",
+    "assistant": "Assistent",
+    "faq": "FAQ",
+    "reviews": "Bewertungen",
+    "products": "Produkte",
+    "categories": "Kategorien",
+    "finder": "Produktfinder",
+    "pricing": "Preisregeln",
+    "publisher": "Freigaben",
+    "compliance": "Compliance",
+    "suppliers": "Lieferanten",
+    "purchaseOrders": "Lieferantenbestellungen",
+    "shipping": "Versand",
+    "discounts": "Rabattcodes",
+    "invoices": "Belege",
+    "finance": "Finanzen",
+    "cashflow": "Cashflow",
+    "stripe": "Stripe",
+    "bank": "Bank",
+    "expenses": "Ausgaben",
+    "reports": "Auswertungen",
+    "taxCenter": "Steuern",
+    "marketing": "Marketing",
+    "campaigns": "Kampagnen",
+    "content": "Textvorlagen",
+    "control": "Control Center",
+    "automation": "Automatisierung",
+    "users": "Benutzer",
+    "auditLog": "Protokoll",
+    "security": "Sicherheit",
+    "backups": "Datensicherung",
+    "errors": "Fehlerprotokoll",
+    "system": "Systemstatus",
+    "settings": "Einstellungen",
+    "account": "Mein Konto",
+    "logout": "Abmelden"
+  },
+  "actions": {
+    "add": "Hinzufügen",
+    "create": "Anlegen",
+    "save": "Speichern",
+    "saveChanges": "Änderungen speichern",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "confirm": "Bestätigen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "back": "Zurück",
+    "next": "Weiter",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "resetFilters": "Filter zurücksetzen",
+    "apply": "Anwenden",
+    "remove": "Entfernen",
+    "view": "Ansehen",
+    "details": "Details",
+    "download": "Herunterladen",
+    "export": "Exportieren",
+    "import": "Importieren",
+    "upload": "Hochladen",
+    "refresh": "Aktualisieren",
+    "retry": "Erneut versuchen",
+    "approve": "Freigeben",
+    "reject": "Ablehnen",
+    "publish": "Veröffentlichen",
+    "unpublish": "Zurückziehen",
+    "activate": "Aktivieren",
+    "deactivate": "Deaktivieren",
+    "assign": "Zuweisen",
+    "reply": "Antworten",
+    "send": "Senden",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "showMore": "Mehr anzeigen",
+    "showLess": "Weniger anzeigen"
+  },
+  "status": {
+    "active": "Aktiv",
+    "inactive": "Inaktiv",
+    "draft": "Entwurf",
+    "archived": "Archiviert",
+    "pending": "Ausstehend",
+    "running": "Läuft",
+    "succeeded": "Erfolgreich",
+    "failed": "Fehlgeschlagen",
+    "enabled": "Eingeschaltet",
+    "disabled": "Ausgeschaltet",
+    "unknown": "unbekannt",
+    "notConnected": "nicht verbunden",
+    "connected": "verbunden",
+    "connectionError": "Verbindungsfehler",
+    "notConfigured": "nicht eingerichtet",
+    "notReleased": "nicht freigeschaltet",
+    "estimate": "Schätzung",
+    "forecast": "Prognose",
+    "compliance": {
+      "ok": "Vollständig",
+      "missing": "Angaben fehlen",
+      "blocked": "Gesperrt"
+    },
+    "approval": {
+      "none": "Keine Freigabe angefordert",
+      "pending": "Wartet auf Freigabe",
+      "approved": "Freigegeben",
+      "rejected": "Abgelehnt"
+    },
+    "candidate": {
+      "new": "Neu",
+      "shortlisted": "Vorgemerkt",
+      "rejected": "Verworfen",
+      "imported": "Übernommen"
+    },
+    "review": {
+      "pending": "Wartet auf Prüfung",
+      "published": "Veröffentlicht",
+      "rejected": "Abgelehnt"
+    },
+    "ticket": {
+      "open": "Offen",
+      "waiting_customer": "Wartet auf Kunde",
+      "waiting_staff": "Wartet auf uns",
+      "resolved": "Gelöst",
+      "closed": "Geschlossen"
+    },
+    "ticketType": {
+      "question": "Frage",
+      "complaint": "Reklamation",
+      "delivery": "Lieferung",
+      "return": "Retoure",
+      "payment": "Zahlung",
+      "other": "Sonstiges"
+    },
+    "priority": {
+      "low": "Niedrig",
+      "normal": "Normal",
+      "high": "Hoch",
+      "urgent": "Dringend"
+    },
+    "return": {
+      "requested": "Beantragt",
+      "approved": "Genehmigt",
+      "rejected": "Abgelehnt",
+      "received": "Eingegangen",
+      "refunded": "Erstattet",
+      "closed": "Abgeschlossen"
+    },
+    "controlMode": {
+      "manual": "Manuell",
+      "semi": "Halbautomatisch",
+      "autopilot": "Autopilot"
+    },
+    "severity": {
+      "info": "Information",
+      "warning": "Warnung",
+      "critical": "Kritisch"
+    },
+    "taxDeadline": {
+      "open": "Offen",
+      "prepared": "Vorbereitet",
+      "paid": "Bezahlt",
+      "skipped": "Entfällt"
+    },
+    "f24": {
+      "draft": "Entwurf",
+      "approved_by_owner": "Vom Eigentümer freigegeben",
+      "paid_externally": "Extern bezahlt"
+    },
+    "campaign": {
+      "draft": "Entwurf",
+      "scheduled": "Geplant",
+      "active": "Aktiv",
+      "ended": "Beendet"
+    },
+    "contentDraft": {
+      "draft": "Entwurf",
+      "approved": "Freigegeben",
+      "published_manually": "Manuell veröffentlicht"
+    }
+  },
+  "roles": {
+    "owner": "Eigentümer",
+    "admin": "Administrator",
+    "staff": "Mitarbeiter (Kundenservice)",
+    "support": "Kundenservice",
+    "accounting": "Buchhaltung",
+    "commercialista": "Commercialista",
+    "customer": "Kunde"
+  },
+  "locale": {
+    "label": "Sprache der Verwaltung",
+    "de": "Deutsch",
+    "it": "Italiano",
+    "changed": "Die Sprache der Verwaltung wurde geändert."
+  },
+  "values": {
+    "yes": "Ja",
+    "no": "Nein",
+    "none": "keine",
+    "all": "Alle",
+    "total": "Summe",
+    "from": "von",
+    "to": "bis",
+    "date": "Datum",
+    "amount": "Betrag",
+    "notes": "Notizen",
+    "createdAt": "Angelegt am",
+    "updatedAt": "Geändert am",
+    "unknownHint": "Für diesen Wert liegen keine Daten vor."
+  },
+  "pagination": {
+    "label": "Seitennavigation",
+    "previous": "Vorherige Seite",
+    "next": "Nächste Seite",
+    "pageOf": "Seite {page} von {pages}",
+    "results": "{count, plural, =0 {Keine Einträge} one {# Eintrag} other {# Einträge}}"
+  },
+  "confirm": {
+    "title": "Sind Sie sicher?",
+    "irreversible": "Dieser Schritt lässt sich nicht rückgängig machen.",
+    "confirm": "Ja, fortfahren",
+    "cancel": "Abbrechen"
+  },
+  "empty": {
+    "title": "Noch keine Einträge",
+    "filtered": "Keine Einträge für diese Filter."
+  },
+  "form": {
+    "required": "Pflichtfeld",
+    "optional": "optional",
+    "saved": "Gespeichert.",
+    "invalid": "Bitte die markierten Felder prüfen."
+  },
+  "errors": {
+    "forbidden": "Für diese Seite fehlt Ihnen die Berechtigung.",
+    "unauthenticated": "Bitte melden Sie sich an.",
+    "mfaRequired": "Bitte bestätigen Sie die Anmeldung mit dem zweiten Faktor.",
+    "notFound": "Nicht gefunden.",
+    "internal": "Ein unerwarteter Fehler ist aufgetreten.",
+    "validation": "Die Eingaben sind unvollständig oder ungültig.",
+    "controlBlocked": "Vom Control Center gesperrt.",
+    "rateLimited": "Zu viele Versuche. Bitte später erneut versuchen."
+  },
+  "home": {
+    "areasTitle": "Ihre Bereiche",
+    "areasDescription": "Alle Bereiche, die Ihre Rolle öffnen darf.",
+    "setupDescription": "Fortschritt der Ersteinrichtung dieser Installation.",
+    "toSetup": "Zum Installation Center",
+    "operationsDescription": "Fehler, Datensicherung und Jobverarbeitung dieser Installation.",
+    "toSystem": "Zum Systemstatus",
+    "toErrors": "Zum Fehlerprotokoll"
+  },
+  "toast": {
+    "region": "Benachrichtigungen",
+    "dismiss": "Meldung schließen"
+  }
+}

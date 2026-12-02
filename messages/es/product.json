@@ -1,0 +1,111 @@
+{
+  "card": {
+    "unavailable": "No disponible",
+    "sale": "Oferta",
+    "noImage": "No hay imagen disponible"
+  },
+  "listing": {
+    "products": "Productos",
+    "count": "{count, plural, one {# producto} other {# productos}}",
+    "sort": {
+      "label": "Ordenar por",
+      "newest": "Más recientes",
+      "price_asc": "Precio: de menor a mayor",
+      "price_desc": "Precio: de mayor a menor",
+      "name": "Nombre",
+      "relevance": "Relevancia"
+    }
+  },
+  "category": {
+    "subcategories": "Subcategorías",
+    "metaTitlePage": "{name} – Página {page}",
+    "metaDescription": "Todos los productos de la categoría {name}.",
+    "empty": {
+      "title": "Todavía no hay productos en esta categoría",
+      "text": "Por ahora no hay nada disponible aquí. Echa un vistazo al resto de nuestro surtido.",
+      "home": "Ir al inicio"
+    }
+  },
+  "search": {
+    "title": "Búsqueda",
+    "metaTitle": "Búsqueda de «{query}»",
+    "heading": "Resultados para «{query}»",
+    "prompt": {
+      "title": "¿Qué estás buscando?",
+      "text": "Introduce el nombre de un producto, una marca o una referencia."
+    },
+    "empty": {
+      "title": "No hay resultados para «{query}»",
+      "text": "Revisa la ortografía o prueba con un término más general.",
+      "home": "Ir al inicio"
+    },
+    "beyond": {
+      "title": "No hay más resultados en esta página",
+      "first": "Ir a la primera página de resultados"
+    }
+  },
+  "gallery": {
+    "label": "Imágenes del producto",
+    "zoom": "Ampliar imagen",
+    "thumbnail": "Mostrar la imagen {index} de {total}",
+    "previous": "Imagen anterior",
+    "next": "Imagen siguiente",
+    "position": "Imagen {index} de {total}",
+    "dialogTitle": "{name} – vista ampliada"
+  },
+  "detail": {
+    "brand": "Marca",
+    "sku": "Referencia",
+    "description": "Descripción",
+    "variant": "Variante",
+    "optionUnavailable": "no disponible",
+    "quantity": "Cantidad",
+    "addToCart": "Añadir al carrito",
+    "adding": "Añadiendo…",
+    "soldOut": "No disponible por el momento",
+    "added": {
+      "title": "Añadido al carrito",
+      "text": "{quantity} × {name}",
+      "viewCart": "Ver el carrito"
+    },
+    "deliverySingle": "Plazo de entrega estimado: {days, plural, one {# día} other {# días}}",
+    "deliveryRange": "Plazo de entrega estimado, según el país de destino: {min}–{max} días"
+  },
+  "tax": {
+    "inclVat": "IVA incluido, <link>envío</link> aparte",
+    "exclVat": "IVA y <link>envío</link> no incluidos",
+    "finalPrice": "Precio final, <link>envío</link> aparte",
+    "atCheckout": "<link>Envío</link> aparte; los impuestos aplicables se indican al finalizar la compra"
+  },
+  "safety": {
+    "title": "Seguridad del producto",
+    "manufacturer": "Fabricante",
+    "euResponsible": "Persona responsable en la UE",
+    "ce": "Marcado CE",
+    "ceYes": "El producto lleva el marcado CE.",
+    "document": "Documentación",
+    "documentLink": "Ficha de seguridad / declaración de conformidad",
+    "newWindow": "se abre en una ventana nueva",
+    "warnings": "Advertencias de seguridad",
+    "care": "Instrucciones de cuidado"
+  },
+  "shipping": {
+    "title": "Envío y entrega",
+    "none": "Los gastos de envío se calculan en la caja según el país de entrega.",
+    "caption": "Métodos de envío con costes y plazos de entrega",
+    "method": "Método",
+    "countries": "Países",
+    "cost": "Coste",
+    "delivery": "Entrega",
+    "allCountries": "Todos los países de entrega",
+    "free": "Gratis",
+    "freeAbove": "gratis desde {amount}",
+    "days": "{days, plural, one {# día} other {# días}}",
+    "daysRange": "{min}–{max} días",
+    "leadTimeNote": "Los plazos incluyen {days, plural, one {# día} other {# días}} de preparación del proveedor.",
+    "noLeadTimeNote": "Plazos de transporte orientativos desde el envío."
+  },
+  "related": {
+    "title": "Productos relacionados"
+  }
+}

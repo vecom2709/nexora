@@ -1,0 +1,67 @@
+{
+  "label": "Navigazione principale dell'amministrazione",
+  "groups": {
+    "overview": "Panoramica",
+    "sales": "Vendite e assistenza",
+    "catalog": "Assortimento",
+    "procurement": "Acquisti e spedizioni",
+    "finance": "Denaro e imposte",
+    "growth": "Marketing",
+    "control": "Controllo",
+    "system": "Sistema"
+  },
+  "items": {
+    "dashboard": "Dashboard",
+    "statistics": "Statistiche",
+    "orders": "Ordini",
+    "customers": "Clienti",
+    "returns": "Resi",
+    "service": "Assistenza clienti",
+    "discounts": "Codici sconto",
+    "products": "Prodotti",
+    "finder": "Ricerca prodotti",
+    "pricing": "Regole di prezzo",
+    "categories": "Categorie",
+    "suppliers": "Fornitori",
+    "purchaseOrders": "Acquisti",
+    "shipping": "Spedizioni",
+    "stripe": "Pagamenti / Stripe",
+    "bank": "Banca",
+    "finance": "Finanze",
+    "invoices": "Fatture",
+    "expenses": "Spese",
+    "reports": "Report",
+    "taxes": "Imposte",
+    "marketing": "Marketing",
+    "control": "Control Center",
+    "automation": "Automazione",
+    "users": "Utenti",
+    "settings": "Impostazioni",
+    "security": "Sicurezza",
+    "backups": "Backup",
+    "errors": "Registro errori",
+    "auditLog": "Registro attività",
+    "setup": "Configurazione"
+  },
+  "shell": {
+    "area": "Amministrazione",
+    "skipToContent": "Vai al contenuto",
+    "openMenu": "Apri la navigazione",
+    "closeMenu": "Chiudi la navigazione",
+    "viewShop": "Vai al negozio",
+    "newWindow": "(si apre in una nuova finestra)",
+    "logout": "Esci",
+    "noAccess": "Per il tuo ruolo non sono ancora abilitate aree.",
+    "theme": {
+      "label": "Aspetto",
+      "light": "Chiaro",
+      "dark": "Scuro",
+      "system": "Sistema"
+    },
+    "locale": {
+      "label": "Lingua dell'amministrazione",
+      "switchTo": "Passa l'amministrazione a {language}",
+      "failed": "Non è stato possibile cambiare la lingua."
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "button": {
+    "add": "Save to wishlist",
+    "remove": "Remove from wishlist",
+    "added": "{name} saved to your wishlist",
+    "removed": "{name} removed from your wishlist",
+    "view": "View wishlist"
+  },
+  "page": {
+    "title": "Wishlist",
+    "count": "{count, plural, one {# saved product} other {# saved products}}",
+    "guestHint": "Without signing in, the list is stored only in this browser. Sign in to see it on all devices – it is carried over automatically.",
+    "empty": {
+      "title": "Your wishlist is empty",
+      "text": "Save products you like with the heart button on the product page.",
+      "cta": "Browse products"
+    },
+    "remove": "Remove"
+  }
+}

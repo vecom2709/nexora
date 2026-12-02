@@ -1,0 +1,114 @@
+{
+  "filters": {
+    "title": "Filtres",
+    "titleCount": "Filtres ({count} actifs)",
+    "category": "Catégorie",
+    "allCategories": "Toutes les catégories",
+    "price": "Prix",
+    "priceRange": "Prix de {min} à {max}",
+    "priceMin": "De (€)",
+    "priceMax": "À (€)",
+    "availability": "Disponibilité",
+    "inStock": "Disponibles uniquement",
+    "delivery": "Délai de livraison",
+    "deliveryAny": "Indifférent",
+    "deliveryUpTo": "Jusqu'à {days, plural, one {# jour} other {# jours}}",
+    "deliveryNote": "Délai de préparation du fournisseur plus la durée d'expédition la plus longue vers les pays desservis.",
+    "apply": "Appliquer les filtres",
+    "reset": "Effacer tous les filtres",
+    "active": "Filtres actifs :",
+    "remove": "Retirer le filtre",
+    "chipMin": "à partir de {price}",
+    "chipMax": "jusqu'à {price}",
+    "empty": {
+      "title": "Aucun produit ne correspond à ces filtres",
+      "text": "Assouplissez ou retirez certains filtres pour voir plus de produits."
+    }
+  },
+  "search": {
+    "corrected": "Aucun résultat pour « {original} ». Résultats affichés pour « {corrected} »."
+  },
+  "compare": {
+    "title": "Comparateur de produits",
+    "description": "Comparez jusqu'à 4 produits. La liste est enregistrée uniquement dans ce navigateur.",
+    "add": "Comparer",
+    "remove": "Retirer du comparateur",
+    "full": "Vous pouvez comparer au maximum {max} produits. Retirez-en un d'abord.",
+    "view": "Voir le comparateur ({count})",
+    "loading": "Chargement du comparateur…",
+    "empty": {
+      "title": "Aucun produit à comparer",
+      "text": "Ajoutez des produits avec le bouton « Comparer » sur la page produit.",
+      "cta": "Découvrir les produits"
+    },
+    "unavailable": "{count, plural, one {# produit n'est plus disponible et est masqué.} other {# produits ne sont plus disponibles et sont masqués.}}",
+    "caption": "Comparaison des caractéristiques des produits sélectionnés",
+    "removeItem": "Retirer",
+    "rows": {
+      "price": "Prix",
+      "availability": "Disponibilité",
+      "brand": "Marque",
+      "category": "Catégorie",
+      "rating": "Avis"
+    },
+    "fromPrice": "à partir de {price}",
+    "available": "Disponible",
+    "notAvailable": "Actuellement indisponible",
+    "ratingLabel": "{average} sur 5 étoiles, {count} avis",
+    "noRating": "Pas encore d'avis",
+    "clear": "Vider le comparateur",
+    "noValue": "non renseigné"
+  },
+  "bestsellers": {
+    "title": "Meilleures ventes",
+    "description": "Établies uniquement à partir des commandes payées des {days} derniers jours."
+  },
+  "offers": {
+    "title": "Promotions",
+    "description": "Produits à prix réduit par rapport au prix antérieur indiqué.",
+    "empty": {
+      "title": "Aucune promotion pour le moment",
+      "text": "Revenez plus tard : les produits à prix réduit apparaissent ici.",
+      "cta": "Retour à l'accueil"
+    }
+  },
+  "returnsInfo": {
+    "title": "Retours et rétractation",
+    "description": "Comment retourner un article et quand vous êtes remboursé.",
+    "period": {
+      "title": "{days} jours pour vous rétracter",
+      "text": "Vous pouvez vous rétracter sans motif dans un délai de {days} jours à compter du jour où vous, ou un tiers désigné par vous, avez reçu la marchandise."
+    },
+    "steps": {
+      "title": "Comment ça marche",
+      "notify": {
+        "title": "Informez-nous de votre rétractation",
+        "text": "Envoyez-nous une déclaration explicite dans les {days} jours, par exemple par e-mail ou depuis votre compte."
+      },
+      "send": {
+        "title": "Renvoyez la marchandise",
+        "text": "Renvoyez les articles sans retard et au plus tard 14 jours après votre déclaration."
+      },
+      "refund": {
+        "title": "Recevez votre remboursement",
+        "text": "Nous remboursons tous les paiements reçus, frais de livraison standard compris, sous 14 jours par le même moyen de paiement. Nous pouvons différer le remboursement jusqu'à réception de la marchandise ou d'une preuve d'expédition."
+      }
+    },
+    "account": "Avec un compte, gérez vos commandes et demandes depuis <link>votre espace client</link>.",
+    "costs": {
+      "title": "Frais de retour",
+      "consumer": "Les frais directs de renvoi sont à votre charge.",
+      "seller": "Nous prenons en charge les frais de renvoi."
+    },
+    "address": {
+      "title": "Adresse de retour",
+      "missing": "L'adresse de retour n'est pas encore renseignée. Contactez-nous avant tout envoi.",
+      "contact": "Questions sur les retours :"
+    },
+    "defects": {
+      "title": "Articles défectueux",
+      "text": "Indépendamment de la rétractation, la garantie légale de conformité d'au moins 2 ans s'applique. Signalez-nous le défaut avec une courte description, si possible avec une photo."
+    },
+    "legal": "Seul le texte complet de l’<link>information sur la rétractation</link>, avec le formulaire type, fait foi."
+  }
+}

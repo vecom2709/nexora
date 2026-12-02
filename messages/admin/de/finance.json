@@ -1,0 +1,272 @@
+{
+  "access": {
+    "hint": "Diese Seite ist den Rollen mit Finanzrechten vorbehalten (Eigentümer, Administrator, Buchhaltung; Commercialista nur lesend)."
+  },
+  "readOnly": "Nur lesender Zugriff – Änderungen nimmt die Buchhaltung vor.",
+  "nav": {
+    "label": "Bereiche der Finanzen",
+    "dashboard": "Übersicht",
+    "journal": "Journal",
+    "periods": "Periodenabschluss",
+    "expenses": "Ausgaben",
+    "reports": "Auswertungen",
+    "invoices": "Belege",
+    "taxes": "Steuerzentrum"
+  },
+  "presets": {
+    "label": "Zeitraum schnell wählen",
+    "thisMonth": "Laufender Monat",
+    "lastMonth": "Vormonat",
+    "thisQuarter": "Laufendes Quartal",
+    "thisYear": "Laufendes Jahr",
+    "lastYear": "Vorjahr"
+  },
+  "filter": {
+    "label": "Filter",
+    "from": "Von",
+    "to": "Bis",
+    "apply": "Anwenden",
+    "reset": "Zurücksetzen",
+    "type": "Buchungsart",
+    "allTypes": "Alle Buchungsarten",
+    "search": "Suche in der Beschreibung",
+    "granularity": "Ansicht",
+    "invalidPeriod": "Der Zeitraum ist ungültig (Startdatum nach Enddatum, kein Datum oder zu viele Tage für die Tagesansicht) – angezeigt wird der Standardzeitraum."
+  },
+  "granularity": {
+    "day": "Tag",
+    "week": "Woche",
+    "month": "Monat",
+    "year": "Jahr"
+  },
+  "regime": {
+    "forfettario": "Regime forfettario",
+    "ordinario": "Regime ordinario"
+  },
+  "ledgerTypes": {
+    "sale": "Verkauf",
+    "refund": "Erstattung",
+    "stripe_fee": "Stripe-Gebühr",
+    "supplier_cost": "Wareneinkauf",
+    "shipping_cost": "Versandkosten",
+    "expense": "Ausgabe",
+    "tax_payment": "Steuerzahlung",
+    "payout": "Auszahlung",
+    "other": "Sonstiges"
+  },
+  "metrics": {
+    "grossSalesCents": "Verkäufe brutto",
+    "refundsCents": "Retouren/Erstattungen",
+    "grossRevenueCents": "Umsatz brutto",
+    "outputVatCents": "Umsatzsteuer (IVA)",
+    "netRevenueCents": "Umsatz netto",
+    "purchaseCostCents": "Wareneinkauf (Lieferanten)",
+    "shippingCostCents": "Versandkosten",
+    "stripeFeeCents": "Stripe-Gebühren",
+    "contributionMarginCents": "Deckungsbeitrag",
+    "advertisingCents": "Werbekosten",
+    "softwareHostingCents": "Software/Hosting",
+    "otherExpensesCents": "Sonstige Ausgaben",
+    "operatingResultCents": "Betriebsergebnis"
+  },
+  "dashboard": {
+    "metaTitle": "Finanzen",
+    "title": "Finanzübersicht",
+    "description": "Kennzahlen aus dem Finanzjournal je Tag, Woche, Monat oder Jahr. Umsatz nach Erstattungen, Kosten nach Art, Deckungsbeitrag und Betriebsergebnis vor Steuern und Sozialbeiträgen.",
+    "emptyTitle": "Noch keine Buchungen im Zeitraum",
+    "emptyDescription": "Zwischen {from} und {to} gibt es weder Umsätze noch Kosten. Die Übersicht füllt sich mit der ersten bezahlten Bestellung oder erfassten Ausgabe.",
+    "toExpenses": "Zu den Ausgaben",
+    "stats": {
+      "grossRevenueHint": "Inkl. IVA, nach Erstattungen",
+      "netRevenueHint": "Ohne IVA, nach Erstattungen",
+      "outputVatHint": "Ausgewiesene IVA bzw. OSS-IVA",
+      "contributionHint": "Umsatz netto − Wareneinkauf − Versand − Stripe",
+      "resultHint": "Deckungsbeitrag − Werbung − Software/Hosting − sonstige Ausgaben",
+      "taxReserve": "Steuerrücklage (Schätzung)",
+      "taxReserveConfigured": "Festgelegter Rücklagesatz {rate} vom Umsatz netto",
+      "taxReserveForfettario": "Umsatz × Koeffizient × imposta sostitutiva {rate}, ohne INPS-Abzug",
+      "taxReserveUnknown": "Unbekannt – im regime ordinario bitte einen Rücklagesatz festlegen (Einstellungen → Rücklagen)",
+      "openLiabilities": "Offene Verbindlichkeiten",
+      "openLiabilitiesHint": "{count, plural, =0 {Keine offenen Lieferantenbestellungen} one {# offene Lieferantenbestellung} other {# offene Lieferantenbestellungen}} (ausstehend, übermittelt, bestätigt) – Stand jetzt"
+    },
+    "costBasisNet": "Kosten netto: im regime ordinario ist die IVA auf Eingangsrechnungen als Vorsteuer abziehbar.",
+    "costBasisGross": "Kosten brutto: im regime forfettario ist die IVA auf Eingangsrechnungen nicht abziehbar und damit Aufwand.",
+    "chartRevenue": "Umsatz netto je Zeitabschnitt",
+    "chartResult": "Betriebsergebnis je Zeitabschnitt",
+    "chartTable": "Daten als Tabelle anzeigen",
+    "chartEmpty": "Keine Daten im Zeitraum",
+    "period": "Zeitabschnitt",
+    "tableTitle": "Kennzahlen je Zeitabschnitt",
+    "tableLabel": "Finanzkennzahlen je Zeitabschnitt",
+    "total": "Summe",
+    "categoriesTitle": "Ausgaben nach Kategorie",
+    "categoriesDescription": "Zuordnung zu Werbung bzw. Software/Hosting anhand der Kategoriebezeichnung der Ausgabe.",
+    "category": "Kategorie",
+    "group": "Gruppe",
+    "amount": "Betrag",
+    "categoryUnknown": "unbekannt (Ausgabe gelöscht)",
+    "noCategories": "Keine Ausgaben im Zeitraum.",
+    "groups": {
+      "advertising": "Werbung",
+      "software_hosting": "Software/Hosting",
+      "other": "Sonstiges"
+    },
+    "lockedPeriods": "Abgeschlossene Monate im Zeitraum: {periods}",
+    "disclaimer": "Betriebswirtschaftliche Auswertung aus dem Journal. Steuerwerte sind Schätzungen und keine verbindliche Steuerberechnung – bitte mit dem Commercialista abstimmen.",
+    "export": "Exportieren",
+    "exportPdf": "PDF",
+    "exportCsv": "CSV",
+    "exportXlsx": "Excel"
+  },
+  "export": {
+    "title": "Finanzübersicht",
+    "estimateNote": "Steuerrücklage: Schätzung.",
+    "generatedAt": "Erstellt am {date}",
+    "categoriesSheet": "Ausgaben nach Kategorie",
+    "unknown": "unbekannt"
+  },
+  "journal": {
+    "metaTitle": "Journal",
+    "title": "Finanzjournal",
+    "description": "Alle Buchungen des Zeitraums. Einnahmen positiv, Kosten und Erstattungen negativ; Beträge enthalten die ausgewiesene IVA.",
+    "immutable": "Buchungen sind unveränderlich. Korrekturen erfolgen ausschließlich per Storno (Gegenbuchung) oder Korrekturbuchung – beides mit Begründung und Protokoll.",
+    "empty": "Keine Buchungen im Zeitraum.",
+    "csv": "CSV-Export",
+    "columns": {
+      "date": "Datum",
+      "type": "Art",
+      "description": "Beschreibung",
+      "amount": "Betrag",
+      "vat": "davon IVA",
+      "references": "Belege",
+      "status": "Status",
+      "actions": "Aktionen"
+    },
+    "refs": {
+      "order": "Bestellung",
+      "invoice": "Dokument",
+      "purchaseOrder": "Lieferantenbestellung",
+      "expense": "Ausgabe",
+      "payment": "Zahlung",
+      "refund": "Erstattung",
+      "none": "ohne Beleg"
+    },
+    "badges": {
+      "reversed": "storniert",
+      "reversal": "Storno",
+      "manual": "Korrektur"
+    },
+    "sum": "Summe Zeitraum",
+    "count": "{count, plural, one {# Buchung} other {# Buchungen}}",
+    "byType": "Summen nach Buchungsart",
+    "reverse": {
+      "button": "Stornieren",
+      "summary": "Storno",
+      "reason": "Begründung",
+      "reasonHint": "Mindestens 5 Zeichen; erscheint in der Buchung und im Protokoll.",
+      "date": "Buchungsdatum des Stornos",
+      "dateHint": "Leer = Datum der Originalbuchung. In gesperrten Monaten ist kein Storno möglich.",
+      "submit": "Gegenbuchung anlegen",
+      "success": "Storno gebucht."
+    },
+    "correction": {
+      "title": "Korrekturbuchung",
+      "description": "Manuelle Gegen- oder Korrekturbuchung, z. B. Bankspesen oder eine nachträglich bekannte Gebühr. Verkäufe und Erstattungen entstehen nur über Belege.",
+      "date": "Buchungsdatum",
+      "type": "Buchungsart",
+      "text": "Beschreibung",
+      "amount": "Betrag in Euro",
+      "amountHint": "Einnahme positiv, Ausgabe negativ (z. B. -12,50).",
+      "vat": "davon IVA",
+      "vatHint": "Optional, gleiches Vorzeichen wie der Betrag.",
+      "reason": "Begründung",
+      "links": "Belegzuordnung (optional)",
+      "linksHint": "ID des Belegs aus der jeweiligen Detailseite; der Verweis wird geprüft.",
+      "invoiceId": "Dokument-ID",
+      "expenseId": "Ausgaben-ID",
+      "paymentId": "Zahlungs-ID",
+      "orderId": "Bestell-ID",
+      "submit": "Korrektur buchen",
+      "success": "Korrekturbuchung angelegt."
+    }
+  },
+  "periods": {
+    "metaTitle": "Periodenabschluss",
+    "title": "Periodenabschluss",
+    "description": "Gesperrte Monate nehmen keine neuen Buchungen und keine Änderungen an Ausgaben mit Datum im Monat mehr an. Entsperren darf nur der Eigentümer; jede Änderung wird protokolliert.",
+    "year": "Jahr",
+    "month": "Monat",
+    "status": "Status",
+    "locked": "Gesperrt",
+    "open": "Offen",
+    "lockedAt": "Gesperrt am",
+    "note": "Notiz",
+    "actions": "Aktionen",
+    "tableLabel": "Buchungsperioden {year}",
+    "lock": {
+      "button": "Sperren",
+      "note": "Notiz (optional)",
+      "confirmTitle": "Monat {period} sperren?",
+      "confirmText": "Danach sind keine Buchungen und Ausgabenänderungen mit Datum in diesem Monat mehr möglich, bis der Eigentümer entsperrt.",
+      "success": "Monat gesperrt."
+    },
+    "unlock": {
+      "button": "Entsperren",
+      "reason": "Begründung",
+      "reasonHint": "Pflicht, mindestens 5 Zeichen; steht im Protokoll.",
+      "success": "Monat entsperrt.",
+      "ownerOnly": "Entsperren nur durch den Eigentümer"
+    }
+  },
+  "expenses": {
+    "historyTitle": "Änderungshistorie",
+    "historyDescription": "Jede Änderung und Löschung mit Begründung. Die Journalbuchung wird dabei nie überschrieben, sondern storniert und neu gebucht.",
+    "historyEmpty": "Keine Einträge.",
+    "action": {
+      "create": "Angelegt",
+      "update": "Geändert",
+      "delete": "Gelöscht"
+    },
+    "when": "Zeitpunkt",
+    "what": "Änderung",
+    "reason": "Begründung",
+    "changes": "Geänderte Felder",
+    "noReason": "–",
+    "reasonLabel": "Begründung der Änderung",
+    "reasonHint": "Pflicht, mindestens 5 Zeichen. Wird in der Änderungshistorie gespeichert.",
+    "deleteReasonLabel": "Begründung der Löschung",
+    "fields": {
+      "date": "Datum",
+      "vendor": "Lieferant",
+      "description": "Beschreibung",
+      "category": "Kategorie",
+      "documentNumber": "Belegnummer",
+      "netCents": "Netto",
+      "vatCents": "IVA",
+      "totalCents": "Gesamt",
+      "vendorCountry": "Land"
+    }
+  },
+  "errors": {
+    "period_locked": "Die Buchungsperiode ist gesperrt. Buchungen und Änderungen mit Datum in diesem Monat sind erst nach dem Entsperren durch den Eigentümer möglich.",
+    "conflict": "Die Buchung wurde bereits storniert oder ist selbst ein Storno.",
+    "not_found": "Der Datensatz bzw. der verknüpfte Beleg wurde nicht gefunden.",
+    "invalid_input": "Die Eingaben sind unvollständig oder ungültig.",
+    "validation": "Bitte die markierten Felder prüfen.",
+    "invalid_period": "Der Zeitraum ist ungültig oder es sind keine Zahlungen vorgesehen.",
+    "invalid_transition": "Dieser Statuswechsel ist nicht möglich.",
+    "forbidden": "Für diese Aktion fehlt die Berechtigung.",
+    "unauthenticated": "Bitte melden Sie sich erneut an.",
+    "expense_not_found": "Die Ausgabe wurde nicht gefunden.",
+    "expense_total_mismatch": "Der Gesamtbetrag passt nicht zu Netto und IVA.",
+    "f24_not_editable": "Der F24-Entwurf ist bereits freigegeben und kann nicht mehr geändert werden.",
+    "f24_draft_not_found": "Der F24-Entwurf wurde nicht gefunden.",
+    "network": "Keine Verbindung zum Server. Bitte erneut versuchen.",
+    "field_invalid": "Bitte diese Angabe prüfen.",
+    "invalid_amount": "Bitte einen Betrag wie 123,45 eingeben (höchstens zwei Nachkommastellen).",
+    "invalid_rate": "Bitte einen Prozentsatz wie 24 oder 24,48 eingeben.",
+    "invalid_brackets": "Bitte die Stufen im Format „Obergrenze;Satz“ eingeben, letzte Zeile „;Satz“.",
+    "required": "Pflichtfeld.",
+    "fallback": "Die Aktion ist fehlgeschlagen. Bitte erneut versuchen."
+  }
+}

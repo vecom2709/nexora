@@ -1,0 +1,99 @@
+{
+  "metaTitle": "Your order",
+  "eyebrow": "Order status",
+  "title": "Order {number}",
+  "placedOn": "Placed on {date}",
+  "continueShopping": "Continue shopping",
+  "toAccount": "Go to my account",
+  "requestReturn": "Request a return",
+  "help": "Questions about your order? You will find our contact details in the <imprint>legal notice</imprint>. Information on your <withdrawal>right of withdrawal</withdrawal> is available here.",
+  "pending": {
+    "title": "Confirming your payment",
+    "text": "We are waiting for confirmation from the payment provider. This usually takes just a few seconds – the page updates automatically.",
+    "timeoutTitle": "Confirmation is taking longer than usual",
+    "timeoutText": "We have not yet received the payment confirmation. There is no need to pay again: as soon as the confirmation arrives, we will send you an email. You can also refresh this page later.",
+    "refresh": "Refresh status"
+  },
+  "unpaid": {
+    "title": "Payment not yet received",
+    "text": "This order is awaiting payment. The items remain reserved for a limited time; without payment, the order is cancelled automatically.",
+    "action": "Pay now",
+    "redirecting": "Redirecting to payment …"
+  },
+  "thanks": {
+    "title": "Thank you for your order!",
+    "text": "We have received your payment. The order confirmation is on its way to {email}."
+  },
+  "cancelled": {
+    "title": "Order cancelled",
+    "text": "This order has been cancelled and you have not been charged.",
+    "textPaid": "This order has been cancelled. The amount already paid is being refunded to the payment method used."
+  },
+  "refunded": {
+    "title": "Order refunded",
+    "text": "We have refunded {amount} to the payment method used. It may take a few business days to appear."
+  },
+  "partiallyRefunded": {
+    "title": "Partial refund",
+    "text": "We have refunded {amount} to the payment method used. It may take a few business days to appear."
+  },
+  "progress": {
+    "label": "Order progress",
+    "done": "completed",
+    "open": "pending",
+    "summary": "Steps completed: {done} of {total}",
+    "steps": {
+      "placed": "Order received",
+      "paid": "Payment confirmed",
+      "processing": "Being prepared",
+      "shipped": "Shipped",
+      "delivered": "Delivered"
+    }
+  },
+  "items": {
+    "title": "Items",
+    "quantityTimesPrice": "{quantity} × {price}",
+    "sku": "Item no.: {sku}"
+  },
+  "shipments": {
+    "title": "Shipping and tracking",
+    "empty": "As soon as your order has been shipped, you will find the tracking details here.",
+    "none": "There is no shipment for this order.",
+    "shippedOn": "Shipped on",
+    "carrier": "Carrier",
+    "trackingNumber": "Tracking number",
+    "track": "Track shipment"
+  },
+  "addresses": {
+    "title": "Addresses",
+    "shipping": "Delivery address",
+    "billing": "Billing address",
+    "shippingAndBilling": "Delivery and billing address",
+    "contact": "Contact"
+  },
+  "totals": {
+    "title": "Amounts",
+    "items": "Items",
+    "itemsDiscounted": "Items (discount included)",
+    "shipping": "Shipping",
+    "shippingWith": "Shipping ({method})",
+    "free": "Free",
+    "total": "Total",
+    "totalNet": "Total (net)",
+    "refunded": "Refunded",
+    "paidOn": "Paid on {date}",
+    "notPaid": "Not yet paid"
+  },
+  "documents": {
+    "title": "Documents",
+    "empty": "There are no documents for this order.",
+    "pending": "Your sales document is being prepared and will be available here shortly.",
+    "download": "download PDF",
+    "types": {
+      "invoice": "Invoice",
+      "receipt": "Payment receipt",
+      "credit_note": "Credit note",
+      "other": "Document"
+    }
+  }
+}

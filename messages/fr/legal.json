@@ -1,0 +1,411 @@
+{
+  "ui": {
+    "eyebrow": "Informations légales",
+    "updated": "Dernière mise à jour : {date}",
+    "toc": "Sommaire",
+    "print": "Imprimer",
+    "home": "Accueil",
+    "sectionLink": "Lien direct vers la section « {title} »",
+    "toTop": "Haut de page",
+    "more": "Autres informations légales",
+    "loading": "Chargement du texte…"
+  },
+  "labels": {
+    "address": "Adresse",
+    "vatNumber": "Numéro de TVA (Partita IVA)",
+    "codiceFiscale": "Code fiscal (Codice Fiscale)",
+    "rea": "REA (registre italien des entreprises)",
+    "pec": "PEC (courrier électronique certifié)",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "companyMissingTitle": "Coordonnées du vendeur non encore renseignées",
+    "companyMissingText": "Les informations relatives au vendeur n’ont pas encore été saisies pour cette boutique."
+  },
+  "imprint": {
+    "title": "Mentions légales",
+    "description": "Identification du vendeur, coordonnées et informations sur le règlement des litiges de consommation.",
+    "provider": {
+      "title": "Vendeur",
+      "p1": "Exploitant de la boutique en ligne {shop} et cocontractant pour toutes les commandes (informations fournies conformément à l’art. 7 du décret législatif italien n° 70/2003 et à l’art. 49 du Code italien de la consommation) :"
+    },
+    "contact": {
+      "title": "Contact",
+      "p1": "Vous pouvez nous joindre rapidement et directement par les moyens suivants – y compris pour une réclamation, une question sur une commande ou l’exercice de votre droit de rétractation :"
+    },
+    "additional": {
+      "title": "Informations complémentaires"
+    },
+    "disputes": {
+      "title": "Règlement des litiges de consommation",
+      "p1": "En cas de difficulté avec une commande, nous vous invitons à nous contacter en premier lieu ; nous trouvons en général rapidement une solution ensemble.",
+      "p2": "Les consommateurs peuvent en outre engager une procédure de règlement extrajudiciaire des litiges (REL/ADR) au titre des art. 141 et suivants du Code italien de la consommation auprès de l’un des organismes inscrits sur la liste tenue par le ministère italien des Entreprises et du Made in Italy. Nous ne nous sommes pas engagés à l’avance à participer à une procédure devant un organisme déterminé et examinons une éventuelle participation au cas par cas. Les consommateurs résidant dans un autre État membre de l’UE peuvent s’adresser gratuitement, pour les questions transfrontalières, au Centre européen des consommateurs de leur pays (réseau ECC-Net).",
+      "p3": "La plateforme européenne de règlement en ligne des litiges (plateforme RLL) de la Commission européenne a été supprimée par le règlement (UE) 2024/3228 avec effet au 20 juillet 2025 et n’est plus disponible."
+    },
+    "content": {
+      "title": "Contenus et droit d’auteur",
+      "p1": "Les textes, les images et la présentation de cette boutique sont protégés par le droit d’auteur. Toute utilisation dépassant l’usage privé nécessite notre accord préalable ou celui des titulaires des droits concernés.",
+      "p2": "Nous préparons les photos et les descriptions des produits avec le plus grand soin. De légères différences d’aspect, par exemple de couleur en raison des réglages de votre écran, ne peuvent être totalement exclues ; vos droits légaux n’en sont pas affectés."
+    }
+  },
+  "terms": {
+    "title": "Conditions générales de vente",
+    "description": "Les conditions applicables aux commandes passées dans notre boutique en ligne : conclusion du contrat, prix, paiement, livraison, garantie légale et droit applicable.",
+    "scope": {
+      "title": "Champ d’application et parties au contrat",
+      "p1": "Les présentes conditions générales de vente s’appliquent à toutes les commandes passées dans la boutique en ligne {shop}. Votre cocontractant est le vendeur indiqué dans les <imprint>mentions légales</imprint> (ci-après « le vendeur » ou « nous »).",
+      "p2": "Est consommateur toute personne physique qui agit à des fins qui n’entrent pas dans le cadre de son activité commerciale, industrielle, artisanale ou libérale (art. 3 du Code italien de la consommation). Les dispositions protectrices des consommateurs figurant dans les présentes conditions – notamment le droit de rétractation et la garantie légale de conformité – ne s’appliquent qu’aux consommateurs. Pour les professionnels, les conditions s’appliquent pour le reste par analogie.",
+      "p3": "La version applicable est celle publiée sur cette page au moment de la commande. Les conditions divergentes du client ne font pas partie du contrat, sauf accord exprès de notre part."
+    },
+    "contract": {
+      "title": "Conclusion du contrat",
+      "p1": "La présentation des produits dans la boutique ne constitue pas une offre ferme, mais une invitation à passer commande.",
+      "p2": "La commande se déroule selon les étapes suivantes :",
+      "steps": {
+        "cart": "Vous placez les produits souhaités dans le panier.",
+        "data": "Vous indiquez vos coordonnées ainsi que vos adresses de facturation et de livraison.",
+        "shipping": "Vous choisissez le mode de livraison ; les frais de livraison, les taxes et le prix total sont affichés.",
+        "review": "Vous vérifiez l’ensemble des informations dans le récapitulatif de la commande, pouvez les corriger, puis acceptez les présentes conditions et prenez connaissance des informations sur le droit de rétractation.",
+        "pay": "En cliquant sur le bouton de commande avec obligation de paiement, vous émettez une offre ferme et êtes redirigé vers la page de paiement sécurisée."
+      },
+      "p3": "Jusqu’à l’envoi de la commande, vous pouvez à tout moment vérifier et corriger vos saisies en revenant en arrière dans le récapitulatif ou en modifiant le panier.",
+      "p4": "Le contrat est conclu dès que nous confirmons votre commande par e-mail après le paiement (confirmation de commande). Cet e-mail reprend le détail de votre commande sur un support durable.",
+      "p5": "Si le paiement n’est pas finalisé dans un délai de {timeoutMinutes} minutes après l’envoi de la commande, celle-ci est automatiquement annulée ; aucun contrat n’est alors conclu et les articles réservés sont remis en vente.",
+      "p6": "Le contrat peut être conclu en italien, en allemand, en anglais, en français ou en espagnol ; la langue qui fait foi est celle dans laquelle vous passez la commande.",
+      "p7": "Nous conservons les données de la commande. Vous les recevez avec la confirmation de commande et pouvez – si vous êtes inscrit – les consulter à tout moment dans votre <account>compte client</account>. Les présentes conditions peuvent être consultées, enregistrées et imprimées à tout moment depuis cette page."
+    },
+    "prices": {
+      "title": "Prix et taxes",
+      "ordinarioGross": "Tous les prix sont des prix finaux en euros, taxe sur la valeur ajoutée (IVA) comprise.",
+      "ordinarioNet": "Tous les prix s’entendent en euros, hors taxe sur la valeur ajoutée (IVA). La TVA et le prix total toutes taxes comprises sont indiqués au cours de la commande, avant que vous ne la validiez.",
+      "forfettarioGross": "Tous les prix sont des prix finaux en euros. Le vendeur relève du régime forfaitaire italien (regime forfettario, art. 1, al. 54 à 89, de la loi n° 190/2014) ; en conséquence, aucune taxe sur la valeur ajoutée (IVA) n’est appliquée ni mentionnée sur les ventes soumises à la fiscalité italienne.",
+      "forfettarioNet": "Tous les prix s’entendent en euros. Le vendeur relève du régime forfaitaire italien (regime forfettario, art. 1, al. 54 à 89, de la loi n° 190/2014) ; en conséquence, aucune taxe sur la valeur ajoutée (IVA) n’est appliquée sur les ventes soumises à la fiscalité italienne. Si une livraison vers un autre État membre donne lieu à la TVA du pays de destination, celle-ci est indiquée avec le prix total au cours de la commande, avant que vous ne la validiez.",
+      "oss": "Pour les livraisons à des consommateurs situés dans d’autres États membres de l’UE, la TVA du pays de destination est appliquée et reversée par l’intermédiaire du guichet unique (OSS). Le prix total indiqué au cours de la commande fait foi.",
+      "ossThreshold": "Les livraisons à des consommateurs situés dans d’autres États membres de l’UE sont soumises à la fiscalité italienne tant que le seuil européen des ventes à distance de {ossThreshold} par année civile n’est pas dépassé. Une fois ce seuil dépassé, la TVA du pays de destination est appliquée. Le prix total indiqué au cours de la commande fait foi.",
+      "business": "Pour les livraisons à des professionnels établis dans d’autres États membres de l’UE et disposant d’un numéro de TVA intracommunautaire valide, confirmé par le système VIES, aucune TVA italienne n’est facturée ; la taxe est due par le destinataire (autoliquidation).",
+      "shipping": "Des frais de livraison s’ajoutent au prix. Ils dépendent du pays de livraison et du poids, sont détaillés à la page <shipping>Livraison et paiement</shipping> et sont affichés dans le panier et au cours de la commande avant sa validation.",
+      "invoice": "Après réception du paiement, nous mettons à votre disposition, par voie électronique, le justificatif ou la facture prévus par la loi."
+    },
+    "payment": {
+      "title": "Paiement",
+      "p1": "Le paiement est traité par le prestataire de services de paiement Stripe (Stripe Payments Europe, Ltd., Irlande). Vous pouvez régler par carte de crédit ou de débit ainsi que par les autres moyens de paiement proposés pour votre pays sur la page de paiement.",
+      "p2": "Le prix est exigible à la validation de la commande et est débité immédiatement par le moyen de paiement choisi. Nous ne facturons aucun supplément pour l’utilisation des moyens de paiement.",
+      "p3": "Vous saisissez vos données de paiement exclusivement sur la page du prestataire de paiement ; nous ne recevons ni ne conservons aucune donnée de carte."
+    },
+    "delivery": {
+      "title": "Livraison",
+      "p1": "Nous livrons dans les pays indiqués à la page <shipping>Livraison et paiement</shipping>, à l’adresse de livraison que vous avez communiquée.",
+      "p2": "La marchandise vous est expédiée pour notre compte directement depuis l’entrepôt du fournisseur concerné. Si une commande comprend des articles de fournisseurs différents, elle peut vous parvenir en plusieurs colis ; il n’en résulte aucun frais de livraison supplémentaire pour vous.",
+      "p3": "Les délais de livraison prévisionnels sont indiqués pour chaque mode de livraison et courent à compter de la réception du paiement. Sauf indication contraire, nous livrons au plus tard dans les 30 jours suivant la conclusion du contrat (art. 61 du Code italien de la consommation).",
+      "p4": "Si, par exception, un article commandé n’est pas disponible, nous vous en informons sans délai et vous remboursons immédiatement les sommes déjà versées pour cet article.",
+      "p5": "Pour les consommateurs, le risque de perte ou d’endommagement fortuit de la marchandise n’est transféré qu’au moment où vous-même, ou un tiers désigné par vous et autre que le transporteur, prenez physiquement possession de la marchandise.",
+      "p6": "Nous vous prions de vérifier le colis à la réception et de nous signaler dès que possible tout dommage de transport apparent. Cela nous aide à faire valoir nos droits auprès du transporteur ; vos droits légaux n’en dépendent pas."
+    },
+    "retention": {
+      "title": "Réserve de propriété",
+      "p1": "La marchandise livrée reste notre propriété jusqu’au paiement intégral du prix."
+    },
+    "withdrawal": {
+      "title": "Droit de rétractation",
+      "p1": "Les consommateurs disposent d’un droit de rétractation de {days} jours. Les conditions, les exceptions, les effets ainsi que le modèle de formulaire de rétractation figurent à la page <withdrawal>Droit de rétractation</withdrawal>."
+    },
+    "warranty": {
+      "title": "Garantie légale de conformité",
+      "p1": "Les consommateurs bénéficient de la garantie légale de conformité prévue aux art. 128 et suivants du Code italien de la consommation. Nous répondons de tout défaut de conformité existant au moment de la livraison et apparaissant dans un délai de deux ans à compter de celle-ci.",
+      "p2": "En cas de défaut de conformité, vous pouvez demander, à votre choix, la réparation ou le remplacement sans frais du bien, à condition que le remède choisi ne soit ni impossible ni disproportionné. Dans les conditions prévues par la loi, vous pouvez à la place obtenir une réduction proportionnelle du prix ou la résolution du contrat.",
+      "p3": "Tout défaut de conformité apparaissant dans un délai d’un an à compter de la livraison est présumé avoir existé au moment de celle-ci, sauf si cette présomption est incompatible avec la nature du bien ou du défaut. Votre action se prescrit par 26 mois à compter de la livraison.",
+      "p4": "Pour faire valoir vos droits, veuillez nous contacter en indiquant le numéro de commande et une brève description du défaut (coordonnées dans les <imprint>mentions légales</imprint>). Une éventuelle garantie commerciale du fabricant s’ajoute à la garantie légale et ne la restreint pas.",
+      "p5": "Pour les professionnels, les art. 1490 et suivants du Code civil italien s’appliquent : les vices doivent être dénoncés dans les huit jours suivant leur découverte et l’action se prescrit par un an à compter de la livraison."
+    },
+    "liability": {
+      "title": "Responsabilité",
+      "p1": "Notre responsabilité est illimitée en cas de dol ou de faute lourde, en cas d’atteinte à la vie, à l’intégrité physique ou à la santé, ainsi que dans tous les cas où la loi prévoit une responsabilité impérative, notamment au titre de la responsabilité du fait des produits défectueux.",
+      "p2": "Pour le reste, et dans la mesure permise par la loi, notre responsabilité est limitée au dommage prévisible lors de la conclusion du contrat. Les droits reconnus aux consommateurs par le Code italien de la consommation demeurent en tout état de cause inchangés.",
+      "p3": "Nous ne répondons pas des retards ou des inexécutions dus à des événements échappant à notre contrôle (force majeure) ; dans ce cas, nous vous en informons sans délai."
+    },
+    "disputes": {
+      "title": "Réclamations et règlement des litiges",
+      "p1": "Veuillez adresser vos réclamations aux coordonnées indiquées dans les <imprint>mentions légales</imprint>. Nous vous répondons dans les meilleurs délais.",
+      "p2": "Les consommateurs peuvent engager une procédure de règlement extrajudiciaire des litiges (REL/ADR) au titre des art. 141 et suivants du Code italien de la consommation auprès de l’un des organismes inscrits sur la liste tenue par le ministère italien des Entreprises et du Made in Italy. Nous ne nous sommes pas engagés à l’avance à participer à une procédure devant un organisme déterminé et examinons une éventuelle participation au cas par cas. Le droit de saisir les juridictions ordinaires demeure intact.",
+      "p3": "La plateforme européenne de règlement en ligne des litiges (plateforme RLL) de la Commission européenne a été supprimée le 20 juillet 2025."
+    },
+    "law": {
+      "title": "Droit applicable et juridiction compétente",
+      "p1": "Le droit italien est applicable, à l’exclusion de la Convention des Nations unies sur les contrats de vente internationale de marchandises (CVIM).",
+      "p2": "À l’égard des consommateurs, ce choix de loi ne s’applique que dans la mesure où il ne les prive pas de la protection que leur assurent les dispositions impératives de l’État dans lequel ils ont leur résidence habituelle (art. 6 du règlement (CE) n° 593/2008).",
+      "p3": "Les litiges avec les consommateurs relèvent de la compétence du tribunal du lieu de résidence ou du domicile élu du consommateur (art. 66-bis du Code italien de la consommation) ; les consommateurs domiciliés dans un autre État membre de l’UE peuvent également saisir les juridictions de leur État de domicile. Les litiges avec les professionnels relèvent du tribunal du siège du vendeur."
+    },
+    "final": {
+      "title": "Dispositions finales",
+      "p1": "Si l’une des dispositions des présentes conditions s’avérait nulle, la validité des autres dispositions n’en serait pas affectée ; la disposition nulle est remplacée par les règles légales.",
+      "p2": "Nous pouvons modifier les présentes conditions pour l’avenir. Votre commande reste régie par la version publiée au moment où elle a été passée."
+    }
+  },
+  "withdrawal": {
+    "title": "Droit de rétractation",
+    "description": "Votre droit de rétractation en tant que consommateur : délai, exercice, effets, exceptions et modèle de formulaire de rétractation.",
+    "intro": "Le droit de rétractation exposé ci-dessous appartient aux consommateurs, c’est-à-dire aux personnes physiques qui commandent à des fins n’entrant pas dans le cadre de leur activité commerciale ou professionnelle (art. 52 et suivants du Code italien de la consommation, directive 2011/83/UE).",
+    "right": {
+      "title": "Droit de rétractation",
+      "p1": "Vous avez le droit de vous rétracter du présent contrat sans donner de motif dans un délai de {days} jours.",
+      "p2": "Le délai de rétractation expire {days} jours après le jour où vous-même, ou un tiers autre que le transporteur et désigné par vous, prend physiquement possession du bien. Si vous avez commandé plusieurs biens au moyen d’une seule commande et que ces biens sont livrés séparément, le délai expire {days} jours après le jour où vous-même, ou un tiers autre que le transporteur et désigné par vous, prend physiquement possession du dernier bien.",
+      "p3": "Pour exercer le droit de rétractation, vous devez nous notifier votre décision de rétractation du présent contrat au moyen d’une déclaration dénuée d’ambiguïté (par exemple, lettre envoyée par la poste ou courrier électronique).",
+      "p4": "Vous pouvez utiliser le modèle de formulaire de rétractation figurant ci-dessous, mais ce n’est pas obligatoire.",
+      "p5": "Pour que le délai de rétractation soit respecté, il suffit que vous transmettiez votre communication relative à l’exercice du droit de rétractation avant l’expiration du délai de rétractation."
+    },
+    "consequences": {
+      "title": "Effets de la rétractation",
+      "p1": "En cas de rétractation de votre part du présent contrat, nous vous rembourserons tous les paiements reçus de vous, y compris les frais de livraison (à l’exception des frais supplémentaires découlant du fait que vous avez choisi, le cas échéant, un mode de livraison autre que le mode moins coûteux de livraison standard proposé par nous) sans retard excessif et, en tout état de cause, au plus tard quatorze jours à compter du jour où nous sommes informés de votre décision de rétractation du présent contrat. Nous procéderons au remboursement en utilisant le même moyen de paiement que celui que vous aurez utilisé pour la transaction initiale, sauf si vous convenez expressément d’un moyen différent ; en tout état de cause, ce remboursement n’occasionnera pas de frais pour vous.",
+      "p2": "Nous pouvons différer le remboursement jusqu’à ce que nous ayons reçu le bien ou jusqu’à ce que vous ayez fourni une preuve d’expédition du bien, la date retenue étant celle du premier de ces faits.",
+      "returnWithAddress": "Vous devrez renvoyer ou rendre le bien, à notre adresse indiquée ci-dessus, sans retard excessif et, en tout état de cause, au plus tard quatorze jours après que vous nous aurez communiqué votre décision de rétractation du présent contrat, à moins que nous ne vous indiquions, après réception de votre rétractation, une autre adresse de retour (par exemple l’entrepôt du fournisseur). Ce délai est réputé respecté si vous renvoyez le bien avant l’expiration du délai de quatorze jours.",
+      "returnWithoutAddress": "Vous devrez renvoyer ou rendre le bien, à l’adresse de retour que nous vous communiquerons après réception de votre rétractation, sans retard excessif et, en tout état de cause, au plus tard quatorze jours après que vous nous aurez communiqué votre décision de rétractation du présent contrat. Ce délai est réputé respecté si vous renvoyez le bien avant l’expiration du délai de quatorze jours.",
+      "costsConsumer": "Vous devrez prendre en charge les frais directs de renvoi du bien.",
+      "costsSeller": "Nous prendrons en charge les frais de renvoi du bien.",
+      "p3": "Votre responsabilité n’est engagée qu’à l’égard de la dépréciation du bien résultant de manipulations autres que celles nécessaires pour établir la nature, les caractéristiques et le bon fonctionnement de ce bien."
+    },
+    "exceptions": {
+      "title": "Exceptions au droit de rétractation",
+      "p1": "Conformément à l’art. 59 du Code italien de la consommation, le droit de rétractation est exclu, entre autres, pour les contrats portant sur",
+      "items": {
+        "custom": "la fourniture de biens confectionnés selon les spécifications du consommateur ou nettement personnalisés ;",
+        "perishable": "la fourniture de biens susceptibles de se détériorer ou de se périmer rapidement ;",
+        "sealedHygiene": "la fourniture de biens scellés ne pouvant être renvoyés pour des raisons de protection de la santé ou d’hygiène et qui ont été descellés après la livraison ;",
+        "mixed": "la fourniture de biens qui, après avoir été livrés et de par leur nature, sont mélangés de manière indissociable avec d’autres articles ;",
+        "sealedMedia": "la fourniture d’enregistrements audio ou vidéo scellés ou de logiciels informatiques scellés et qui ont été descellés après la livraison ;",
+        "press": "la fourniture d’un journal, d’un périodique ou d’un magazine, sauf pour les contrats d’abonnement à ces publications."
+      },
+      "p2": "Si l’une de ces exceptions s’applique à un article, nous vous le signalons avant la validation de la commande."
+    },
+    "form": {
+      "title": "Modèle de formulaire de rétractation",
+      "p1": "Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat."
+    },
+    "formFields": {
+      "heading": "Formulaire de rétractation",
+      "to": "À l’attention de",
+      "statement": "Je/nous (*) vous notifie/notifions (*) par la présente ma/notre (*) rétractation du contrat portant sur la vente du bien (*) ci-dessous :",
+      "ordered": "Commandé le (*)",
+      "received": "Reçu le (*)",
+      "name": "Nom du (des) consommateur(s)",
+      "address": "Adresse du (des) consommateur(s)",
+      "signature": "Signature du (des) consommateur(s) (uniquement en cas de notification du présent formulaire sur papier)",
+      "date": "Date",
+      "footnote": "(*) Rayez la mention inutile."
+    },
+    "warranty": {
+      "title": "La garantie légale reste acquise",
+      "p1": "Indépendamment du droit de rétractation, vous bénéficiez de la garantie légale de conformité de deux ans. Vous trouverez les détails dans les <terms>conditions générales de vente</terms>."
+    }
+  },
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "description": "Quelles données personnelles cette boutique traite, à quelles fins, pendant combien de temps – et quels sont vos droits.",
+    "intro": "Par la présente politique, nous vous informons, conformément aux art. 13 et 14 du règlement (UE) 2016/679 (règlement général sur la protection des données, RGPD) et au code italien de protection des données (décret législatif n° 196/2003), de la manière dont nous traitons vos données personnelles lorsque vous visitez cette boutique et y passez commande.",
+    "controller": {
+      "title": "Responsable du traitement",
+      "p1": "Le responsable du traitement est l’exploitant de cette boutique :",
+      "p2": "Pour toute question relative à la protection des données – y compris l’exercice de vos droits –, vous pouvez nous joindre aux coordonnées indiquées dans les <imprint>mentions légales</imprint>."
+    },
+    "principles": {
+      "title": "L’essentiel en bref",
+      "p1": "Nous ne traitons que les données nécessaires au fonctionnement de la boutique, au traitement de votre commande et au respect de nos obligations légales.",
+      "p2": "Cette boutique n’utilise aucun outil d’analyse ou de suivi, aucun cookie publicitaire, aucun module de réseau social et aucune police de caractères chargée depuis un serveur externe. Tous les contenus des pages sont servis par notre propre serveur ; aucun profil de votre navigation n’est établi."
+    },
+    "server": {
+      "title": "Visite de la boutique",
+      "p1": "À chaque consultation de page, notre serveur traite les données de connexion techniquement nécessaires : adresse IP, date et heure, adresse consultée ainsi que des informations sur le navigateur et le système d’exploitation. Sans ces données, la page ne peut pas être transmise à votre appareil.",
+      "p2": "Pour nous protéger contre les abus (par exemple les tentatives de connexion automatisées), nous comptons brièvement, par adresse IP, les accès aux fonctions de connexion, de commande et de formulaire ; ces compteurs sont supprimés au bout d’un jour environ au plus tard.",
+      "p3": "La base juridique est notre intérêt légitime à exploiter la boutique de manière sûre et stable (art. 6, par. 1, point f), du RGPD)."
+    },
+    "cookies": {
+      "title": "Cookies et stockage local",
+      "p1": "Nous utilisons exclusivement des cookies techniquement nécessaires. Ils servent uniquement à fournir le service que vous demandez ; aucun consentement n’est requis à cet effet (art. 122 du décret législatif n° 196/2003).",
+      "p2": "Vous pouvez supprimer ou bloquer les cookies dans les réglages de votre navigateur. Le panier et la connexion ne fonctionneront toutefois plus."
+    },
+    "cookieTable": {
+      "caption": "Cookies et entrées de stockage local utilisés",
+      "name": "Nom",
+      "purpose": "Finalité",
+      "duration": "Durée de conservation",
+      "cart": {
+        "purpose": "Associe le panier à votre navigateur.",
+        "duration": "30 jours"
+      },
+      "session": {
+        "purpose": "Vous maintient connecté à votre compte client après la connexion.",
+        "duration": "Jusqu’à la déconnexion ; prend fin après 30 jours d’inactivité et au plus tard après 180 jours"
+      },
+      "wishlist": {
+        "purpose": "Associe la liste d'envies à votre navigateur sans compte client. Il n'est déposé que lorsque vous enregistrez un produit (fonction que vous avez demandée) ; après connexion, la liste est transférée dans votre compte.",
+        "duration": "180 jours"
+      },
+      "locale": {
+        "purpose": "Mémorise la langue choisie.",
+        "duration": "Jusqu’à la fermeture du navigateur"
+      },
+      "theme": {
+        "purpose": "Mémorise l’apparence choisie (claire ou sombre) ; n’est déposé que si vous changez l’apparence.",
+        "duration": "1 an"
+      },
+      "notice": {
+        "purpose": "Entrée dans le stockage local de votre navigateur (ce n’est pas un cookie) : mémorise que vous avez fermé l’avis relatif aux cookies. Elle ne nous est pas transmise.",
+        "duration": "Jusqu’à ce que vous la supprimiez dans le navigateur"
+      },
+      "compare": {
+        "purpose": "Entrée dans le stockage local de votre navigateur (ce n'est pas un cookie) : mémorise au maximum 4 produits à comparer. Les identifiants des produits ne nous sont transmis que lorsque vous ouvrez la page de comparaison.",
+        "duration": "Jusqu'à ce que vous vidiez le comparateur ou la supprimiez dans le navigateur"
+      }
+    },
+    "orders": {
+      "title": "Commandes",
+      "p1": "Lorsque vous passez commande, nous traitons votre nom, votre adresse e-mail, vos adresses de facturation et de livraison, le cas échéant votre numéro de téléphone, les articles commandés, vos messages relatifs à la commande ainsi que l’état du paiement et de la livraison. Pour les commandes d’entreprises s’ajoutent la raison sociale, le numéro de TVA et – pour la facture électronique italienne – le code fiscal, le code destinataire (SdI) ou l’adresse PEC.",
+      "p2": "Nous enregistrons également le moment où vous avez accepté les conditions générales de vente et pris connaissance des informations sur le droit de rétractation. Vous pouvez consulter l’état de votre commande grâce à un lien personnel figurant dans la confirmation de commande.",
+      "p3": "Les bases juridiques sont l’exécution du contrat de vente (art. 6, par. 1, point b), du RGPD) et nos obligations légales, notamment en matière de facturation et de comptabilité (art. 6, par. 1, point c), du RGPD)."
+    },
+    "account": {
+      "title": "Compte client",
+      "p1": "Si vous créez un compte client, nous enregistrons votre adresse e-mail, votre nom, votre langue, vos adresses enregistrées et votre mot de passe – ce dernier uniquement sous la forme d’une empreinte (hachage) irréversible. Pour confirmer votre adresse e-mail et réinitialiser votre mot de passe, nous envoyons des messages contenant des liens à usage unique et à durée limitée.",
+      "p2": "Pour chaque connexion, nous enregistrons, pour des raisons de sécurité, la date et l’heure, l’adresse IP et l’identifiant du navigateur, afin que vous puissiez consulter vos sessions actives et y mettre fin ; les opérations sensibles telles que les connexions et les changements de mot de passe sont consignées dans un journal.",
+      "p3": "Les bases juridiques sont la mise à disposition du compte à votre demande (art. 6, par. 1, point b), du RGPD) et notre intérêt légitime à la sécurité des comptes (art. 6, par. 1, point f), du RGPD). Vous ne recevez des e-mails promotionnels que si vous y avez expressément consenti (art. 6, par. 1, point a), du RGPD) ; vous pouvez retirer ce consentement à tout moment dans votre compte client."
+    },
+    "payment": {
+      "title": "Paiement via Stripe",
+      "p1": "Les paiements sont traités par Stripe Payments Europe, Ltd., 1 Grand Canal Street Lower, Grand Canal Dock, Dublin, Irlande. Pour payer, vous êtes redirigé vers la page de paiement de Stripe. Nous lui transmettons votre adresse e-mail, le numéro de commande, les articles commandés et le montant.",
+      "p2": "Vous saisissez vos données de carte et autres données de paiement exclusivement auprès de Stripe ; nous ne les recevons pas. Stripe nous communique uniquement le résultat du paiement, le moyen de paiement utilisé et un identifiant de transaction.",
+      "p3": "La base juridique est l’exécution du contrat (art. 6, par. 1, point b), du RGPD). Stripe traite également vos données sous sa propre responsabilité, notamment pour la prévention de la fraude et le respect de ses propres obligations légales ; vous trouverez les détails dans la politique de confidentialité de Stripe."
+    },
+    "fulfilment": {
+      "title": "Livraison par les fournisseurs et les transporteurs",
+      "p1": "La marchandise est expédiée directement par nos fournisseurs. À cette fin, nous transmettons au fournisseur concerné et au transporteur mandaté votre nom, votre adresse de livraison, les articles commandés et – dans la mesure nécessaire à la livraison – votre numéro de téléphone ou votre adresse e-mail.",
+      "p2": "La base juridique est l’exécution du contrat (art. 6, par. 1, point b), du RGPD). Les destinataires ne peuvent utiliser ces données que pour la livraison de votre commande."
+    },
+    "email": {
+      "title": "E-mails",
+      "p1": "Nous vous envoyons les e-mails nécessaires à la commande et au compte : confirmation de commande, avis d’expédition, facture, avis de remboursement ainsi que les messages de confirmation de l’adresse e-mail et de réinitialisation du mot de passe. L’envoi est assuré par un prestataire de messagerie (SMTP) qui transmet les messages pour notre compte ; nous tenons un journal des envois.",
+      "p2": "Lorsque vous nous écrivez par e-mail, nous traitons vos informations afin de répondre à votre demande (art. 6, par. 1, point b) ou f), du RGPD)."
+    },
+    "vatCheck": {
+      "title": "Vérification du numéro de TVA",
+      "p1": "Lorsqu’une entreprise indique un numéro de TVA intracommunautaire, nous en vérifions la validité au moyen du système d’échange d’informations sur la TVA (VIES) de la Commission européenne, à laquelle nous transmettons ce numéro. Nous y sommes tenus par la législation fiscale (art. 6, par. 1, point c), du RGPD)."
+    },
+    "recipients": {
+      "title": "Destinataires des données",
+      "p1": "Vos données ne sont communiquées qu’aux destinataires qui en ont besoin pour les finalités indiquées :",
+      "items": {
+        "hosting": "l’hébergeur sur les serveurs duquel la boutique et la base de données sont exploitées (sous-traitant au sens de l’art. 28 du RGPD) ;",
+        "email": "le prestataire de messagerie chargé de l’envoi des messages (sous-traitant) ;",
+        "stripe": "Stripe, en tant que prestataire de services de paiement ;",
+        "suppliers": "les fournisseurs qui expédient votre commande ;",
+        "carriers": "les services de colis et de transport qui livrent votre commande ;",
+        "advisors": "notre conseil fiscal et comptable (commercialista), dans la mesure nécessaire à la comptabilité et aux déclarations fiscales ;",
+        "authorities": "les autorités, lorsque la loi nous y oblige – en particulier l’administration fiscale italienne, à laquelle les factures électroniques sont transmises par l’intermédiaire du Sistema di Interscambio."
+      },
+      "p2": "Nous ne vendons pas vos données et ne les transmettons pas à des tiers à des fins publicitaires."
+    },
+    "thirdCountries": {
+      "title": "Transferts vers des pays tiers",
+      "p1": "Nous traitons en principe vos données au sein de l’Union européenne ou de l’Espace économique européen. Stripe peut transférer des données à des sociétés affiliées situées aux États-Unis ; ces transferts reposent sur la décision d’adéquation relative au cadre de protection des données UE–États-Unis ou sur les clauses contractuelles types de la Commission européenne.",
+      "p2": "Si un fournisseur ou un transporteur est établi en dehors de l’Espace économique européen, nous ne lui transmettons que les données nécessaires à la livraison de votre commande, parce que ce transfert est nécessaire à l’exécution du contrat conclu avec vous (art. 49, par. 1, point b), du RGPD), ou sur la base de garanties appropriées au sens de l’art. 46 du RGPD."
+    },
+    "retention": {
+      "title": "Durée de conservation",
+      "p1": "Nous ne conservons vos données que le temps nécessaire à la finalité concernée ou aussi longtemps que la loi l’impose :",
+      "items": {
+        "accounting": "commandes, factures et pièces comptables : dix ans (art. 2220 du Code civil italien et dispositions fiscales) ;",
+        "account": "compte client et adresses enregistrées : jusqu’à la suppression du compte ;",
+        "erasure": "lors de la suppression du compte, les données du compte sont anonymisées et les adresses, sessions et paniers sont supprimés ; les commandes et les factures sont conservées pendant la durée légale, mais ne sont plus rattachées à un compte ;",
+        "carts": "paniers sans commande : 30 jours après la dernière modification ;",
+        "sessions": "sessions de connexion : jusqu’à la déconnexion ou jusqu’à leur expiration ;",
+        "technical": "compteurs de protection contre les abus : un jour environ au maximum."
+      }
+    },
+    "rights": {
+      "title": "Vos droits",
+      "p1": "Le RGPD vous reconnaît les droits suivants :",
+      "items": {
+        "access": "accès aux données enregistrées vous concernant (art. 15) ;",
+        "rectification": "rectification des données inexactes (art. 16) ;",
+        "erasure": "effacement, pour autant qu’aucune obligation légale de conservation ne s’y oppose (art. 17) ;",
+        "restriction": "limitation du traitement (art. 18) ;",
+        "portability": "portabilité des données – remise de vos données dans un format structuré et lisible par machine (art. 20) ;",
+        "objection": "opposition aux traitements fondés sur notre intérêt légitime (art. 21)."
+      },
+      "p2": "Si vous êtes inscrit, vous pouvez, dans votre <account>compte client</account>, rectifier vos données, télécharger un export de vos données et demander la suppression de votre compte.",
+      "p3": "Vous pouvez en outre nous contacter à tout moment ; nous répondons à votre demande dans un délai d’un mois. Vous pouvez retirer à tout moment, pour l’avenir, un consentement que vous avez donné."
+    },
+    "complaint": {
+      "title": "Droit d’introduire une réclamation",
+      "p1": "Si vous estimez que le traitement de vos données enfreint la législation sur la protection des données, vous pouvez introduire une réclamation auprès de l’autorité italienne de protection des données : Garante per la protezione dei dati personali, Piazza Venezia 11, 00187 Roma, Italie – www.garanteprivacy.it.",
+      "p2": "Vous pouvez également vous adresser à l’autorité de contrôle de l’État membre dans lequel vous résidez ou travaillez."
+    },
+    "obligation": {
+      "title": "Caractère obligatoire des informations",
+      "p1": "Les informations signalées comme obligatoires au cours de la commande sont nécessaires à la conclusion et à l’exécution du contrat de vente ; sans elles, nous ne pouvons pas exécuter votre commande.",
+      "p2": "Il n’est procédé à aucune prise de décision automatisée, y compris le profilage, au sens de l’art. 22 du RGPD."
+    },
+    "security": {
+      "title": "Sécurité",
+      "p1": "La connexion à cette boutique est chiffrée (TLS). Les mots de passe ainsi que les jetons d’accès à la session, au panier et au suivi de commande ne sont conservés que sous forme d’empreintes (hachages) ; seules les personnes autorisées, disposant d’un accès personnel et sécurisé, ont accès aux données des clients."
+    },
+    "changes": {
+      "title": "Modifications de la présente politique",
+      "p1": "Nous adaptons la présente politique lorsque la boutique ou le cadre juridique évolue. La version applicable est celle publiée ici, avec la date de mise à jour indiquée ci-dessus."
+    }
+  },
+  "shippingPayment": {
+    "title": "Livraison et paiement",
+    "description": "Pays de livraison, frais de livraison, délais de livraison et moyens de paiement en un coup d’œil.",
+    "intro": "Vous trouverez ici les pays de livraison, les tarifs de livraison et les moyens de paiement actuellement en vigueur. Les frais de livraison applicables à votre commande sont affichés dans le panier et au cours de la commande, avant sa validation.",
+    "countries": {
+      "title": "Pays de livraison",
+      "p1": "Nous livrons aux adresses situées dans les pays suivants :",
+      "p2": "Les livraisons vers d’autres pays ne sont pas possibles pour le moment.",
+      "emptyTitle": "Aucun pays de livraison pour le moment",
+      "emptyText": "Aucun pays de livraison n’est actuellement activé."
+    },
+    "rates": {
+      "title": "Frais et délais de livraison",
+      "p1": "Les frais de livraison dépendent du pays de livraison et du poids total de la commande :",
+      "gross": "Les frais de livraison indiqués sont des prix finaux.",
+      "net": "Les frais de livraison indiqués s’entendent hors TVA éventuellement applicable ; le montant total est indiqué au cours de la commande.",
+      "p2": "Les délais de livraison sont donnés à titre indicatif, en jours ouvrables à compter de la réception du paiement."
+    },
+    "table": {
+      "caption": "Tarifs de livraison",
+      "method": "Mode de livraison",
+      "countries": "Pays de livraison",
+      "weight": "Poids",
+      "price": "Frais de livraison",
+      "delivery": "Délai de livraison",
+      "allCountries": "Tous les pays de livraison",
+      "weightAny": "tout poids",
+      "weightUpTo": "jusqu’à {max}",
+      "weightFrom": "à partir de {min}",
+      "weightRange": "de {min} à {max}",
+      "free": "gratuit",
+      "freeAbove": "gratuit à partir de {amount} d’achat",
+      "days": "{days, plural, one {# jour ouvrable} other {# jours ouvrables}}",
+      "daysRange": "{min} à {max} jours ouvrables",
+      "emptyTitle": "Aucun tarif de livraison publié pour le moment",
+      "emptyText": "Les frais de livraison de votre commande sont affichés au cours de la commande, avant sa validation."
+    },
+    "delivery": {
+      "title": "Expédition et remise",
+      "p1": "Votre commande est expédiée pour notre compte directement depuis l’entrepôt du fournisseur concerné.",
+      "p2": "Si votre commande comprend des articles de fournisseurs différents, elle peut vous parvenir en plusieurs colis. Il n’en résulte aucun frais de livraison supplémentaire pour vous.",
+      "p3": "Dès qu’un colis est en route, vous recevez un avis d’expédition par e-mail – avec, lorsqu’il est disponible, le numéro de suivi.",
+      "p4": "Si une livraison prend du retard ou si un article n’est pas disponible, nous vous en informons sans délai."
+    },
+    "customs": {
+      "title": "Douane et droits à l’importation",
+      "p1": "Les livraisons à l’intérieur de l’Union européenne ne donnent lieu, pour vous, à aucun droit de douane ni taxe à l’importation.",
+      "p2": "Des règles différentes peuvent s’appliquer aux territoires à statut fiscal ou douanier particulier (par exemple les îles Canaries, Ceuta, Melilla, Livigno ou les îles Åland). Merci de nous contacter avant de commander vers l’un de ces territoires."
+    },
+    "payment": {
+      "title": "Moyens de paiement",
+      "p1": "Vous payez en toute sécurité par l’intermédiaire de notre prestataire de services de paiement Stripe. Vous pouvez régler par carte de crédit ou de débit ainsi que par les autres moyens de paiement proposés pour votre pays sur la page de paiement.",
+      "p2": "Le montant est débité à la validation de la commande. Tous les prix et paiements sont libellés en euros.",
+      "p3": "Lorsque la réglementation l’exige, les paiements par carte sont confirmés par l’authentification forte du client (par exemple 3-D Secure) de votre banque. Vous saisissez vos données de paiement exclusivement auprès de Stripe ; nous ne conservons aucune donnée de carte.",
+      "p4": "Les remboursements, par exemple à la suite d’une rétractation, sont effectués sur le moyen de paiement utilisé initialement."
+    }
+  }
+}

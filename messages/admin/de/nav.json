@@ -1,0 +1,67 @@
+{
+  "label": "Hauptnavigation der Verwaltung",
+  "groups": {
+    "overview": "Überblick",
+    "sales": "Verkauf und Service",
+    "catalog": "Sortiment",
+    "procurement": "Einkauf und Versand",
+    "finance": "Geld und Steuern",
+    "growth": "Marketing",
+    "control": "Steuerung",
+    "system": "System"
+  },
+  "items": {
+    "dashboard": "Dashboard",
+    "statistics": "Statistiken",
+    "orders": "Bestellungen",
+    "customers": "Kunden",
+    "returns": "Retouren",
+    "service": "Kundenservice",
+    "discounts": "Rabattcodes",
+    "products": "Produkte",
+    "finder": "Produktfinder",
+    "pricing": "Preisregeln",
+    "categories": "Kategorien",
+    "suppliers": "Lieferanten",
+    "purchaseOrders": "Einkauf",
+    "shipping": "Versand",
+    "stripe": "Zahlungen / Stripe",
+    "bank": "Bank",
+    "finance": "Finanzen",
+    "invoices": "Rechnungen",
+    "expenses": "Ausgaben",
+    "reports": "Auswertungen",
+    "taxes": "Steuern",
+    "marketing": "Marketing",
+    "control": "Control Center",
+    "automation": "Automatisierung",
+    "users": "Benutzer",
+    "settings": "Einstellungen",
+    "security": "Sicherheit",
+    "backups": "Backups",
+    "errors": "Fehlerprotokolle",
+    "auditLog": "Audit-Log",
+    "setup": "Einrichtung"
+  },
+  "shell": {
+    "area": "Verwaltung",
+    "skipToContent": "Zum Inhalt springen",
+    "openMenu": "Navigation öffnen",
+    "closeMenu": "Navigation schließen",
+    "viewShop": "Shop ansehen",
+    "newWindow": "(öffnet in neuem Fenster)",
+    "logout": "Abmelden",
+    "noAccess": "Für Ihre Rolle sind noch keine Bereiche freigegeben.",
+    "theme": {
+      "label": "Darstellung",
+      "light": "Hell",
+      "dark": "Dunkel",
+      "system": "System"
+    },
+    "locale": {
+      "label": "Sprache der Verwaltung",
+      "switchTo": "Verwaltung auf {language} umstellen",
+      "failed": "Die Sprache konnte nicht umgestellt werden."
+    }
+  }
+}

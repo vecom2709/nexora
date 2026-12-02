@@ -1,0 +1,56 @@
+{
+  "title": "Statistik",
+  "description": "Umsatz und Deckungsbeitrag bezahlter Bestellungen sowie die Leistung der Produkte – ausschließlich aus echten Bestelldaten.",
+  "viewLabel": "Ansicht wählen",
+  "views": {
+    "day": "Tage",
+    "week": "Wochen",
+    "month": "Monate",
+    "year": "Jahre"
+  },
+  "ranges": {
+    "day": "letzte 30 Tage",
+    "week": "letzte 12 Wochen",
+    "month": "letzte 12 Monate",
+    "year": "letzte 5 Jahre"
+  },
+  "totals": "Summen im Zeitraum",
+  "orders": "Bezahlte Bestellungen",
+  "revenueGross": "Umsatz brutto",
+  "revenueNet": "Umsatz netto",
+  "refunded": "davon erstattet (netto): {amount}",
+  "contribution": "Deckungsbeitrag",
+  "contributionMargin": "{margin} vom Nettoumsatz",
+  "conversion": "Conversion-Rate",
+  "notMeasurable": "nicht messbar",
+  "conversionHint": "Es werden keine Besucherdaten erhoben; ohne Besucherzahl lässt sich keine Conversion berechnen.",
+  "feesPending": "{count, plural, one {Bei # Bestellung fehlt die Stripe-Gebühr noch} other {Bei # Bestellungen fehlt die Stripe-Gebühr noch}}; der Deckungsbeitrag ist insoweit vorläufig.",
+  "chartTitle": "Umsatz und Deckungsbeitrag",
+  "contributionDefinition": "Deckungsbeitrag = Nettoumsatz − Erstattungen (netto) − Wareneinsatz − Versandkosten des Lieferanten − Stripe-Gebühren.",
+  "chart": {
+    "day": "je Tag",
+    "week": "je Kalenderwoche",
+    "month": "je Monat",
+    "year": "je Jahr"
+  },
+  "bucket": {
+    "day": "Tag",
+    "week": "Woche",
+    "month": "Monat",
+    "year": "Jahr"
+  },
+  "table": "Werte als Tabelle",
+  "empty": "Im Zeitraum gibt es noch keine bezahlten Bestellungen.",
+  "products": {
+    "title": "Produktperformance",
+    "description": "Rohertrag je Produkt = Nettoerlös − Wareneinsatz (ohne Gebühren und Versand, die je Bestellung anfallen).",
+    "name": "Produkt",
+    "units": "Stück",
+    "orders": "Bestellungen",
+    "revenue": "Nettoerlös",
+    "cogs": "Wareneinsatz",
+    "grossProfit": "Rohertrag",
+    "margin": "Marge",
+    "empty": "Im Zeitraum wurden keine Produkte verkauft."
+  }
+}

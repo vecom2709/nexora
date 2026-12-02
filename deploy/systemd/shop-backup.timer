@@ -1,0 +1,13 @@
+# Loest shop-backup.service jede Nacht aus.
+# Aktivieren: systemctl enable --now shop-backup.timer   Pruefen: systemctl list-timers shop-backup.timer
+
+[Unit]
+Description=Shop Datensicherung (taeglich)
+
+[Timer]
+OnCalendar=*-*-* 03:15:00
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

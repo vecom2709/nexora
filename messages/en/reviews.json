@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "stars": "{average} out of 5 stars",
+    "count": "{count, plural, one {# review} other {# reviews}}",
+    "outOf": "out of 5"
+  },
+  "section": {
+    "title": "Customer reviews",
+    "more": "Showing the latest {shown} of {total} reviews.",
+    "empty": "This product has no reviews yet.",
+    "policy": "We only publish reviews from customers who received the product they ordered from us. Every review is checked before publication; no incentives are offered."
+  },
+  "item": {
+    "rating": "{rating} out of 5 stars",
+    "anonymous": "Verified customer",
+    "verified": "Verified purchase"
+  },
+  "form": {
+    "pageTitle": "Review product",
+    "eyebrow": "Order {order}",
+    "heading": "How do you like “{name}”?",
+    "intro": "Your opinion helps other customers. Please review the product itself, not shipping or service.",
+    "rating": "Rating",
+    "required": "required",
+    "stars": "{count, plural, one {# star} other {# stars}}",
+    "title": "Title (optional)",
+    "body": "Your experience (optional)",
+    "bodyHint": "Please no personal data, links or advertising.",
+    "author": "Display name (optional)",
+    "authorHint": "For example first name and initial. If empty, “Verified customer” is shown.",
+    "moderationNote": "Your review will appear after our team has checked it.",
+    "submit": "Submit review",
+    "sending": "Sending…",
+    "errors": {
+      "ratingRequired": "Please choose 1 to 5 stars.",
+      "tooLong": "The text is too long.",
+      "invalid": "Please check this field."
+    },
+    "success": {
+      "title": "Thank you for your review!",
+      "text": "We will publish it after checking it.",
+      "back": "Back to the product"
+    },
+    "unavailable": {
+      "title": "Review not possible",
+      "text": "You can only review products from your delivered orders, once per item.",
+      "cta": "Go to my account"
+    }
+  }
+}

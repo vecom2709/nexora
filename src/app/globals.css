@@ -1,0 +1,376 @@
+@import "tailwindcss";
+
+/*
+ * NEXORA-Designsystem "Premium European Retail" - siehe docs/DESIGN.md.
+ * Grundfarben: Deep Emerald #102B27, Modern Green #176B53, Warm Ivory #F6F5F0, Pure White #FFFFFF, Anthracite #202323
+ * (Quelle: src/components/brand/palette.ts). Alle Tokens unten sind daraus abgeleitet.
+ * Farben stehen als CSS-Variablen in drei Bloecken (hell, dunkel per System, dunkel per Umschalter).
+ * Die Bloecke "dark" muessen identisch bleiben; src/lib/ui/tokens.test.ts und src/components/brand/palette.test.ts
+ * pruefen das und die WCAG-AA-Kontraste.
+ */
+
+/* dark: greift bei data-theme="dark" oder bei dunkler Systemeinstellung ohne data-theme="light". */
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme="light"]), :root:not([data-theme="light"]) *) {
+      @slot;
+    }
+  }
+}
+
+/* tokens:light */
+:root {
+  color-scheme: light;
+  --bg: #f6f5f0;
+  --surface: #ffffff;
+  --surface-muted: #eceae2;
+  --border: #e0ddd3;
+  --border-strong: #858a84;
+  --fg: #202323;
+  --fg-muted: #4c5250;
+  --fg-subtle: #5d6461;
+  --accent: #176b53;
+  --accent-hover: #11523f;
+  --accent-soft: #e2eee8;
+  --accent-fg: #ffffff;
+  --brand: #102b27;
+  --brand-fg: #f6f5f0;
+  --brand-muted: #b9cdc6;
+  --logo-mark: #102b27;
+  --logo-mark-fg: #f6f5f0;
+  --logo-accent: #5ccaa3;
+  --success: #1c6638;
+  --success-soft: #e4f2e9;
+  --warning: #7c5200;
+  --warning-soft: #faefd8;
+  --danger: #a8231c;
+  --danger-hover: #8a1c16;
+  --danger-soft: #fae8e6;
+  --danger-fg: #ffffff;
+  --info: #1c4c85;
+  --info-soft: #e5edf7;
+  --ring: #176b53;
+  --overlay: rgb(16 43 39 / 0.45);
+  --shadow-color: 16 43 39;
+  --shadow-strength: 1;
+}
+/* /tokens:light */
+
+@media (prefers-color-scheme: dark) {
+  /* tokens:dark-system */
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0c1513;
+    --surface: #121e1b;
+    --surface-muted: #192825;
+    --border: #263834;
+    --border-strong: #667a74;
+    --fg: #f6f5f0;
+    --fg-muted: #bcc5c1;
+    --fg-subtle: #9ea9a4;
+    --accent: #5ccaa3;
+    --accent-hover: #7fd7b8;
+    --accent-soft: #123329;
+    --accent-fg: #0c1513;
+    --brand: #143a33;
+    --brand-fg: #f6f5f0;
+    --brand-muted: #b9cdc6;
+    --logo-mark: #176b53;
+    --logo-mark-fg: #ffffff;
+    --logo-accent: #a6e8cf;
+    --success: #6fd08f;
+    --success-soft: #12301d;
+    --warning: #f0c060;
+    --warning-soft: #33270b;
+    --danger: #ff8a80;
+    --danger-hover: #ffa49c;
+    --danger-soft: #3a1614;
+    --danger-fg: #1d0806;
+    --info: #8ab8f0;
+    --info-soft: #13263d;
+    --ring: #5ccaa3;
+    --overlay: rgb(0 0 0 / 0.6);
+    --shadow-color: 0 0 0;
+    --shadow-strength: 3;
+  }
+  /* /tokens:dark-system */
+}
+
+/* tokens:dark-toggle */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0c1513;
+  --surface: #121e1b;
+  --surface-muted: #192825;
+  --border: #263834;
+  --border-strong: #667a74;
+  --fg: #f6f5f0;
+  --fg-muted: #bcc5c1;
+  --fg-subtle: #9ea9a4;
+  --accent: #5ccaa3;
+  --accent-hover: #7fd7b8;
+  --accent-soft: #123329;
+  --accent-fg: #0c1513;
+  --brand: #143a33;
+  --brand-fg: #f6f5f0;
+  --brand-muted: #b9cdc6;
+  --logo-mark: #176b53;
+  --logo-mark-fg: #ffffff;
+  --logo-accent: #a6e8cf;
+  --success: #6fd08f;
+  --success-soft: #12301d;
+  --warning: #f0c060;
+  --warning-soft: #33270b;
+  --danger: #ff8a80;
+  --danger-hover: #ffa49c;
+  --danger-soft: #3a1614;
+  --danger-fg: #1d0806;
+  --info: #8ab8f0;
+  --info-soft: #13263d;
+  --ring: #5ccaa3;
+  --overlay: rgb(0 0 0 / 0.6);
+  --shadow-color: 0 0 0;
+  --shadow-strength: 3;
+}
+/* /tokens:dark-toggle */
+
+/* Farb-Utilities: bg-background, text-foreground, border-border, bg-accent, bg-brand, text-danger ... */
+@theme inline {
+  --color-background: var(--bg);
+  --color-surface: var(--surface);
+  --color-muted: var(--surface-muted);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-foreground: var(--fg);
+  --color-muted-foreground: var(--fg-muted);
+  --color-subtle: var(--fg-subtle);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-foreground: var(--accent-fg);
+  /* Markenflaeche Deep Emerald (Baender, Hero, Logo-Hintergrund) mit Ivory-Schrift */
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-fg);
+  --color-brand-muted: var(--brand-muted);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-hover: var(--danger-hover);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-foreground: var(--danger-fg);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-ring: var(--ring);
+  --color-overlay: var(--overlay);
+
+  --shadow-xs: 0 1px 2px rgb(var(--shadow-color) / calc(0.05 * var(--shadow-strength)));
+  --shadow-sm:
+    0 1px 2px rgb(var(--shadow-color) / calc(0.04 * var(--shadow-strength))),
+    0 2px 6px rgb(var(--shadow-color) / calc(0.04 * var(--shadow-strength)));
+  --shadow-md:
+    0 2px 4px rgb(var(--shadow-color) / calc(0.04 * var(--shadow-strength))),
+    0 8px 20px rgb(var(--shadow-color) / calc(0.06 * var(--shadow-strength)));
+  --shadow-lg:
+    0 4px 8px rgb(var(--shadow-color) / calc(0.04 * var(--shadow-strength))),
+    0 18px 40px rgb(var(--shadow-color) / calc(0.1 * var(--shadow-strength)));
+  --shadow-xl:
+    0 8px 16px rgb(var(--shadow-color) / calc(0.05 * var(--shadow-strength))),
+    0 32px 64px rgb(var(--shadow-color) / calc(0.14 * var(--shadow-strength)));
+}
+
+@theme {
+  /* Typografie: nur Systemschriften - keine externen Font-Anfragen (DSGVO), keine Ladezeit. */
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI Variable Text", "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial,
+    sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  --font-display:
+    "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "Noto Serif", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "Segoe UI Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --tracking-display: -0.022em;
+  --tracking-eyebrow: 0.14em;
+  /* Laufweite fuer Markenschriftzuege in Text (E-Mail, Fallback) */
+  --tracking-brand: 0.28em;
+
+  /* Radien */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+
+  /* Abstaende: px-gutter (Seitenrand), py-section (Abschnitt), max-w-page / max-w-prose-wide */
+  --spacing-gutter: clamp(1rem, 4vw, 2.5rem);
+  --spacing-section: clamp(3.5rem, 9vw, 7rem);
+  --container-page: 80rem;
+  --container-prose-wide: 46rem;
+
+  /* Bewegung: dezent und kurz; transition-* ohne Angabe nutzt diese Dauer und Kurve. */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out-soft: cubic-bezier(0.65, 0, 0.35, 1);
+  --default-transition-duration: 180ms;
+  --default-transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-fade-in: fade-in 180ms var(--ease-out-soft) both;
+  --animate-slide-up: slide-up 240ms var(--ease-out-soft) both;
+  --animate-slide-in-right: slide-in-right 280ms var(--ease-out-soft) both;
+  --animate-slide-in-left: slide-in-left 280ms var(--ease-out-soft) both;
+  --animate-scale-in: scale-in 200ms var(--ease-out-soft) both;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes slide-up {
+    from {
+      opacity: 0;
+      transform: translateY(0.5rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes slide-in-right {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+  @keyframes slide-in-left {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+  @keyframes scale-in {
+    from {
+      opacity: 0;
+      transform: scale(0.97);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  @keyframes shimmer {
+    from {
+      background-position: 200% 0;
+    }
+    to {
+      background-position: -200% 0;
+    }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
+    font-feature-settings: "kern", "liga", "calt";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    line-height: 1.2;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--accent-fg);
+  }
+
+  /* Sichtbarer Fokus fuer Tastaturbedienung - einheitlich fuer alle fokussierbaren Elemente. */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  /* Klickbare Elemente zeigen die Hand; Tailwind 4 setzt das nicht mehr von selbst. */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  summary,
+  label[for],
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  dialog {
+    color: inherit;
+  }
+
+  dialog::backdrop {
+    background-color: var(--overlay);
+    backdrop-filter: blur(2px);
+  }
+
+  /* Zahlen in Tabellen und Preisen buendig */
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@utility skeleton-shimmer {
+  background-image: linear-gradient(90deg, var(--surface-muted) 0%, var(--border) 50%, var(--surface-muted) 100%);
+  background-size: 200% 100%;
+}
+
+/* Bewegung reduzieren, wenn das System es verlangt. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Druck (Bestelluebersicht, Rechnungsansicht): ohne Navigation und Schatten. */
+@media print {
+  [data-print-hidden] {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff;
+    color: #000000;
+  }
+}

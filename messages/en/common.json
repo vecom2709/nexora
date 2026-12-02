@@ -1,0 +1,108 @@
+{
+  "actions": {
+    "add": "Add",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "continue": "Continue",
+    "retry": "Try again",
+    "search": "Search",
+    "apply": "Apply",
+    "remove": "Remove",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "submit": "Submit",
+    "view": "View",
+    "download": "Download",
+    "copy": "Copy",
+    "copied": "Copied"
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "loading": "Loading…",
+    "required": "Required field",
+    "optional": "optional",
+    "quantity": "Quantity",
+    "increaseQuantity": "Increase quantity",
+    "decreaseQuantity": "Decrease quantity",
+    "dismiss": "Dismiss message",
+    "breadcrumb": "Breadcrumb",
+    "notifications": "Notifications",
+    "newWindow": "opens in a new window",
+    "dataTable": "Data as a table"
+  },
+  "pagination": {
+    "label": "Pagination",
+    "previous": "Previous page",
+    "next": "Next page",
+    "page": "Page {page}",
+    "current": "Page {page}, current page",
+    "summary": "Page {page} of {total}"
+  },
+  "price": {
+    "from": "from {price}",
+    "regular": "Regular price",
+    "sale": "Current price",
+    "lowest30": "Lowest price in the last 30 days",
+    "lowest30Value": "Lowest price in the last 30 days: {price}",
+    "free": "Free"
+  },
+  "theme": {
+    "label": "Appearance",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "current": "Appearance: {theme}"
+  },
+  "locale": {
+    "label": "Language",
+    "current": "Language: {language}"
+  },
+  "cookie": {
+    "title": "Essential cookies only",
+    "text": "This shop only uses strictly necessary cookies – for your cart, sign-in, language and appearance. There is no tracking.",
+    "dismiss": "Got it",
+    "more": "Privacy policy"
+  },
+  "status": {
+    "order": {
+      "pending_payment": "Awaiting payment",
+      "paid": "Paid",
+      "processing": "Processing",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled",
+      "refunded": "Refunded",
+      "partially_refunded": "Partially refunded"
+    },
+    "stock": {
+      "inStock": "In stock",
+      "outOfStock": "Out of stock",
+      "backorder": "Available to order",
+      "low": "Only {count} left"
+    }
+  },
+  "confirm": {
+    "title": "Are you sure?",
+    "text": "This action cannot be undone."
+  },
+  "empty": {
+    "title": "Nothing found",
+    "text": "There is nothing to show here right now."
+  },
+  "form": {
+    "required": "Required field",
+    "optional": "optional",
+    "saved": "Saved",
+    "sending": "Sending…"
+  },
+  "meta": {
+    "description": "Online shop. Secure payment and transparent prices.",
+    "descriptionEu": "Online shop delivering across the EU. Secure payment and transparent prices."
+  }
+}

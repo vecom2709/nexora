@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "stars": "{average} von 5 Sternen",
+    "count": "{count, plural, one {# Bewertung} other {# Bewertungen}}",
+    "outOf": "von 5"
+  },
+  "section": {
+    "title": "Kundenbewertungen",
+    "more": "Gezeigt werden die neuesten {shown} von {total} Bewertungen.",
+    "empty": "Für dieses Produkt gibt es noch keine Bewertungen.",
+    "policy": "Wir veröffentlichen nur Bewertungen von Kunden, die das bei uns bestellte Produkt erhalten haben. Jede Bewertung wird vor der Veröffentlichung geprüft; Gegenleistungen gibt es dafür nicht."
+  },
+  "item": {
+    "rating": "{rating} von 5 Sternen",
+    "anonymous": "Verifizierter Kunde",
+    "verified": "Verifizierter Kauf"
+  },
+  "form": {
+    "pageTitle": "Produkt bewerten",
+    "eyebrow": "Bestellung {order}",
+    "heading": "Wie gefällt Ihnen „{name}“?",
+    "intro": "Ihre Meinung hilft anderen Kunden. Bitte bewerten Sie das Produkt selbst, nicht Versand oder Service.",
+    "rating": "Bewertung",
+    "required": "Pflichtangabe",
+    "stars": "{count, plural, one {# Stern} other {# Sterne}}",
+    "title": "Überschrift (optional)",
+    "body": "Ihre Erfahrung (optional)",
+    "bodyHint": "Bitte keine persönlichen Daten, Links oder Werbung.",
+    "author": "Angezeigter Name (optional)",
+    "authorHint": "Zum Beispiel Vorname und Initiale. Ohne Angabe erscheint „Verifizierter Kunde“.",
+    "moderationNote": "Die Bewertung erscheint nach einer Prüfung durch unser Team.",
+    "submit": "Bewertung senden",
+    "sending": "Wird gesendet …",
+    "errors": {
+      "ratingRequired": "Bitte wählen Sie 1 bis 5 Sterne.",
+      "tooLong": "Der Text ist zu lang.",
+      "invalid": "Bitte prüfen Sie dieses Feld."
+    },
+    "success": {
+      "title": "Vielen Dank für Ihre Bewertung!",
+      "text": "Wir veröffentlichen sie nach der Prüfung.",
+      "back": "Zurück zum Produkt"
+    },
+    "unavailable": {
+      "title": "Bewertung nicht möglich",
+      "text": "Bewerten können Sie nur Produkte aus Ihren bereits zugestellten Bestellungen – je Artikel einmal.",
+      "cta": "Zum Kundenkonto"
+    }
+  }
+}

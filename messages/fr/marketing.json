@@ -1,0 +1,39 @@
+{
+  "newsletter": {
+    "metaTitle": "Newsletter",
+    "eyebrow": "Newsletter",
+    "title": "Nouveautés et offres par e-mail",
+    "intro": "Inscrivez-vous pour recevoir les nouveautés produits et nos offres. Vous recevrez d'abord un e-mail pour confirmer votre inscription (double opt-in).",
+    "emailLabel": "Adresse e-mail",
+    "consentLabel": "J'accepte de recevoir des communications commerciales par e-mail. Je peux retirer mon consentement à tout moment via le lien présent dans chaque e-mail.",
+    "privacyHint": "Informations sur le traitement des données :",
+    "privacyLink": "Politique de confidentialité",
+    "submit": "S'inscrire",
+    "successTitle": "Vérifiez votre boîte de réception",
+    "successText": "Si l'adresse est valide, nous vous avons envoyé un e-mail contenant un lien de confirmation. L'inscription n'est active qu'après confirmation.",
+    "honeypot": "Laissez ce champ vide"
+  },
+  "confirm": {
+    "metaTitle": "Confirmer l'inscription",
+    "title": "Confirmez votre inscription",
+    "intro": "Veuillez confirmer que vous souhaitez recevoir des communications commerciales par e-mail.",
+    "button": "Confirmer l'inscription",
+    "successTitle": "Inscription confirmée",
+    "successText": "Merci ! Vous recevrez désormais nos e-mails. Vous pouvez vous désinscrire à tout moment via le lien présent dans chaque e-mail.",
+    "missingTitle": "Lien non valide",
+    "missingText": "Le lien de confirmation est incomplet. Ouvrez le lien directement depuis l'e-mail ou inscrivez-vous à nouveau.",
+    "newsletterLink": "Aller à l'inscription",
+    "homeLink": "Retour à la boutique"
+  },
+  "unsubscribe": {
+    "metaTitle": "Se désinscrire",
+    "title": "Se désinscrire des e-mails commerciaux",
+    "intro": "Vous ne recevrez plus de communications commerciales par e-mail. Les e-mails concernant vos commandes continueront d'être envoyés.",
+    "button": "Se désinscrire",
+    "successTitle": "Désinscription effectuée",
+    "successText": "Votre retrait du consentement a été enregistré. Vous ne recevrez plus de communications commerciales.",
+    "missingTitle": "Lien non valide",
+    "missingText": "Le lien de désinscription est incomplet. Ouvrez le lien directement depuis le dernier e-mail reçu.",
+    "homeLink": "Retour à la boutique"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Cesta",
+  "itemCount": "{count, plural, one {# artículo} other {# artículos}}",
+  "itemsHeading": "Artículos en la cesta",
+  "continueShopping": "Seguir comprando",
+  "checkout": "Ir a la caja",
+  "checkoutBlocked": "Elimina o modifica los artículos no disponibles para ir a la caja.",
+  "empty": {
+    "title": "Tu cesta está vacía",
+    "text": "Todavía no has añadido ningún artículo. Echa un vistazo a nuestro surtido.",
+    "action": "Descubrir productos"
+  },
+  "unavailable": {
+    "title": "Algunos artículos ya no están disponibles",
+    "text": "{count, plural, one {Un artículo de tu cesta ya no está disponible en la cantidad solicitada.} other {# artículos de tu cesta ya no están disponibles en la cantidad solicitada.}} Ajusta la cantidad o elimina los artículos afectados para continuar."
+  },
+  "line": {
+    "unitPrice": "Precio unitario: {price}",
+    "total": "Total de la línea",
+    "unavailable": "No disponible",
+    "unavailableHint": "Este artículo ya no se puede pedir. Elimínalo para continuar.",
+    "insufficientStock": "Cantidad no disponible",
+    "insufficientStockHint": "{count, plural, one {Solo queda # unidad.} other {Solo quedan # unidades.}}",
+    "quantityOf": "Cantidad de {name}",
+    "reduceTo": "{count, plural, one {Reducir a # unidad} other {Reducir a # unidades}}",
+    "removeItem": "Eliminar {name} de la cesta"
+  },
+  "discount": {
+    "label": "Código de descuento",
+    "placeholder": "Introduce el código",
+    "apply": "Aplicar",
+    "applied": "Código de descuento aplicado",
+    "remove": "Quitar el código de descuento {code}",
+    "empty": "Introduce un código de descuento."
+  },
+  "summary": {
+    "title": "Resumen",
+    "subtotal": "Subtotal",
+    "discount": "Descuento ({code})",
+    "shipping": "Envío",
+    "shippingAtCheckout": "Se calcula en la caja",
+    "total": "Total provisional",
+    "note": "Los gastos de envío y el importe final, incluidos los impuestos que correspondan, se calculan en la caja según el país de entrega."
+  }
+}

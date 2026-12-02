@@ -1,0 +1,151 @@
+{
+  "title": "Checkout",
+  "description": "Just a few more details and your order is complete.",
+  "submit": "Order with obligation to pay",
+  "submitting": "Placing your order …",
+  "paymentNote": "After clicking, you will be redirected to Stripe's secure payment page. Your card details are never transmitted to our shop. Read more in our <privacy>privacy policy</privacy>.",
+  "empty": {
+    "title": "There is nothing to order",
+    "text": "Your cart is empty. Add some items before proceeding to checkout.",
+    "action": "Discover products"
+  },
+  "cancelled": {
+    "title": "Payment cancelled",
+    "text": "The payment for order {number} was not completed and you have not been charged. Your cart is still here – you can review your details and try again."
+  },
+  "paymentUnavailable": {
+    "title": "Orders cannot be placed at the moment",
+    "text": "Online payment is currently unavailable, so we cannot accept orders. Your cart remains saved – please try again later.",
+    "short": "Orders cannot be placed at the moment because online payment is unavailable."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "We send your order confirmation and shipping updates to this address.",
+    "email": "Email address",
+    "emailHint": "We only use your address to process your order.",
+    "signInHint": "Already have an account? <link>Sign in</link> to use your saved addresses."
+  },
+  "savedAddress": {
+    "label": "Saved address",
+    "hint": "Choose an address from your account or fill in the fields below.",
+    "placeholder": "Select an address"
+  },
+  "shipping": {
+    "title": "Delivery address"
+  },
+  "address": {
+    "country": "Country",
+    "countryPlaceholder": "Select country",
+    "name": "Full name",
+    "company": "Company",
+    "line1": "Street and house number",
+    "line2": "Apartment, suite, c/o",
+    "postalCode": "Postal code",
+    "postalCodeIt": "Postal code (CAP)",
+    "city": "Town / City",
+    "province": "State / Region",
+    "provinceIt": "Province",
+    "provinceItHint": "Two-letter code, e.g. MI",
+    "phone": "Phone",
+    "phoneHint": "In case the carrier has questions about the delivery."
+  },
+  "billing": {
+    "title": "Billing",
+    "customerType": "I am ordering as",
+    "private": "Private customer",
+    "privateHint": "Purchase as a consumer",
+    "business": "Business",
+    "businessHint": "Purchase with a VAT identification number",
+    "sameAsShipping": "Billing address is the same as the delivery address",
+    "addressTitle": "Billing address"
+  },
+  "fiscal": {
+    "vatNumber": "VAT identification number",
+    "vatNumberHint": "Including country prefix, e.g. DE123456789. The number is checked against the EU VIES system.",
+    "vatNumberIt": "Partita IVA (VAT number)",
+    "vatNumberItHint": "11 digits, with or without the IT prefix.",
+    "sdiCode": "Codice destinatario (SdI code)",
+    "sdiCodeHint": "7 characters. Alternatively, provide your PEC address.",
+    "pec": "PEC address",
+    "pecHint": "As an alternative to the codice destinatario.",
+    "codiceFiscale": "Codice fiscale (tax code)",
+    "codiceFiscaleHint": "Required to issue the invoice in your name.",
+    "codiceFiscaleBusinessHint": "Only if it differs from the partita IVA.",
+    "invoiceRequested": "I would like to receive an invoice",
+    "invoiceRequestedHint": "Without this option you will receive a payment receipt."
+  },
+  "delivery": {
+    "title": "Shipping",
+    "legend": "Shipping method",
+    "days": "{count, plural, one {Estimated delivery in # day} other {Estimated delivery in # days}}",
+    "daysRange": "Estimated delivery in {min}–{max} days"
+  },
+  "note": {
+    "title": "Note",
+    "label": "Order note",
+    "hint": "For example, delivery instructions. Up to {max} characters."
+  },
+  "summary": {
+    "title": "Your order",
+    "quantityTimesPrice": "{quantity} × {price}",
+    "unavailable": "Unavailable",
+    "subtotal": "Subtotal",
+    "discount": "Discount ({code})",
+    "shipping": "Shipping",
+    "shippingWith": "Shipping ({method})",
+    "shippingPending": "Select a country",
+    "free": "Free",
+    "vatAdded": "Plus VAT",
+    "vatRemoved": "Less VAT",
+    "total": "Total",
+    "totalPending": "The total is calculated once you have chosen a delivery country and shipping method."
+  },
+  "tax": {
+    "includedVat": "includes {rate} VAT",
+    "destinationVat": "The VAT of the destination country applies: {country}.",
+    "reverseCharge": "Reverse charge: the amount is net of VAT, which is payable by the recipient in their own country.",
+    "noVat": "The amount does not include VAT: the sale is made under the Italian flat-rate scheme (regime forfettario), with no VAT charged.",
+    "vatNotConfirmed": "The VAT identification number has not (yet) been confirmed in the VIES system, so VAT is charged."
+  },
+  "unavailable": {
+    "title": "Items unavailable",
+    "text": "At least one item is no longer available in the requested quantity. Please update your cart to complete the order.",
+    "action": "Edit cart"
+  },
+  "terms": {
+    "label": "I have read and accept the <terms>terms and conditions</terms> and I have taken note of the <withdrawal>information on the right of withdrawal</withdrawal>."
+  },
+  "validation": {
+    "summary": "Please check the highlighted fields.",
+    "invalid": "This entry is not valid.",
+    "required": "This field is required.",
+    "tooLong": "This entry is too long.",
+    "email": "Please enter a valid email address.",
+    "phone": "Please enter a valid phone number.",
+    "postalCode": "The postal code does not match the selected country.",
+    "postalCodeIt": "The postal code (CAP) must consist of 5 digits.",
+    "provinceIt": "Please enter the province code (two letters).",
+    "countryNotSupported": "We do not currently deliver to this country.",
+    "companyRequired": "Please enter the company name.",
+    "vatNumberRequired": "Please enter the VAT identification number.",
+    "vatNumber": "The VAT identification number is not in a valid format.",
+    "vatNumberIt": "The partita IVA must consist of 11 digits.",
+    "sdiOrPecRequired": "Please enter the codice destinatario or the PEC address.",
+    "codiceFiscaleRequired": "The codice fiscale is required for the invoice.",
+    "codiceFiscale": "The codice fiscale is not in a valid format.",
+    "sdiCode": "The codice destinatario must consist of 7 characters.",
+    "pec": "Please enter a valid PEC address.",
+    "shippingRequired": "Please choose a shipping method.",
+    "termsRequired": "Please accept the terms and conditions and confirm that you have taken note of the withdrawal information."
+  },
+  "errors": {
+    "order_total_too_low": "The order value is below the minimum amount that can be paid online.",
+    "vat_number_required": "A VAT identification number is required for business orders.",
+    "sdi_or_pec_required": "The codice destinatario or the PEC address is required for the electronic invoice.",
+    "codice_fiscale_required": "The codice fiscale is required for the invoice."
+  },
+  "marketingConsent": {
+    "label": "Yes, I would like to receive offers and news by email (optional)",
+    "description": "We will send you a confirmation email. You can withdraw consent at any time; it does not affect your order."
+  }
+}

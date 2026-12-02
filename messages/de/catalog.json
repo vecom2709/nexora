@@ -1,0 +1,114 @@
+{
+  "filters": {
+    "title": "Filter",
+    "titleCount": "Filter ({count} aktiv)",
+    "category": "Kategorie",
+    "allCategories": "Alle Kategorien",
+    "price": "Preis",
+    "priceRange": "Preise von {min} bis {max}",
+    "priceMin": "Ab (€)",
+    "priceMax": "Bis (€)",
+    "availability": "Verfügbarkeit",
+    "inStock": "Nur lieferbare Artikel",
+    "delivery": "Lieferzeit",
+    "deliveryAny": "Beliebig",
+    "deliveryUpTo": "Bis {days, plural, one {# Tag} other {# Tage}}",
+    "deliveryNote": "Bearbeitungszeit des Lieferanten plus längste Versanddauer in die Lieferländer.",
+    "apply": "Filter anwenden",
+    "reset": "Alle Filter zurücksetzen",
+    "active": "Aktive Filter:",
+    "remove": "Filter entfernen",
+    "chipMin": "ab {price}",
+    "chipMax": "bis {price}",
+    "empty": {
+      "title": "Keine Produkte für diese Filter",
+      "text": "Lockern oder entfernen Sie einzelne Filter, um mehr Produkte zu sehen."
+    }
+  },
+  "search": {
+    "corrected": "Keine Treffer für „{original}“. Angezeigt werden Ergebnisse für „{corrected}“."
+  },
+  "compare": {
+    "title": "Produktvergleich",
+    "description": "Vergleichen Sie bis zu 4 Produkte. Die Liste wird nur in diesem Browser gespeichert.",
+    "add": "Vergleichen",
+    "remove": "Aus dem Vergleich entfernen",
+    "full": "Es lassen sich höchstens {max} Produkte vergleichen. Entfernen Sie zuerst eines.",
+    "view": "Zum Vergleich ({count})",
+    "loading": "Vergleich wird geladen …",
+    "empty": {
+      "title": "Noch keine Produkte im Vergleich",
+      "text": "Fügen Sie Produkte über „Vergleichen“ auf der Produktseite hinzu.",
+      "cta": "Produkte entdecken"
+    },
+    "unavailable": "{count, plural, one {# Produkt ist nicht mehr verfügbar und wird ausgeblendet.} other {# Produkte sind nicht mehr verfügbar und werden ausgeblendet.}}",
+    "caption": "Vergleich der Merkmale der ausgewählten Produkte",
+    "removeItem": "Entfernen",
+    "rows": {
+      "price": "Preis",
+      "availability": "Verfügbarkeit",
+      "brand": "Marke",
+      "category": "Kategorie",
+      "rating": "Bewertungen"
+    },
+    "fromPrice": "ab {price}",
+    "available": "Lieferbar",
+    "notAvailable": "Derzeit nicht lieferbar",
+    "ratingLabel": "{average} von 5 Sternen, {count} Bewertungen",
+    "noRating": "Noch keine Bewertungen",
+    "clear": "Vergleich leeren",
+    "noValue": "keine Angabe"
+  },
+  "bestsellers": {
+    "title": "Bestseller",
+    "description": "Ausschließlich aus bezahlten Bestellungen der letzten {days} Tage ermittelt."
+  },
+  "offers": {
+    "title": "Angebote",
+    "description": "Produkte mit reduziertem Preis gegenüber dem angegebenen bisherigen Preis.",
+    "empty": {
+      "title": "Derzeit keine Angebote",
+      "text": "Schauen Sie wieder vorbei – hier erscheinen reduzierte Produkte.",
+      "cta": "Zur Startseite"
+    }
+  },
+  "returnsInfo": {
+    "title": "Rückgabe und Widerruf",
+    "description": "So geben Sie einen Artikel zurück und so erhalten Sie Ihr Geld.",
+    "period": {
+      "title": "{days} Tage Widerrufsrecht",
+      "text": "Sie können den Kauf ohne Angabe von Gründen innerhalb von {days} Tagen widerrufen, gerechnet ab dem Tag, an dem Sie oder ein von Ihnen benannter Dritter die Ware erhalten haben."
+    },
+    "steps": {
+      "title": "So funktioniert es",
+      "notify": {
+        "title": "Widerruf mitteilen",
+        "text": "Senden Sie uns innerhalb von {days} Tagen eine eindeutige Erklärung, zum Beispiel per E-Mail oder über Ihr Kundenkonto."
+      },
+      "send": {
+        "title": "Ware zurücksenden",
+        "text": "Senden Sie die Artikel unverzüglich zurück, spätestens 14 Tage nach Ihrer Widerrufserklärung."
+      },
+      "refund": {
+        "title": "Erstattung erhalten",
+        "text": "Wir erstatten alle erhaltenen Zahlungen einschließlich der Standard-Lieferkosten innerhalb von 14 Tagen über dasselbe Zahlungsmittel. Bis die Ware oder ein Versandnachweis bei uns ist, dürfen wir die Erstattung zurückhalten."
+      }
+    },
+    "account": "Mit einem Kundenkonto verwalten Sie Bestellungen und Anfragen im <link>Kundenkonto</link>.",
+    "costs": {
+      "title": "Rücksendekosten",
+      "consumer": "Die unmittelbaren Kosten der Rücksendung tragen Sie.",
+      "seller": "Die Kosten der Rücksendung übernehmen wir."
+    },
+    "address": {
+      "title": "Rücksendeanschrift",
+      "missing": "Die Rücksendeanschrift ist noch nicht hinterlegt. Bitte kontaktieren Sie uns vor dem Versand.",
+      "contact": "Fragen zur Rücksendung:"
+    },
+    "defects": {
+      "title": "Defekte Artikel",
+      "text": "Unabhängig vom Widerruf gilt die gesetzliche Gewährleistung von mindestens 2 Jahren. Melden Sie uns den Mangel mit einer kurzen Beschreibung, wenn möglich mit Foto."
+    },
+    "legal": "Maßgeblich ist die vollständige <link>Widerrufsbelehrung</link> mit Muster-Widerrufsformular."
+  }
+}

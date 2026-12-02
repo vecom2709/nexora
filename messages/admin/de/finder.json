@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Produktfinder"
+  },
+  "header": {
+    "title": "Produktfinder",
+    "description": "Kandidaten aus den Feeds Ihrer Lieferanten, bewertet mit dem Opportunity Score 0–100. Bewertet wird nur, wofür Daten vorliegen; Marktdaten ohne Quelle stehen als „unbekannt“ da."
+  },
+  "rescore": {
+    "button": "Neu bewerten",
+    "queued": "Bewertung eingereiht."
+  },
+  "method": {
+    "title": "So entsteht der Score",
+    "text": "Gewichteter Mittelwert über die bekannten Faktoren. Unbekannte Faktoren fließen nicht mit einem angenommenen Wert ein; die Abdeckung zeigt, welcher Anteil der Gewichte bewertet werden konnte. Unter {min} % Abdeckung gibt es keinen Score.",
+    "factor": "Faktor",
+    "weight": "Gewicht",
+    "source": "Datenquelle"
+  },
+  "factors": {
+    "margin": "Marge",
+    "deliveryTime": "Lieferzeit",
+    "euWarehouse": "Lager in der EU",
+    "stock": "Bestand",
+    "imageRights": "Bildrechte",
+    "complianceData": "Datenlage Produktsicherheit",
+    "categorySales": "Eigene Verkäufe der Kategorie",
+    "searchTrend": "Suchtrend",
+    "competition": "Wettbewerb",
+    "returnRate": "Retourenquote"
+  },
+  "sources": {
+    "margin": "Einkauf + Versand gegenüber UVP des Lieferanten bzw. Ø eigenem Verkaufspreis der Kategorie",
+    "deliveryTime": "Lieferzeit laut Feed",
+    "euWarehouse": "Lagerland laut Feed",
+    "stock": "Bestand laut Feed",
+    "imageRights": "Bildrechte laut Feed",
+    "complianceData": "Marke, EAN, Hersteller, Kontakt, Sicherheitshinweise im Feed",
+    "categorySales": "Bezahlte Bestellungen der letzten 90 Tage",
+    "searchTrend": "keine kostenfreie offizielle Quelle – immer unbekannt",
+    "competition": "keine kostenfreie offizielle Quelle – immer unbekannt",
+    "returnRate": "erst nach eigenen Verkäufen des Artikels – unbekannt"
+  },
+  "filters": {
+    "label": "Kandidaten filtern",
+    "search": "Suche",
+    "searchPlaceholder": "Titel, Artikelnummer, Marke oder EAN",
+    "status": "Status",
+    "allStatuses": "Alle Status",
+    "supplier": "Lieferant",
+    "allSuppliers": "Alle Lieferanten",
+    "minScore": "Mindest-Score",
+    "sort": "Sortierung",
+    "sortScore": "Score",
+    "sortNewest": "Neueste",
+    "sortCost": "Einkaufspreis",
+    "apply": "Filtern",
+    "reset": "Zurücksetzen"
+  },
+  "list": {
+    "label": "Kandidaten",
+    "empty": "Noch keine Kandidaten",
+    "emptyText": "Kandidaten entstehen beim Feed-Import Ihrer Lieferanten aus Artikeln, die noch nicht im Sortiment sind. Es gibt keine Beispieldaten.",
+    "emptyFiltered": "Kein Kandidat passt zu den Filtern.",
+    "results": "{count, plural, =0 {Keine Kandidaten} one {# Kandidat} other {# Kandidaten}}",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "pageOf": "Seite {page} von {pages}"
+  },
+  "candidate": {
+    "sku": "Art.-Nr. {sku}",
+    "supplier": "Lieferant",
+    "category": "Kategorie laut Feed",
+    "cost": "Einkauf",
+    "shipping": "Versand",
+    "stock": "Bestand",
+    "delivery": "Lieferzeit",
+    "deliveryDays": "{min}–{max} Tage",
+    "deliveryDay": "{days} Tage",
+    "warehouse": "Lager",
+    "imageRights": "Bildrechte",
+    "rights": {
+      "unknown": "ungeklärt",
+      "supplier_licensed": "vom Lieferanten lizenziert",
+      "own": "eigene"
+    },
+    "firstSeen": "Erstmals gesehen {date}",
+    "score": "Score",
+    "notScored": "nicht bewertet",
+    "coverage": "Abdeckung {value} %",
+    "breakdown": "Score-Aufschlüsselung",
+    "breakdownLabel": "Score-Aufschlüsselung für {title}",
+    "value": "Wert",
+    "note": "Grundlage",
+    "unknownFactors": "Unbekannt: {factors}",
+    "imported": "Übernommen",
+    "openProduct": "Produkt öffnen",
+    "noImage": "Kein Bild"
+  },
+  "actions": {
+    "import": "Als Entwurf übernehmen",
+    "importCategory": "Kategorie",
+    "importCategoryAuto": "aus dem Feed-Hinweis ermitteln",
+    "imported": "Als Produktentwurf übernommen.",
+    "shortlist": "Vormerken",
+    "reject": "Verwerfen",
+    "reset": "Zurücksetzen",
+    "statusChanged": "Status geändert."
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "actions": {
+    "add": "Aggiungi",
+    "save": "Salva",
+    "cancel": "Annulla",
+    "close": "Chiudi",
+    "confirm": "Conferma",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "back": "Indietro",
+    "next": "Avanti",
+    "continue": "Continua",
+    "retry": "Riprova",
+    "search": "Cerca",
+    "apply": "Applica",
+    "remove": "Rimuovi",
+    "showMore": "Mostra di più",
+    "showLess": "Mostra meno",
+    "submit": "Invia",
+    "view": "Visualizza",
+    "download": "Scarica",
+    "copy": "Copia",
+    "copied": "Copiato"
+  },
+  "a11y": {
+    "skipToContent": "Vai al contenuto",
+    "loading": "Caricamento in corso…",
+    "required": "Campo obbligatorio",
+    "optional": "facoltativo",
+    "quantity": "Quantità",
+    "increaseQuantity": "Aumenta la quantità",
+    "decreaseQuantity": "Diminuisci la quantità",
+    "dismiss": "Chiudi il messaggio",
+    "breadcrumb": "Percorso di navigazione",
+    "notifications": "Notifiche",
+    "newWindow": "si apre in una nuova finestra",
+    "dataTable": "Dati in tabella"
+  },
+  "pagination": {
+    "label": "Paginazione",
+    "previous": "Pagina precedente",
+    "next": "Pagina successiva",
+    "page": "Pagina {page}",
+    "current": "Pagina {page}, pagina corrente",
+    "summary": "Pagina {page} di {total}"
+  },
+  "price": {
+    "from": "da {price}",
+    "regular": "Prezzo di listino",
+    "sale": "Prezzo attuale",
+    "lowest30": "Prezzo più basso degli ultimi 30 giorni",
+    "lowest30Value": "Prezzo più basso degli ultimi 30 giorni: {price}",
+    "free": "Gratis"
+  },
+  "theme": {
+    "label": "Aspetto",
+    "light": "Chiaro",
+    "dark": "Scuro",
+    "system": "Sistema",
+    "current": "Aspetto: {theme}"
+  },
+  "locale": {
+    "label": "Lingua",
+    "current": "Lingua: {language}"
+  },
+  "cookie": {
+    "title": "Solo cookie necessari",
+    "text": "Questo negozio utilizza esclusivamente cookie tecnici necessari: per il carrello, l’accesso, la lingua e l’aspetto. Nessun tracciamento.",
+    "dismiss": "Ho capito",
+    "more": "Informativa sulla privacy"
+  },
+  "status": {
+    "order": {
+      "pending_payment": "In attesa di pagamento",
+      "paid": "Pagato",
+      "processing": "In lavorazione",
+      "shipped": "Spedito",
+      "delivered": "Consegnato",
+      "cancelled": "Annullato",
+      "refunded": "Rimborsato",
+      "partially_refunded": "Parzialmente rimborsato"
+    },
+    "stock": {
+      "inStock": "Disponibile",
+      "outOfStock": "Non disponibile",
+      "backorder": "Disponibile su ordinazione",
+      "low": "{count, plural, one {Ne resta solo #} other {Ne restano solo #}}"
+    }
+  },
+  "confirm": {
+    "title": "Confermare l’operazione?",
+    "text": "Questa azione non può essere annullata."
+  },
+  "empty": {
+    "title": "Nessun risultato",
+    "text": "Al momento non c’è nulla da mostrare."
+  },
+  "form": {
+    "required": "Campo obbligatorio",
+    "optional": "facoltativo",
+    "saved": "Salvato",
+    "sending": "Invio in corso…"
+  },
+  "meta": {
+    "description": "Negozio online. Pagamenti sicuri e prezzi trasparenti.",
+    "descriptionEu": "Negozio online con consegna in tutta l’UE. Pagamenti sicuri e prezzi trasparenti."
+  }
+}

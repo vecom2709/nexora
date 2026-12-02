@@ -1,0 +1,37 @@
+{
+  "title": "Bewertungen",
+  "description": "Bewertungen stammen ausschließlich aus zugestellten Bestellungen. Erst nach der Freigabe erscheinen sie im Shop und im Durchschnitt.",
+  "filterLabel": "Nach Status filtern",
+  "status": {
+    "pending": "Ausstehend",
+    "published": "Veröffentlicht",
+    "rejected": "Abgelehnt",
+    "all": "Alle"
+  },
+  "empty": {
+    "pending": "Keine Bewertungen warten auf Moderation.",
+    "text": "Kunden können Produkte bewerten, sobald ihre Bestellung als zugestellt markiert ist."
+  },
+  "rating": "{rating} von 5 Sternen",
+  "noTitle": "Ohne Überschrift",
+  "noBody": "Ohne Text",
+  "anonymous": "Verifizierter Kunde (kein Name angegeben)",
+  "readOnly": "Zum Moderieren fehlt die Berechtigung „Kundenservice bearbeiten“.",
+  "fields": {
+    "product": "Produkt",
+    "order": "Bestellung",
+    "author": "Angezeigter Name",
+    "customer": "Kundenkonto",
+    "created": "Eingegangen",
+    "moderated": "Moderiert",
+    "note": "Notiz"
+  },
+  "moderation": {
+    "note": "Interne Notiz",
+    "publish": "Veröffentlichen",
+    "reject": "Ablehnen",
+    "published": "Bewertung veröffentlicht.",
+    "rejected": "Bewertung abgelehnt.",
+    "notFound": "Bewertung nicht gefunden."
+  }
+}

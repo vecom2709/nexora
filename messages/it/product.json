@@ -1,0 +1,111 @@
+{
+  "card": {
+    "unavailable": "Non disponibile",
+    "sale": "In offerta",
+    "noImage": "Nessuna immagine disponibile"
+  },
+  "listing": {
+    "products": "Prodotti",
+    "count": "{count, plural, one {# prodotto} other {# prodotti}}",
+    "sort": {
+      "label": "Ordina per",
+      "newest": "Più recenti",
+      "price_asc": "Prezzo crescente",
+      "price_desc": "Prezzo decrescente",
+      "name": "Nome",
+      "relevance": "Pertinenza"
+    }
+  },
+  "category": {
+    "subcategories": "Sottocategorie",
+    "metaTitlePage": "{name} – Pagina {page}",
+    "metaDescription": "Tutti i prodotti della categoria {name}.",
+    "empty": {
+      "title": "Ancora nessun prodotto in questa categoria",
+      "text": "Al momento qui non c’è nulla di disponibile. Dai un’occhiata al resto dell’assortimento.",
+      "home": "Vai alla home"
+    }
+  },
+  "search": {
+    "title": "Ricerca",
+    "metaTitle": "Ricerca di «{query}»",
+    "heading": "Risultati per «{query}»",
+    "prompt": {
+      "title": "Che cosa stai cercando?",
+      "text": "Inserisci il nome di un prodotto, una marca o un codice articolo."
+    },
+    "empty": {
+      "title": "Nessun risultato per «{query}»",
+      "text": "Controlla l’ortografia oppure prova con un termine più generico.",
+      "home": "Vai alla home"
+    },
+    "beyond": {
+      "title": "In questa pagina non ci sono altri risultati",
+      "first": "Vai alla prima pagina dei risultati"
+    }
+  },
+  "gallery": {
+    "label": "Immagini del prodotto",
+    "zoom": "Ingrandisci l’immagine",
+    "thumbnail": "Mostra l’immagine {index} di {total}",
+    "previous": "Immagine precedente",
+    "next": "Immagine successiva",
+    "position": "Immagine {index} di {total}",
+    "dialogTitle": "{name} – Immagine ingrandita"
+  },
+  "detail": {
+    "brand": "Marca",
+    "sku": "Codice articolo",
+    "description": "Descrizione",
+    "variant": "Variante",
+    "optionUnavailable": "non disponibile",
+    "quantity": "Quantità",
+    "addToCart": "Aggiungi al carrello",
+    "adding": "Aggiunta in corso…",
+    "soldOut": "Al momento non disponibile",
+    "added": {
+      "title": "Aggiunto al carrello",
+      "text": "{quantity} × {name}",
+      "viewCart": "Vai al carrello"
+    },
+    "deliverySingle": "Tempo di consegna previsto: {days, plural, one {# giorno} other {# giorni}}",
+    "deliveryRange": "Tempo di consegna previsto, in base al paese di destinazione: {min}–{max} giorni"
+  },
+  "tax": {
+    "inclVat": "IVA inclusa, <link>spedizione</link> esclusa",
+    "exclVat": "IVA e <link>spedizione</link> escluse",
+    "finalPrice": "Prezzo finale, <link>spedizione</link> esclusa",
+    "atCheckout": "<link>Spedizione</link> esclusa; eventuali imposte sono indicate alla cassa"
+  },
+  "safety": {
+    "title": "Sicurezza del prodotto",
+    "manufacturer": "Produttore",
+    "euResponsible": "Persona responsabile nell'UE",
+    "ce": "Marcatura CE",
+    "ceYes": "Il prodotto reca la marcatura CE.",
+    "document": "Documentazione",
+    "documentLink": "Scheda di sicurezza / dichiarazione di conformità",
+    "newWindow": "si apre in una nuova finestra",
+    "warnings": "Avvertenze di sicurezza",
+    "care": "Istruzioni per la cura"
+  },
+  "shipping": {
+    "title": "Spedizione e consegna",
+    "none": "Le spese di spedizione vengono calcolate alla cassa in base al paese di consegna.",
+    "caption": "Metodi di spedizione con costi e tempi di consegna",
+    "method": "Metodo",
+    "countries": "Paesi",
+    "cost": "Costo",
+    "delivery": "Consegna",
+    "allCountries": "Tutti i paesi serviti",
+    "free": "Gratuita",
+    "freeAbove": "gratuita da {amount}",
+    "days": "{days, plural, one {# giorno} other {# giorni}}",
+    "daysRange": "{min}–{max} giorni",
+    "leadTimeNote": "I tempi includono {days, plural, one {# giorno} other {# giorni}} di preparazione da parte del fornitore.",
+    "noLeadTimeNote": "Tempi di trasporto indicativi dalla spedizione."
+  },
+  "related": {
+    "title": "Prodotti correlati"
+  }
+}

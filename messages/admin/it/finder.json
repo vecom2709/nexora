@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Ricerca prodotti"
+  },
+  "header": {
+    "title": "Ricerca prodotti",
+    "description": "Candidati dai feed dei vostri fornitori, valutati con l'Opportunity Score 0–100. Si valuta solo ciò per cui esistono dati; i dati di mercato senza fonte sono indicati come «sconosciuto»."
+  },
+  "rescore": {
+    "button": "Rivaluta",
+    "queued": "Valutazione messa in coda."
+  },
+  "method": {
+    "title": "Come nasce il punteggio",
+    "text": "Media ponderata sui fattori noti. I fattori sconosciuti non entrano con un valore ipotizzato; la copertura mostra quale quota dei pesi è stata valutata. Sotto il {min} % di copertura non c'è punteggio.",
+    "factor": "Fattore",
+    "weight": "Peso",
+    "source": "Fonte dei dati"
+  },
+  "factors": {
+    "margin": "Margine",
+    "deliveryTime": "Tempi di consegna",
+    "euWarehouse": "Magazzino nell'UE",
+    "stock": "Disponibilità",
+    "imageRights": "Diritti sulle immagini",
+    "complianceData": "Dati sulla sicurezza del prodotto",
+    "categorySales": "Vendite proprie della categoria",
+    "searchTrend": "Tendenza di ricerca",
+    "competition": "Concorrenza",
+    "returnRate": "Tasso di reso"
+  },
+  "sources": {
+    "margin": "Acquisto + spedizione rispetto al prezzo consigliato del fornitore o al prezzo medio di vendita proprio della categoria",
+    "deliveryTime": "Tempi di consegna dal feed",
+    "euWarehouse": "Paese del magazzino dal feed",
+    "stock": "Disponibilità dal feed",
+    "imageRights": "Diritti sulle immagini dal feed",
+    "complianceData": "Marca, EAN, fabbricante, contatto, avvertenze nel feed",
+    "categorySales": "Ordini pagati degli ultimi 90 giorni",
+    "searchTrend": "nessuna fonte ufficiale gratuita: sempre sconosciuto",
+    "competition": "nessuna fonte ufficiale gratuita: sempre sconosciuto",
+    "returnRate": "solo dopo vendite proprie dell'articolo: sconosciuto"
+  },
+  "filters": {
+    "label": "Filtra candidati",
+    "search": "Cerca",
+    "searchPlaceholder": "Titolo, codice articolo, marca o EAN",
+    "status": "Stato",
+    "allStatuses": "Tutti gli stati",
+    "supplier": "Fornitore",
+    "allSuppliers": "Tutti i fornitori",
+    "minScore": "Punteggio minimo",
+    "sort": "Ordinamento",
+    "sortScore": "Punteggio",
+    "sortNewest": "Più recenti",
+    "sortCost": "Prezzo di acquisto",
+    "apply": "Filtra",
+    "reset": "Azzera"
+  },
+  "list": {
+    "label": "Candidati",
+    "empty": "Ancora nessun candidato",
+    "emptyText": "I candidati nascono dall'importazione dei feed dei fornitori, dagli articoli non ancora in assortimento. Non ci sono dati di esempio.",
+    "emptyFiltered": "Nessun candidato corrisponde ai filtri.",
+    "results": "{count, plural, =0 {Nessun candidato} one {# candidato} other {# candidati}}",
+    "previous": "Indietro",
+    "next": "Avanti",
+    "pageOf": "Pagina {page} di {pages}"
+  },
+  "candidate": {
+    "sku": "Cod. art. {sku}",
+    "supplier": "Fornitore",
+    "category": "Categoria dal feed",
+    "cost": "Acquisto",
+    "shipping": "Spedizione",
+    "stock": "Disponibilità",
+    "delivery": "Consegna",
+    "deliveryDays": "{min}–{max} giorni",
+    "deliveryDay": "{days} giorni",
+    "warehouse": "Magazzino",
+    "imageRights": "Diritti immagini",
+    "rights": {
+      "unknown": "non chiariti",
+      "supplier_licensed": "in licenza dal fornitore",
+      "own": "propri"
+    },
+    "firstSeen": "Visto la prima volta il {date}",
+    "score": "Punteggio",
+    "notScored": "non valutato",
+    "coverage": "Copertura {value} %",
+    "breakdown": "Dettaglio del punteggio",
+    "breakdownLabel": "Dettaglio del punteggio per {title}",
+    "value": "Valore",
+    "note": "Base",
+    "unknownFactors": "Sconosciuti: {factors}",
+    "imported": "Importato",
+    "openProduct": "Apri prodotto",
+    "noImage": "Nessuna immagine"
+  },
+  "actions": {
+    "import": "Importa come bozza",
+    "importCategory": "Categoria",
+    "importCategoryAuto": "ricava dal suggerimento del feed",
+    "imported": "Importato come bozza di prodotto.",
+    "shortlist": "Metti da parte",
+    "reject": "Scarta",
+    "reset": "Ripristina",
+    "statusChanged": "Stato modificato."
+  }
+}

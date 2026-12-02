@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "description": "Scopri il nostro assortimento: prezzi chiari, pagamento sicuro e consegna direttamente a casa tua."
+  },
+  "hero": {
+    "eyebrow": "Negozio online",
+    "text": "Scopri il nostro assortimento, con prezzi chiari, pagamento sicuro e consegna direttamente a casa tua.",
+    "cta": "Guarda i prodotti",
+    "categories": "Vai alle categorie"
+  },
+  "featured": {
+    "eyebrow": "In primo piano",
+    "title": "I nostri consigli",
+    "description": "I prodotti del nostro assortimento che mettiamo in evidenza."
+  },
+  "categories": {
+    "title": "Categorie",
+    "description": "Trova più in fretta quello che cerchi."
+  },
+  "latest": {
+    "title": "Novità",
+    "description": "Gli ultimi arrivi nel nostro assortimento."
+  },
+  "trust": {
+    "heading": "Buono a sapersi",
+    "payment": {
+      "title": "Pagamento sicuro",
+      "text": "Il pagamento è gestito da Stripe. I dati della tua carta non vengono salvati nel nostro negozio."
+    },
+    "withdrawal": {
+      "title": "{days} giorni per il recesso",
+      "text": "Come consumatore puoi recedere dall’acquisto entro {days} giorni. <link>Leggi il diritto di recesso</link>"
+    },
+    "shipping": {
+      "titleEu": "Consegna in tutta l’UE",
+      "textEu": "Spediamo in tutti gli Stati membri dell’Unione europea. <link>Spedizione e pagamento</link>",
+      "title": "Spedizione",
+      "text": "Spediamo in questi paesi: {countries}. <link>Spedizione e pagamento</link>"
+    }
+  },
+  "empty": {
+    "title": "Stiamo allestendo il nostro assortimento",
+    "text": "Al momento non ci sono ancora prodotti disponibili. Torna a trovarci presto."
+  },
+  "bestsellers": {
+    "title": "I più venduti",
+    "description": "Dagli ordini pagati degli ultimi {days} giorni.",
+    "all": "Tutti i più venduti"
+  },
+  "offers": {
+    "title": "Offerte",
+    "description": "Prodotti a prezzo ridotto.",
+    "all": "{count, plural, one {Vedi l'offerta} other {Vedi tutte le # offerte}}"
+  }
+}

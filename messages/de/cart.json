@@ -1,0 +1,45 @@
+{
+  "title": "Warenkorb",
+  "itemCount": "{count, plural, one {# Artikel} other {# Artikel}}",
+  "itemsHeading": "Artikel im Warenkorb",
+  "continueShopping": "Weiter einkaufen",
+  "checkout": "Weiter zur Kasse",
+  "checkoutBlocked": "Bitte entfernen oder ändern Sie die nicht verfügbaren Artikel, um zur Kasse zu gehen.",
+  "empty": {
+    "title": "Ihr Warenkorb ist leer",
+    "text": "Sie haben noch keine Artikel hinzugefügt. Sehen Sie sich in unserem Sortiment um.",
+    "action": "Produkte entdecken"
+  },
+  "unavailable": {
+    "title": "Einige Artikel sind nicht mehr verfügbar",
+    "text": "{count, plural, one {Ein Artikel in Ihrem Warenkorb ist nicht mehr in der gewünschten Menge verfügbar.} other {# Artikel in Ihrem Warenkorb sind nicht mehr in der gewünschten Menge verfügbar.}} Bitte passen Sie die Menge an oder entfernen Sie die betroffenen Artikel, um fortzufahren."
+  },
+  "line": {
+    "unitPrice": "Einzelpreis: {price}",
+    "total": "Summe der Position",
+    "unavailable": "Nicht verfügbar",
+    "unavailableHint": "Dieser Artikel kann nicht mehr bestellt werden. Bitte entfernen Sie ihn, um fortzufahren.",
+    "insufficientStock": "Menge nicht verfügbar",
+    "insufficientStockHint": "{count, plural, one {Es ist nur noch # Stück verfügbar.} other {Es sind nur noch # Stück verfügbar.}}",
+    "quantityOf": "Menge von {name}",
+    "reduceTo": "{count, plural, one {Auf # Stück reduzieren} other {Auf # Stück reduzieren}}",
+    "removeItem": "{name} aus dem Warenkorb entfernen"
+  },
+  "discount": {
+    "label": "Rabattcode",
+    "placeholder": "Code eingeben",
+    "apply": "Einlösen",
+    "applied": "Eingelöster Rabattcode",
+    "remove": "Rabattcode {code} entfernen",
+    "empty": "Bitte geben Sie einen Rabattcode ein."
+  },
+  "summary": {
+    "title": "Zusammenfassung",
+    "subtotal": "Zwischensumme",
+    "discount": "Rabatt ({code})",
+    "shipping": "Versand",
+    "shippingAtCheckout": "Wird an der Kasse berechnet",
+    "total": "Vorläufige Summe",
+    "note": "Versandkosten und der endgültige Gesamtbetrag einschließlich etwaiger Steuern werden an der Kasse anhand des Lieferlandes berechnet."
+  }
+}

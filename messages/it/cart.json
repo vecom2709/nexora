@@ -1,0 +1,45 @@
+{
+  "title": "Carrello",
+  "itemCount": "{count, plural, one {# articolo} other {# articoli}}",
+  "itemsHeading": "Articoli nel carrello",
+  "continueShopping": "Continua lo shopping",
+  "checkout": "Vai alla cassa",
+  "checkoutBlocked": "Per procedere alla cassa, rimuovi o modifica gli articoli non disponibili.",
+  "empty": {
+    "title": "Il tuo carrello è vuoto",
+    "text": "Non hai ancora aggiunto nessun articolo. Dai un'occhiata al nostro assortimento.",
+    "action": "Scopri i prodotti"
+  },
+  "unavailable": {
+    "title": "Alcuni articoli non sono più disponibili",
+    "text": "{count, plural, one {Un articolo del carrello non è più disponibile nella quantità richiesta.} other {# articoli del carrello non sono più disponibili nella quantità richiesta.}} Modifica la quantità o rimuovi gli articoli interessati per continuare."
+  },
+  "line": {
+    "unitPrice": "Prezzo unitario: {price}",
+    "total": "Totale articolo",
+    "unavailable": "Non disponibile",
+    "unavailableHint": "Questo articolo non è più acquistabile. Rimuovilo per continuare.",
+    "insufficientStock": "Quantità non disponibile",
+    "insufficientStockHint": "{count, plural, one {È rimasto solo # pezzo.} other {Sono rimasti solo # pezzi.}}",
+    "quantityOf": "Quantità di {name}",
+    "reduceTo": "{count, plural, one {Riduci a # pezzo} other {Riduci a # pezzi}}",
+    "removeItem": "Rimuovi {name} dal carrello"
+  },
+  "discount": {
+    "label": "Codice sconto",
+    "placeholder": "Inserisci il codice",
+    "apply": "Applica",
+    "applied": "Codice sconto applicato",
+    "remove": "Rimuovi il codice sconto {code}",
+    "empty": "Inserisci un codice sconto."
+  },
+  "summary": {
+    "title": "Riepilogo",
+    "subtotal": "Subtotale",
+    "discount": "Sconto ({code})",
+    "shipping": "Spedizione",
+    "shippingAtCheckout": "Calcolata alla cassa",
+    "total": "Totale provvisorio",
+    "note": "Le spese di spedizione e l'importo finale, comprese le eventuali imposte, vengono calcolati alla cassa in base al paese di consegna."
+  }
+}

@@ -1,0 +1,171 @@
+# Betrieb auf einem Server mit Docker Compose: Shop, Worker, PostgreSQL, Caddy (HTTPS).
+#
+# HINWEIS: Bis zum ersten Lauf auf einem Rechner mit Docker ungeprueft
+# (Pruefliste: docs/INSTALLATION.md, Variante B).
+#
+# Alle Geheimnisse stehen in der Datei .env neben dieser Datei (Vorlage: .env.example, ergaenzt um
+# SHOP_DOMAIN, ACME_EMAIL und POSTGRES_PASSWORD). Diese Datei enthaelt bewusst keine Passwoerter.
+#
+# Ein-Kommando-Installation auf einem Linux-Server: bash install.sh (prueft, erzeugt .env, startet, legt den
+# Eigentuemer an). Von Hand:
+#   docker compose build
+#   docker compose up -d
+#   docker compose run --rm app node ops/create-admin.mjs
+#
+# Automatischer Neustart: alle Dauerdienste (db, app, worker, caddy) haben restart: unless-stopped - nach einem
+# Absturz und nach einem Neustart des Servers (Docker-Dienst mit "systemctl enable docker") laufen sie wieder.
+
+name: shop
+
+x-app-image: &app-image
+  image: shop-app:local
+  build:
+    context: .
+    args:
+      # Commit des Programmstands fuer den Systemstatus, z. B. GIT_COMMIT=$(git rev-parse HEAD) docker compose build.
+      # Leer = im Systemstatus "unbekannt".
+      GIT_COMMIT: ${GIT_COMMIT:-}
+
+x-app-env: &app-env
+  NODE_ENV: production
+  # Oeffentliche Adresse des Shops; muss exakt der Adresse im Browser entsprechen.
+  APP_URL: https://${SHOP_DOMAIN:?SHOP_DOMAIN in .env setzen}
+  # Das Passwort wird unveraendert in die Adresse eingesetzt: nur Buchstaben und Ziffern verwenden.
+  DATABASE_URL: postgres://${POSTGRES_USER:-shop}:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD in .env setzen}@db:5432/${POSTGRES_DB:-shop}
+  # Die Anwendung steht hinter Caddy, der X-Forwarded-For/-Host/-Proto setzt.
+  TRUST_PROXY: "true"
+  # Zielordner der Sicherungen (Volume "backups", in app und worker eingebunden).
+  BACKUP_DIR: /app/backups
+
+services:
+  db:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-shop}
+      POSTGRES_USER: ${POSTGRES_USER:-shop}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD in .env setzen}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+    # Kein "ports": Die Datenbank ist nur im internen Netz erreichbar.
+    networks:
+      - internal
+
+  # Laeuft bei jedem Start einmal durch: Migrationen anwenden, Grunddaten anlegen (beides idempotent).
+  migrate:
+    <<: *app-image
+    restart: "no"
+    env_file:
+      - .env
+    environment:
+      <<: *app-env
+    # ops/setup.mjs entsteht aus scripts/setup.ts (Grunddaten). Fehlt das Skript im Image, wird nur migriert
+    # und der Hinweis erscheint im Protokoll (docker compose logs migrate).
+    command:
+      - sh
+      - -c
+      - >-
+        node ops/migrate.mjs &&
+        if [ -f ops/setup.mjs ]; then node ops/setup.mjs;
+        else echo "HINWEIS: ops/setup.mjs fehlt im Image - Grunddaten wurden nicht angelegt."; fi
+    healthcheck:
+      disable: true
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - internal
+
+  app:
+    <<: *app-image
+    restart: unless-stopped
+    init: true
+    env_file:
+      - .env
+    environment:
+      <<: *app-env
+      PORT: "3000"
+      HOSTNAME: 0.0.0.0
+    # "Jetzt sichern" ohne laufenden Worker sichert direkt im Shop-Prozess - in dasselbe Volume wie der Worker.
+    volumes:
+      - backups:/app/backups
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    # Kein "ports": erreichbar nur ueber Caddy.
+    networks:
+      - internal
+    # Das Dateisystem bleibt beschreibbar: Next.js legt Bild- und Seitenzwischenspeicher unter .next ab.
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+  worker:
+    <<: *app-image
+    restart: unless-stopped
+    init: true
+    env_file:
+      - .env
+    environment:
+      <<: *app-env
+    command: ["node", "ops/worker.mjs"]
+    # Sicherungen aus der Verwaltung bzw. dem Job backup.run (taeglich ab 03:00 Uhr) landen im Volume "backups".
+    # Auf den Host kopieren: docker compose cp worker:/app/backups ./backups-container
+    volumes:
+      - backups:/app/backups
+    # Der Worker hat keinen HTTP-Port; der Healthcheck des Images gilt nur fuer den Shop.
+    healthcheck:
+      disable: true
+    stop_grace_period: 60s
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    networks:
+      - internal
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      SHOP_DOMAIN: ${SHOP_DOMAIN:?SHOP_DOMAIN in .env setzen}
+      ACME_EMAIL: ${ACME_EMAIL:?ACME_EMAIL in .env setzen}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      app:
+        condition: service_healthy
+    networks:
+      - internal
+
+networks:
+  internal:
+
+volumes:
+  db-data:
+  backups:
+  caddy-data:
+  caddy-config:

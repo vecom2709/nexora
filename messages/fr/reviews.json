@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "stars": "{average} sur 5 étoiles",
+    "count": "{count, plural, one {# avis} other {# avis}}",
+    "outOf": "sur 5"
+  },
+  "section": {
+    "title": "Avis clients",
+    "more": "Affichage des {shown} avis les plus récents sur {total}.",
+    "empty": "Ce produit n'a pas encore d'avis.",
+    "policy": "Nous publions uniquement les avis de clients ayant reçu le produit commandé chez nous. Chaque avis est vérifié avant publication ; aucune contrepartie n'est offerte."
+  },
+  "item": {
+    "rating": "{rating} sur 5 étoiles",
+    "anonymous": "Client vérifié",
+    "verified": "Achat vérifié"
+  },
+  "form": {
+    "pageTitle": "Évaluer le produit",
+    "eyebrow": "Commande {order}",
+    "heading": "Que pensez-vous de « {name} » ?",
+    "intro": "Votre avis aide les autres clients. Évaluez le produit lui-même, pas la livraison ni le service.",
+    "rating": "Note",
+    "required": "obligatoire",
+    "stars": "{count, plural, one {# étoile} other {# étoiles}}",
+    "title": "Titre (facultatif)",
+    "body": "Votre expérience (facultatif)",
+    "bodyHint": "Pas de données personnelles, de liens ni de publicité.",
+    "author": "Nom affiché (facultatif)",
+    "authorHint": "Par exemple prénom et initiale. Sans nom, « Client vérifié » s'affiche.",
+    "moderationNote": "Votre avis apparaîtra après vérification par notre équipe.",
+    "submit": "Envoyer l'avis",
+    "sending": "Envoi en cours…",
+    "errors": {
+      "ratingRequired": "Choisissez de 1 à 5 étoiles.",
+      "tooLong": "Le texte est trop long.",
+      "invalid": "Veuillez vérifier ce champ."
+    },
+    "success": {
+      "title": "Merci pour votre avis !",
+      "text": "Nous le publierons après vérification.",
+      "back": "Retour au produit"
+    },
+    "unavailable": {
+      "title": "Avis impossible",
+      "text": "Vous pouvez évaluer uniquement les produits de vos commandes livrées, une fois par article.",
+      "cta": "Mon espace client"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "metaTitle": "Ihre Bestellung",
+  "eyebrow": "Bestellstatus",
+  "title": "Bestellung {number}",
+  "placedOn": "Aufgegeben am {date}",
+  "continueShopping": "Weiter einkaufen",
+  "toAccount": "Zu meinem Konto",
+  "requestReturn": "Retoure beantragen",
+  "help": "Fragen zur Bestellung? Unsere Kontaktdaten finden Sie im <imprint>Impressum</imprint>. Informationen zum <withdrawal>Widerrufsrecht</withdrawal> finden Sie hier.",
+  "pending": {
+    "title": "Zahlung wird bestätigt",
+    "text": "Wir warten auf die Bestätigung des Zahlungsdienstes. Das dauert in der Regel nur wenige Sekunden – die Seite aktualisiert sich von selbst.",
+    "timeoutTitle": "Die Bestätigung dauert länger als üblich",
+    "timeoutText": "Die Zahlungsbestätigung ist noch nicht bei uns eingegangen. Sie müssen nicht erneut bezahlen: Sobald die Bestätigung eintrifft, erhalten Sie eine E-Mail. Sie können die Seite auch später noch einmal aktualisieren.",
+    "refresh": "Status aktualisieren"
+  },
+  "unpaid": {
+    "title": "Zahlung noch nicht eingegangen",
+    "text": "Diese Bestellung wartet auf die Zahlung. Die Artikel bleiben für begrenzte Zeit reserviert; ohne Zahlung wird die Bestellung automatisch storniert.",
+    "action": "Jetzt bezahlen",
+    "redirecting": "Weiterleitung zur Zahlung …"
+  },
+  "thanks": {
+    "title": "Vielen Dank für Ihre Bestellung!",
+    "text": "Ihre Zahlung ist eingegangen. Die Bestellbestätigung senden wir an {email}."
+  },
+  "cancelled": {
+    "title": "Bestellung storniert",
+    "text": "Diese Bestellung wurde storniert, es wurde kein Betrag abgebucht.",
+    "textPaid": "Diese Bestellung wurde storniert. Der bereits gezahlte Betrag wird über die verwendete Zahlungsart erstattet."
+  },
+  "refunded": {
+    "title": "Bestellung erstattet",
+    "text": "Wir haben {amount} über die verwendete Zahlungsart erstattet. Die Gutschrift kann einige Werktage dauern."
+  },
+  "partiallyRefunded": {
+    "title": "Teilerstattung",
+    "text": "Wir haben {amount} über die verwendete Zahlungsart erstattet. Die Gutschrift kann einige Werktage dauern."
+  },
+  "progress": {
+    "label": "Fortschritt der Bestellung",
+    "done": "abgeschlossen",
+    "open": "ausstehend",
+    "summary": "Abgeschlossene Schritte: {done} von {total}",
+    "steps": {
+      "placed": "Bestellung eingegangen",
+      "paid": "Zahlung bestätigt",
+      "processing": "In Bearbeitung",
+      "shipped": "Versendet",
+      "delivered": "Zugestellt"
+    }
+  },
+  "items": {
+    "title": "Artikel",
+    "quantityTimesPrice": "{quantity} × {price}",
+    "sku": "Art.-Nr.: {sku}"
+  },
+  "shipments": {
+    "title": "Versand und Sendungsverfolgung",
+    "empty": "Sobald Ihre Bestellung versendet wurde, finden Sie hier die Daten zur Sendungsverfolgung.",
+    "none": "Zu dieser Bestellung gibt es keine Sendung.",
+    "shippedOn": "Versendet am",
+    "carrier": "Versanddienst",
+    "trackingNumber": "Sendungsnummer",
+    "track": "Sendung verfolgen"
+  },
+  "addresses": {
+    "title": "Adressen",
+    "shipping": "Lieferadresse",
+    "billing": "Rechnungsadresse",
+    "shippingAndBilling": "Liefer- und Rechnungsadresse",
+    "contact": "Kontakt"
+  },
+  "totals": {
+    "title": "Beträge",
+    "items": "Artikel",
+    "itemsDiscounted": "Artikel (inkl. Rabatt)",
+    "shipping": "Versand",
+    "shippingWith": "Versand ({method})",
+    "free": "Kostenlos",
+    "total": "Gesamtbetrag",
+    "totalNet": "Gesamtbetrag (netto)",
+    "refunded": "Erstattet",
+    "paidOn": "Bezahlt am {date}",
+    "notPaid": "Noch nicht bezahlt"
+  },
+  "documents": {
+    "title": "Dokumente",
+    "empty": "Zu dieser Bestellung liegen keine Dokumente vor.",
+    "pending": "Ihr Beleg wird gerade erstellt und steht in Kürze hier bereit.",
+    "download": "PDF herunterladen",
+    "types": {
+      "invoice": "Rechnung",
+      "receipt": "Zahlungsbeleg",
+      "credit_note": "Gutschrift",
+      "other": "Dokument"
+    }
+  }
+}

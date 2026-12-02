@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NEXORA">
+<title>NEXORA</title>
+<style>@media (prefers-color-scheme: dark){.m{fill:#176B53}.f{stroke:#FFFFFF}.a{fill:#A6E8CF}}</style>
+<rect class="m" width="64" height="64" rx="16" fill="#102B27"/>
+<path class="f" d="M21 44 L21 20 L43 44 L43 20" fill="none" stroke="#F6F5F0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="a" cx="43" cy="20" r="5.25" fill="#5CCAA3"/>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "main": "Hauptnavigation",
+  "categories": "Kategorien",
+  "home": "Startseite",
+  "homeLabel": "{shop} – zur Startseite",
+  "search": {
+    "label": "Produkte suchen",
+    "placeholder": "Suchen …",
+    "submit": "Suche starten",
+    "open": "Suche öffnen"
+  },
+  "account": "Konto",
+  "cart": "Warenkorb",
+  "cartCount": "{count, plural, =0 {Warenkorb, leer} one {Warenkorb, # Artikel} other {Warenkorb, # Artikel}}",
+  "wishlist": "Wunschliste",
+  "wishlistCount": "{count, plural, =0 {Wunschliste, leer} one {Wunschliste, # Produkt} other {Wunschliste, # Produkte}}",
+  "compare": "Produktvergleich",
+  "bestsellers": "Bestseller",
+  "offers": "Angebote",
+  "menu": {
+    "open": "Menü öffnen",
+    "close": "Menü schließen",
+    "title": "Menü"
+  },
+  "settings": "Einstellungen"
+}

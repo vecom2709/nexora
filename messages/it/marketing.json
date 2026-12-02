@@ -1,0 +1,39 @@
+{
+  "newsletter": {
+    "metaTitle": "Newsletter",
+    "eyebrow": "Newsletter",
+    "title": "Novità e offerte via e-mail",
+    "intro": "Iscriviti per ricevere novità sui prodotti e offerte. Riceverai prima un'e-mail per confermare l'iscrizione (doppio opt-in).",
+    "emailLabel": "Indirizzo e-mail",
+    "consentLabel": "Acconsento a ricevere comunicazioni promozionali via e-mail. Posso revocare il consenso in qualsiasi momento tramite il link presente in ogni e-mail.",
+    "privacyHint": "Informazioni sul trattamento dei dati:",
+    "privacyLink": "Informativa sulla privacy",
+    "submit": "Iscriviti",
+    "successTitle": "Controlla la tua casella di posta",
+    "successText": "Se l'indirizzo è valido, ti abbiamo inviato un'e-mail con un link di conferma. L'iscrizione è attiva solo dopo la conferma.",
+    "honeypot": "Lascia vuoto questo campo"
+  },
+  "confirm": {
+    "metaTitle": "Conferma iscrizione",
+    "title": "Conferma l'iscrizione",
+    "intro": "Conferma di voler ricevere le comunicazioni promozionali via e-mail.",
+    "button": "Confermo l'iscrizione",
+    "successTitle": "Iscrizione confermata",
+    "successText": "Grazie! Da ora riceverai le nostre comunicazioni. Puoi annullare l'iscrizione in qualsiasi momento tramite il link presente in ogni e-mail.",
+    "missingTitle": "Link non valido",
+    "missingText": "Il link di conferma è incompleto. Apri il link direttamente dall'e-mail oppure iscriviti di nuovo.",
+    "newsletterLink": "Vai all'iscrizione",
+    "homeLink": "Torna al negozio"
+  },
+  "unsubscribe": {
+    "metaTitle": "Annulla iscrizione",
+    "title": "Annulla l'iscrizione",
+    "intro": "Non riceverai più comunicazioni promozionali via e-mail. Le e-mail relative ai tuoi ordini continueranno ad arrivare.",
+    "button": "Annulla l'iscrizione",
+    "successTitle": "Iscrizione annullata",
+    "successText": "Abbiamo registrato la revoca del consenso. Non riceverai più comunicazioni promozionali.",
+    "missingTitle": "Link non valido",
+    "missingText": "Il link per annullare l'iscrizione è incompleto. Apri il link direttamente dall'ultima e-mail ricevuta.",
+    "homeLink": "Torna al negozio"
+  }
+}

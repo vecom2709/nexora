@@ -1,0 +1,26 @@
+{
+  "main": "Navigation principale",
+  "categories": "Catégories",
+  "home": "Accueil",
+  "homeLabel": "{shop} – retour à l’accueil",
+  "search": {
+    "label": "Rechercher des produits",
+    "placeholder": "Rechercher…",
+    "submit": "Lancer la recherche",
+    "open": "Ouvrir la recherche"
+  },
+  "account": "Compte",
+  "cart": "Panier",
+  "cartCount": "{count, plural, =0 {Panier, vide} one {Panier, # article} other {Panier, # articles}}",
+  "wishlist": "Liste d'envies",
+  "wishlistCount": "{count, plural, =0 {Liste d'envies, vide} one {Liste d'envies, # produit} other {Liste d'envies, # produits}}",
+  "compare": "Comparer les produits",
+  "bestsellers": "Meilleures ventes",
+  "offers": "Promotions",
+  "menu": {
+    "open": "Ouvrir le menu",
+    "close": "Fermer le menu",
+    "title": "Menu"
+  },
+  "settings": "Réglages"
+}

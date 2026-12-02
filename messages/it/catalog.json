@@ -1,0 +1,114 @@
+{
+  "filters": {
+    "title": "Filtri",
+    "titleCount": "Filtri ({count} attivi)",
+    "category": "Categoria",
+    "allCategories": "Tutte le categorie",
+    "price": "Prezzo",
+    "priceRange": "Prezzi da {min} a {max}",
+    "priceMin": "Da (€)",
+    "priceMax": "A (€)",
+    "availability": "Disponibilità",
+    "inStock": "Solo disponibili",
+    "delivery": "Tempi di consegna",
+    "deliveryAny": "Qualsiasi",
+    "deliveryUpTo": "Entro {days, plural, one {# giorno} other {# giorni}}",
+    "deliveryNote": "Tempo di preparazione del fornitore più la durata di spedizione più lunga verso i paesi serviti.",
+    "apply": "Applica filtri",
+    "reset": "Rimuovi tutti i filtri",
+    "active": "Filtri attivi:",
+    "remove": "Rimuovi filtro",
+    "chipMin": "da {price}",
+    "chipMax": "fino a {price}",
+    "empty": {
+      "title": "Nessun prodotto con questi filtri",
+      "text": "Allenta o rimuovi qualche filtro per vedere più prodotti."
+    }
+  },
+  "search": {
+    "corrected": "Nessun risultato per «{original}». Ecco i risultati per «{corrected}»."
+  },
+  "compare": {
+    "title": "Confronto prodotti",
+    "description": "Confronta fino a 4 prodotti. La lista è salvata solo in questo browser.",
+    "add": "Confronta",
+    "remove": "Togli dal confronto",
+    "full": "Puoi confrontare al massimo {max} prodotti. Rimuovine uno per aggiungerne un altro.",
+    "view": "Vai al confronto ({count})",
+    "loading": "Caricamento del confronto…",
+    "empty": {
+      "title": "Nessun prodotto da confrontare",
+      "text": "Aggiungi prodotti con il pulsante «Confronta» nella pagina prodotto.",
+      "cta": "Scopri i prodotti"
+    },
+    "unavailable": "{count, plural, one {# prodotto non è più disponibile ed è nascosto.} other {# prodotti non sono più disponibili e sono nascosti.}}",
+    "caption": "Confronto delle caratteristiche dei prodotti selezionati",
+    "removeItem": "Rimuovi",
+    "rows": {
+      "price": "Prezzo",
+      "availability": "Disponibilità",
+      "brand": "Marca",
+      "category": "Categoria",
+      "rating": "Valutazioni"
+    },
+    "fromPrice": "da {price}",
+    "available": "Disponibile",
+    "notAvailable": "Al momento non disponibile",
+    "ratingLabel": "{average} su 5 stelle, {count} valutazioni",
+    "noRating": "Ancora nessuna valutazione",
+    "clear": "Svuota il confronto",
+    "noValue": "nessuna indicazione"
+  },
+  "bestsellers": {
+    "title": "I più venduti",
+    "description": "Calcolati esclusivamente dagli ordini pagati degli ultimi {days} giorni."
+  },
+  "offers": {
+    "title": "Offerte",
+    "description": "Prodotti con prezzo ridotto rispetto al prezzo precedente indicato.",
+    "empty": {
+      "title": "Al momento nessuna offerta",
+      "text": "Torna a trovarci: qui compaiono i prodotti a prezzo ridotto.",
+      "cta": "Torna alla home"
+    }
+  },
+  "returnsInfo": {
+    "title": "Resi e recesso",
+    "description": "Come restituire un articolo e quando ricevi il rimborso.",
+    "period": {
+      "title": "{days} giorni per il recesso",
+      "text": "Puoi recedere dall'acquisto senza indicarne il motivo entro {days} giorni dal giorno in cui tu, o un terzo da te indicato, avete ricevuto la merce."
+    },
+    "steps": {
+      "title": "Come funziona",
+      "notify": {
+        "title": "Comunicaci il recesso",
+        "text": "Inviaci una dichiarazione esplicita entro {days} giorni, ad esempio per e-mail o dal tuo account."
+      },
+      "send": {
+        "title": "Rispedisci la merce",
+        "text": "Restituisci gli articoli senza ritardo e al più tardi entro 14 giorni dalla comunicazione del recesso."
+      },
+      "refund": {
+        "title": "Ricevi il rimborso",
+        "text": "Rimborsiamo i pagamenti ricevuti, comprese le spese di consegna standard, entro 14 giorni con lo stesso metodo di pagamento. Possiamo attendere il rimborso finché non riceviamo la merce o la prova della spedizione."
+      }
+    },
+    "account": "Se hai un account puoi gestire ordini e richieste nel tuo <link>account cliente</link>.",
+    "costs": {
+      "title": "Spese di restituzione",
+      "consumer": "I costi diretti della restituzione sono a tuo carico.",
+      "seller": "I costi della restituzione sono a nostro carico."
+    },
+    "address": {
+      "title": "Indirizzo per i resi",
+      "missing": "L'indirizzo per i resi non è ancora stato inserito. Contattaci prima di spedire.",
+      "contact": "Domande sul reso:"
+    },
+    "defects": {
+      "title": "Prodotti difettosi",
+      "text": "Oltre al recesso ti spetta la garanzia legale di conformità di almeno 2 anni. Segnalaci il difetto descrivendolo, se possibile con foto."
+    },
+    "legal": "Fa fede il testo completo dell’<link>informativa sul recesso</link>, con il modulo tipo."
+  }
+}

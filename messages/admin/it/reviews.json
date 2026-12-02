@@ -1,0 +1,37 @@
+{
+  "title": "Recensioni",
+  "description": "Le recensioni provengono esclusivamente da ordini consegnati. Compaiono nel negozio e nella media solo dopo l'approvazione.",
+  "filterLabel": "Filtra per stato",
+  "status": {
+    "pending": "In attesa",
+    "published": "Pubblicata",
+    "rejected": "Rifiutata",
+    "all": "Tutte"
+  },
+  "empty": {
+    "pending": "Nessuna recensione in attesa di moderazione.",
+    "text": "I clienti possono recensire i prodotti quando l'ordine risulta consegnato."
+  },
+  "rating": "{rating} su 5 stelle",
+  "noTitle": "Senza titolo",
+  "noBody": "Senza testo",
+  "anonymous": "Cliente verificato (nessun nome indicato)",
+  "readOnly": "Per moderare serve l'autorizzazione «Modifica servizio clienti».",
+  "fields": {
+    "product": "Prodotto",
+    "order": "Ordine",
+    "author": "Nome visualizzato",
+    "customer": "Account cliente",
+    "created": "Ricevuta",
+    "moderated": "Moderata",
+    "note": "Nota"
+  },
+  "moderation": {
+    "note": "Nota interna",
+    "publish": "Pubblica",
+    "reject": "Rifiuta",
+    "published": "Recensione pubblicata.",
+    "rejected": "Recensione rifiutata.",
+    "notFound": "Recensione non trovata."
+  }
+}

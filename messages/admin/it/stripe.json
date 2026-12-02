@@ -1,0 +1,84 @@
+{
+  "title": "Stripe",
+  "description": "Saldo, bonifici, contestazioni di pagamento e commissioni – rispecchiati dal suo account Stripe.",
+  "connection": {
+    "title": "Connessione",
+    "mode": "Modalità",
+    "modeLive": "Live",
+    "modeTest": "Modalità test",
+    "testText": "Non vengono elaborati pagamenti reali; saldo e bonifici provengono dall'account di test.",
+    "notConnected": "Stripe non è collegato",
+    "notConnectedText": "Senza chiave Stripe (STRIPE_SECRET_KEY) non vengono recuperati né saldo né bonifici. I valori compaiono come „non collegato“.",
+    "liveBlocked": "È presente una chiave live non ancora autorizzata (STRIPE_LIVE_MODE_CONFIRMED). Fino all'autorizzazione la connessione resta bloccata.",
+    "webhook": "Segreto del webhook",
+    "webhookSet": "presente",
+    "webhookMissing": "mancante",
+    "account": "Account",
+    "chargesEnabled": "Pagamenti attivi",
+    "payoutsEnabled": "Bonifici attivi",
+    "accountError": "Non è stato possibile recuperare l'account Stripe. Verifichi la chiave.",
+    "webhookEvents": "Per un aggiornamento immediato attivi anche gli eventi payout.* e charge.dispute.* per il webhook nella dashboard di Stripe. Senza questi eventi il job in background sincronizza ogni ora."
+  },
+  "balance": {
+    "title": "Saldo",
+    "available": "Disponibile",
+    "pending": "In sospeso",
+    "takenAt": "Aggiornato: {time}",
+    "none": "Nessuna sincronizzazione finora.",
+    "stale": "più vecchio di 24 ore",
+    "history": "Saldo disponibile (30 giorni)",
+    "day": "Giorno",
+    "table": "Valori in tabella",
+    "historyEmpty": "Ancora nessuna rilevazione."
+  },
+  "sync": {
+    "title": "Sincronizza ora",
+    "description": "Legge i dati da Stripe e aggiorna la panoramica. Automaticamente ogni 30 o 60 minuti.",
+    "balance": "Recupera saldo",
+    "payouts": "Recupera bonifici",
+    "disputes": "Recupera contestazioni",
+    "done": "Sincronizzazione completata.",
+    "notConnected": "Senza connessione a Stripe la sincronizzazione non è possibile."
+  },
+  "payouts": {
+    "title": "Bonifici",
+    "inTransit": "Bonifici in transito",
+    "unmatchedCount": "{count, plural, =0 {tutti abbinati a un accredito bancario} one {# senza accredito bancario} other {# senza accredito bancario}}",
+    "created": "Creato",
+    "arrival": "Arrivo",
+    "status": "Stato",
+    "amount": "Importo",
+    "bank": "Banca",
+    "empty": "Ancora nessun bonifico.",
+    "matched": "abbinato",
+    "unmatched": "abbinare",
+    "statuses": {
+      "pending": "in sospeso",
+      "in_transit": "in transito",
+      "paid": "accreditato",
+      "failed": "non riuscito",
+      "canceled": "annullato"
+    }
+  },
+  "disputes": {
+    "title": "Contestazioni di pagamento (chargeback)",
+    "description": "Le contestazioni aperte trattengono denaro e confluiscono come accantonamento nel cashflow.",
+    "open": "Contestazioni aperte",
+    "created": "Ricevuta",
+    "order": "Ordine",
+    "reason": "Motivo",
+    "status": "Stato",
+    "due": "Prove entro",
+    "amount": "Importo",
+    "empty": "Nessuna contestazione."
+  },
+  "fees": {
+    "title": "Commissioni Stripe",
+    "description": "Secondo le transazioni di saldo dei pagamenti. Mese corrente: {amount}.",
+    "missing": "{count, plural, one {Per # pagamento manca ancora la commissione} other {Per # pagamenti manca ancora la commissione}} – il totale è quindi provvisorio.",
+    "month": "Mese",
+    "count": "Pagamenti",
+    "amount": "Commissioni",
+    "empty": "Ancora nessuna commissione registrata."
+  }
+}

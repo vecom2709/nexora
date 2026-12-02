@@ -1,0 +1,99 @@
+{
+  "metaTitle": "Il tuo ordine",
+  "eyebrow": "Stato dell'ordine",
+  "title": "Ordine {number}",
+  "placedOn": "Effettuato il {date}",
+  "continueShopping": "Continua lo shopping",
+  "toAccount": "Vai al mio account",
+  "requestReturn": "Richiedi un reso",
+  "help": "Hai domande sull'ordine? Trovi i nostri contatti nelle <imprint>note legali</imprint>. Qui trovi le informazioni sul <withdrawal>diritto di recesso</withdrawal>.",
+  "pending": {
+    "title": "Stiamo confermando il pagamento",
+    "text": "Attendiamo la conferma del circuito di pagamento. Di solito bastano pochi secondi: la pagina si aggiorna da sola.",
+    "timeoutTitle": "La conferma richiede più tempo del previsto",
+    "timeoutText": "Non abbiamo ancora ricevuto la conferma del pagamento. Non serve pagare di nuovo: appena arriva la conferma ti inviamo un'e-mail. Puoi anche aggiornare la pagina più tardi.",
+    "refresh": "Aggiorna lo stato"
+  },
+  "unpaid": {
+    "title": "Pagamento non ancora ricevuto",
+    "text": "Questo ordine è in attesa di pagamento. Gli articoli restano riservati per un periodo limitato; senza pagamento l'ordine viene annullato automaticamente.",
+    "action": "Paga ora",
+    "redirecting": "Reindirizzamento al pagamento …"
+  },
+  "thanks": {
+    "title": "Grazie per il tuo ordine!",
+    "text": "Il pagamento è stato ricevuto. Inviamo la conferma d'ordine a {email}."
+  },
+  "cancelled": {
+    "title": "Ordine annullato",
+    "text": "Questo ordine è stato annullato e non è stato addebitato alcun importo.",
+    "textPaid": "Questo ordine è stato annullato. L'importo già pagato viene rimborsato sul metodo di pagamento utilizzato."
+  },
+  "refunded": {
+    "title": "Ordine rimborsato",
+    "text": "Abbiamo rimborsato {amount} sul metodo di pagamento utilizzato. L'accredito può richiedere alcuni giorni lavorativi."
+  },
+  "partiallyRefunded": {
+    "title": "Rimborso parziale",
+    "text": "Abbiamo rimborsato {amount} sul metodo di pagamento utilizzato. L'accredito può richiedere alcuni giorni lavorativi."
+  },
+  "progress": {
+    "label": "Avanzamento dell'ordine",
+    "done": "completato",
+    "open": "in attesa",
+    "summary": "Passaggi completati: {done} su {total}",
+    "steps": {
+      "placed": "Ordine ricevuto",
+      "paid": "Pagamento confermato",
+      "processing": "In preparazione",
+      "shipped": "Spedito",
+      "delivered": "Consegnato"
+    }
+  },
+  "items": {
+    "title": "Articoli",
+    "quantityTimesPrice": "{quantity} × {price}",
+    "sku": "Cod. articolo: {sku}"
+  },
+  "shipments": {
+    "title": "Spedizione e tracciamento",
+    "empty": "Non appena il tuo ordine viene spedito, qui trovi i dati per seguire la spedizione.",
+    "none": "Per questo ordine non è presente alcuna spedizione.",
+    "shippedOn": "Spedito il",
+    "carrier": "Corriere",
+    "trackingNumber": "Numero di tracciamento",
+    "track": "Segui la spedizione"
+  },
+  "addresses": {
+    "title": "Indirizzi",
+    "shipping": "Indirizzo di consegna",
+    "billing": "Indirizzo di fatturazione",
+    "shippingAndBilling": "Indirizzo di consegna e fatturazione",
+    "contact": "Contatto"
+  },
+  "totals": {
+    "title": "Importi",
+    "items": "Articoli",
+    "itemsDiscounted": "Articoli (sconto incluso)",
+    "shipping": "Spedizione",
+    "shippingWith": "Spedizione ({method})",
+    "free": "Gratuita",
+    "total": "Totale",
+    "totalNet": "Totale (netto)",
+    "refunded": "Rimborsato",
+    "paidOn": "Pagato il {date}",
+    "notPaid": "Non ancora pagato"
+  },
+  "documents": {
+    "title": "Documenti",
+    "empty": "Per questo ordine non sono disponibili documenti.",
+    "pending": "Il documento di vendita è in preparazione e sarà disponibile qui a breve.",
+    "download": "scarica il PDF",
+    "types": {
+      "invoice": "Fattura",
+      "receipt": "Ricevuta di pagamento",
+      "credit_note": "Nota di credito",
+      "other": "Documento"
+    }
+  }
+}

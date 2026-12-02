@@ -1,0 +1,151 @@
+{
+  "title": "Cassa",
+  "description": "Ancora pochi dati e il tuo ordine è completo.",
+  "submit": "Ordina con obbligo di pagamento",
+  "submitting": "Invio dell'ordine in corso …",
+  "paymentNote": "Dopo il clic verrai reindirizzato alla pagina di pagamento sicura di Stripe. I dati della carta non vengono trasmessi al nostro negozio. Maggiori informazioni nella <privacy>informativa sulla privacy</privacy>.",
+  "empty": {
+    "title": "Non c'è nulla da ordinare",
+    "text": "Il tuo carrello è vuoto. Aggiungi qualche articolo prima di passare alla cassa.",
+    "action": "Scopri i prodotti"
+  },
+  "cancelled": {
+    "title": "Pagamento annullato",
+    "text": "Il pagamento dell'ordine {number} non è stato completato e non ti è stato addebitato nulla. Il tuo carrello è ancora qui: puoi controllare i dati e riprovare."
+  },
+  "paymentUnavailable": {
+    "title": "Al momento non è possibile effettuare ordini",
+    "text": "Il pagamento online non è attualmente disponibile, perciò non possiamo accettare ordini. Il tuo carrello resta salvato: riprova più tardi.",
+    "short": "Al momento non è possibile effettuare ordini perché il pagamento online non è disponibile."
+  },
+  "contact": {
+    "title": "Contatto",
+    "description": "A questo indirizzo inviamo la conferma d'ordine e gli aggiornamenti sulla spedizione.",
+    "email": "Indirizzo e-mail",
+    "emailHint": "Usiamo il tuo indirizzo solo per gestire l'ordine.",
+    "signInHint": "Hai già un account? <link>Accedi</link> per usare i tuoi indirizzi salvati."
+  },
+  "savedAddress": {
+    "label": "Indirizzo salvato",
+    "hint": "Scegli un indirizzo del tuo account oppure compila i campi qui sotto.",
+    "placeholder": "Seleziona un indirizzo"
+  },
+  "shipping": {
+    "title": "Indirizzo di consegna"
+  },
+  "address": {
+    "country": "Paese",
+    "countryPlaceholder": "Seleziona il paese",
+    "name": "Nome e cognome",
+    "company": "Azienda",
+    "line1": "Via e numero civico",
+    "line2": "Scala, interno, presso",
+    "postalCode": "Codice postale",
+    "postalCodeIt": "CAP",
+    "city": "Città",
+    "province": "Provincia / Regione",
+    "provinceIt": "Provincia",
+    "provinceItHint": "Sigla di due lettere, ad es. MI",
+    "phone": "Telefono",
+    "phoneHint": "Per eventuali domande del corriere sulla consegna."
+  },
+  "billing": {
+    "title": "Fatturazione",
+    "customerType": "Acquisti come",
+    "private": "Privato",
+    "privateHint": "Acquisto come consumatore",
+    "business": "Azienda",
+    "businessHint": "Acquisto con partita IVA",
+    "sameAsShipping": "L'indirizzo di fatturazione coincide con quello di consegna",
+    "addressTitle": "Indirizzo di fatturazione"
+  },
+  "fiscal": {
+    "vatNumber": "Partita IVA / numero di identificazione IVA",
+    "vatNumberHint": "Con prefisso del paese, ad es. DE123456789. Viene verificata nel sistema VIES dell'UE.",
+    "vatNumberIt": "Partita IVA",
+    "vatNumberItHint": "11 cifre, con o senza prefisso IT.",
+    "sdiCode": "Codice destinatario (SdI)",
+    "sdiCodeHint": "7 caratteri. In alternativa indica la PEC.",
+    "pec": "Indirizzo PEC",
+    "pecHint": "In alternativa al codice destinatario.",
+    "codiceFiscale": "Codice fiscale",
+    "codiceFiscaleHint": "Necessario per intestare la fattura a tuo nome.",
+    "codiceFiscaleBusinessHint": "Solo se diverso dalla partita IVA.",
+    "invoiceRequested": "Desidero ricevere la fattura",
+    "invoiceRequestedHint": "Senza questa opzione ricevi una ricevuta di pagamento."
+  },
+  "delivery": {
+    "title": "Spedizione",
+    "legend": "Metodo di spedizione",
+    "days": "{count, plural, one {Consegna prevista in # giorno} other {Consegna prevista in # giorni}}",
+    "daysRange": "Consegna prevista in {min}–{max} giorni"
+  },
+  "note": {
+    "title": "Note",
+    "label": "Nota per l'ordine",
+    "hint": "Ad es. indicazioni per la consegna. Massimo {max} caratteri."
+  },
+  "summary": {
+    "title": "Il tuo ordine",
+    "quantityTimesPrice": "{quantity} × {price}",
+    "unavailable": "Non disponibile",
+    "subtotal": "Subtotale",
+    "discount": "Sconto ({code})",
+    "shipping": "Spedizione",
+    "shippingWith": "Spedizione ({method})",
+    "shippingPending": "Seleziona il paese",
+    "free": "Gratuita",
+    "vatAdded": "IVA aggiunta",
+    "vatRemoved": "IVA non applicata",
+    "total": "Totale",
+    "totalPending": "Il totale viene calcolato dopo aver scelto il paese di consegna e il metodo di spedizione."
+  },
+  "tax": {
+    "includedVat": "di cui IVA {rate}",
+    "destinationVat": "Si applica l'IVA del paese di destinazione: {country}.",
+    "reverseCharge": "Inversione contabile (reverse charge): l'importo è al netto dell'IVA, che è dovuta dal destinatario nel proprio paese.",
+    "noVat": "L'importo non comprende IVA: operazione effettuata in regime forfettario, senza addebito dell'imposta.",
+    "vatNotConfirmed": "La partita IVA non risulta (ancora) confermata nel sistema VIES; per questo motivo l'IVA viene addebitata."
+  },
+  "unavailable": {
+    "title": "Articoli non disponibili",
+    "text": "Almeno un articolo non è più disponibile nella quantità richiesta. Modifica il carrello per completare l'ordine.",
+    "action": "Modifica il carrello"
+  },
+  "terms": {
+    "label": "Ho letto e accetto le <terms>condizioni generali di vendita</terms> e ho preso visione delle <withdrawal>informazioni sul diritto di recesso</withdrawal>."
+  },
+  "validation": {
+    "summary": "Controlla i campi evidenziati.",
+    "invalid": "Il valore inserito non è valido.",
+    "required": "Questo campo è obbligatorio.",
+    "tooLong": "Il testo inserito è troppo lungo.",
+    "email": "Inserisci un indirizzo e-mail valido.",
+    "phone": "Inserisci un numero di telefono valido.",
+    "postalCode": "Il codice postale non è valido per questo paese.",
+    "postalCodeIt": "Il CAP deve essere composto da 5 cifre.",
+    "provinceIt": "Inserisci la sigla della provincia (due lettere).",
+    "countryNotSupported": "Al momento non effettuiamo consegne in questo paese.",
+    "companyRequired": "Inserisci la ragione sociale.",
+    "vatNumberRequired": "Inserisci la partita IVA.",
+    "vatNumber": "Il numero di identificazione IVA non ha un formato valido.",
+    "vatNumberIt": "La partita IVA deve essere composta da 11 cifre.",
+    "sdiOrPecRequired": "Inserisci il codice destinatario oppure la PEC.",
+    "codiceFiscaleRequired": "Per la fattura è necessario il codice fiscale.",
+    "codiceFiscale": "Il codice fiscale non ha un formato valido.",
+    "sdiCode": "Il codice destinatario deve avere 7 caratteri.",
+    "pec": "Inserisci un indirizzo PEC valido.",
+    "shippingRequired": "Scegli un metodo di spedizione.",
+    "termsRequired": "Per ordinare devi accettare le condizioni generali di vendita e confermare di aver preso visione delle informazioni sul recesso."
+  },
+  "errors": {
+    "order_total_too_low": "L'importo dell'ordine è inferiore al minimo che è possibile pagare online.",
+    "vat_number_required": "Per gli acquisti aziendali è necessaria la partita IVA.",
+    "sdi_or_pec_required": "Per la fattura elettronica servono il codice destinatario oppure la PEC.",
+    "codice_fiscale_required": "Per la fattura è necessario il codice fiscale."
+  },
+  "marketingConsent": {
+    "label": "Sì, voglio ricevere via e-mail offerte e novità (facoltativo)",
+    "description": "Ti invieremo un'e-mail di conferma. Puoi revocare il consenso in qualsiasi momento; non influisce sull'ordine."
+  }
+}

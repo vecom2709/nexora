@@ -1,0 +1,111 @@
+{
+  "card": {
+    "unavailable": "Nicht verfügbar",
+    "sale": "Reduziert",
+    "noImage": "Kein Bild vorhanden"
+  },
+  "listing": {
+    "products": "Produkte",
+    "count": "{count, plural, one {# Produkt} other {# Produkte}}",
+    "sort": {
+      "label": "Sortierung",
+      "newest": "Neueste",
+      "price_asc": "Preis aufsteigend",
+      "price_desc": "Preis absteigend",
+      "name": "Name",
+      "relevance": "Relevanz"
+    }
+  },
+  "category": {
+    "subcategories": "Unterkategorien",
+    "metaTitlePage": "{name} – Seite {page}",
+    "metaDescription": "Alle Produkte der Kategorie {name} im Überblick.",
+    "empty": {
+      "title": "Noch keine Produkte in dieser Kategorie",
+      "text": "Hier ist im Moment nichts verfügbar. Schauen Sie sich gern im übrigen Sortiment um.",
+      "home": "Zur Startseite"
+    }
+  },
+  "search": {
+    "title": "Suche",
+    "metaTitle": "Suche nach „{query}“",
+    "heading": "Ergebnisse für „{query}“",
+    "prompt": {
+      "title": "Wonach suchen Sie?",
+      "text": "Geben Sie einen Produktnamen, eine Marke oder eine Artikelnummer ein."
+    },
+    "empty": {
+      "title": "Keine Treffer für „{query}“",
+      "text": "Prüfen Sie die Schreibweise oder versuchen Sie es mit einem allgemeineren Begriff.",
+      "home": "Zur Startseite"
+    },
+    "beyond": {
+      "title": "Auf dieser Seite gibt es keine weiteren Treffer",
+      "first": "Zur ersten Ergebnisseite"
+    }
+  },
+  "gallery": {
+    "label": "Produktbilder",
+    "zoom": "Bild vergrößern",
+    "thumbnail": "Bild {index} von {total} anzeigen",
+    "previous": "Vorheriges Bild",
+    "next": "Nächstes Bild",
+    "position": "Bild {index} von {total}",
+    "dialogTitle": "{name} – Bildansicht"
+  },
+  "detail": {
+    "brand": "Marke",
+    "sku": "Artikelnummer",
+    "description": "Beschreibung",
+    "variant": "Variante",
+    "optionUnavailable": "nicht verfügbar",
+    "quantity": "Menge",
+    "addToCart": "In den Warenkorb",
+    "adding": "Wird hinzugefügt …",
+    "soldOut": "Derzeit nicht verfügbar",
+    "added": {
+      "title": "In den Warenkorb gelegt",
+      "text": "{quantity} × {name}",
+      "viewCart": "Zum Warenkorb"
+    },
+    "deliverySingle": "Voraussichtliche Lieferzeit: {days, plural, one {# Tag} other {# Tage}}",
+    "deliveryRange": "Voraussichtliche Lieferzeit je nach Lieferland: {min}–{max} Tage"
+  },
+  "tax": {
+    "inclVat": "inkl. MwSt., zzgl. <link>Versand</link>",
+    "exclVat": "zzgl. MwSt. und <link>Versand</link>",
+    "finalPrice": "Endpreis, zzgl. <link>Versand</link>",
+    "atCheckout": "zzgl. <link>Versand</link>; anfallende Steuern werden an der Kasse ausgewiesen"
+  },
+  "safety": {
+    "title": "Produktsicherheit",
+    "manufacturer": "Hersteller",
+    "euResponsible": "Verantwortliche Person in der EU",
+    "ce": "CE-Kennzeichnung",
+    "ceYes": "Das Produkt trägt die CE-Kennzeichnung.",
+    "document": "Unterlagen",
+    "documentLink": "Sicherheitsdatenblatt / Konformitätserklärung",
+    "newWindow": "öffnet in neuem Fenster",
+    "warnings": "Warn- und Sicherheitshinweise",
+    "care": "Pflegehinweise"
+  },
+  "shipping": {
+    "title": "Versand und Lieferung",
+    "none": "Die Versandkosten werden an der Kasse für das Lieferland berechnet.",
+    "caption": "Versandarten mit Kosten und Lieferzeiten",
+    "method": "Versandart",
+    "countries": "Länder",
+    "cost": "Kosten",
+    "delivery": "Lieferzeit",
+    "allCountries": "Alle Lieferländer",
+    "free": "Kostenlos",
+    "freeAbove": "kostenlos ab {amount}",
+    "days": "{days, plural, one {# Tag} other {# Tage}}",
+    "daysRange": "{min}–{max} Tage",
+    "leadTimeNote": "Die Zeiten enthalten {days, plural, one {# Tag} other {# Tage}} Bearbeitung beim Lieferanten.",
+    "noLeadTimeNote": "Voraussichtliche Laufzeiten ab Versand."
+  },
+  "related": {
+    "title": "Ähnliche Produkte"
+  }
+}

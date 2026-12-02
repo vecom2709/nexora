@@ -1,0 +1,108 @@
+{
+  "actions": {
+    "add": "Hinzufügen",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "confirm": "Bestätigen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "back": "Zurück",
+    "next": "Weiter",
+    "continue": "Weiter",
+    "retry": "Erneut versuchen",
+    "search": "Suchen",
+    "apply": "Anwenden",
+    "remove": "Entfernen",
+    "showMore": "Mehr anzeigen",
+    "showLess": "Weniger anzeigen",
+    "submit": "Absenden",
+    "view": "Ansehen",
+    "download": "Herunterladen",
+    "copy": "Kopieren",
+    "copied": "Kopiert"
+  },
+  "a11y": {
+    "skipToContent": "Zum Inhalt springen",
+    "loading": "Wird geladen …",
+    "required": "Pflichtfeld",
+    "optional": "optional",
+    "quantity": "Menge",
+    "increaseQuantity": "Menge erhöhen",
+    "decreaseQuantity": "Menge verringern",
+    "dismiss": "Meldung schließen",
+    "breadcrumb": "Sie sind hier",
+    "notifications": "Benachrichtigungen",
+    "newWindow": "öffnet in neuem Fenster",
+    "dataTable": "Daten als Tabelle"
+  },
+  "pagination": {
+    "label": "Seitennavigation",
+    "previous": "Vorherige Seite",
+    "next": "Nächste Seite",
+    "page": "Seite {page}",
+    "current": "Seite {page}, aktuelle Seite",
+    "summary": "Seite {page} von {total}"
+  },
+  "price": {
+    "from": "ab {price}",
+    "regular": "Regulärer Preis",
+    "sale": "Aktueller Preis",
+    "lowest30": "Niedrigster Preis der letzten 30 Tage",
+    "lowest30Value": "Niedrigster Preis der letzten 30 Tage: {price}",
+    "free": "Kostenlos"
+  },
+  "theme": {
+    "label": "Darstellung",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "System",
+    "current": "Darstellung: {theme}"
+  },
+  "locale": {
+    "label": "Sprache",
+    "current": "Sprache: {language}"
+  },
+  "cookie": {
+    "title": "Nur notwendige Cookies",
+    "text": "Dieser Shop verwendet ausschließlich technisch notwendige Cookies – für Warenkorb, Anmeldung, Sprache und Darstellung. Es findet kein Tracking statt.",
+    "dismiss": "Verstanden",
+    "more": "Mehr zum Datenschutz"
+  },
+  "status": {
+    "order": {
+      "pending_payment": "Zahlung ausstehend",
+      "paid": "Bezahlt",
+      "processing": "In Bearbeitung",
+      "shipped": "Versendet",
+      "delivered": "Zugestellt",
+      "cancelled": "Storniert",
+      "refunded": "Erstattet",
+      "partially_refunded": "Teilweise erstattet"
+    },
+    "stock": {
+      "inStock": "Auf Lager",
+      "outOfStock": "Nicht verfügbar",
+      "backorder": "Auf Bestellung lieferbar",
+      "low": "Nur noch {count} verfügbar"
+    }
+  },
+  "confirm": {
+    "title": "Sind Sie sicher?",
+    "text": "Diese Aktion kann nicht rückgängig gemacht werden."
+  },
+  "empty": {
+    "title": "Nichts gefunden",
+    "text": "Hier gibt es im Moment nichts zu sehen."
+  },
+  "form": {
+    "required": "Pflichtfeld",
+    "optional": "optional",
+    "saved": "Gespeichert",
+    "sending": "Wird gesendet …"
+  },
+  "meta": {
+    "description": "Online-Shop. Sichere Zahlung und transparente Preise.",
+    "descriptionEu": "Online-Shop mit Lieferung in die gesamte EU. Sichere Zahlung und transparente Preise."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Statistiche",
+  "description": "Fatturato e margine di contribuzione degli ordini pagati e rendimento dei prodotti – esclusivamente da dati d'ordine reali.",
+  "viewLabel": "Scegliere la vista",
+  "views": {
+    "day": "Giorni",
+    "week": "Settimane",
+    "month": "Mesi",
+    "year": "Anni"
+  },
+  "ranges": {
+    "day": "ultimi 30 giorni",
+    "week": "ultime 12 settimane",
+    "month": "ultimi 12 mesi",
+    "year": "ultimi 5 anni"
+  },
+  "totals": "Totali del periodo",
+  "orders": "Ordini pagati",
+  "revenueGross": "Fatturato lordo",
+  "revenueNet": "Fatturato netto",
+  "refunded": "di cui rimborsato (netto): {amount}",
+  "contribution": "Margine di contribuzione",
+  "contributionMargin": "{margin} del fatturato netto",
+  "conversion": "Tasso di conversione",
+  "notMeasurable": "non misurabile",
+  "conversionHint": "Non vengono raccolti dati sui visitatori; senza il numero di visitatori non è possibile calcolare la conversione.",
+  "feesPending": "{count, plural, one {Per # ordine manca ancora la commissione Stripe} other {Per # ordini manca ancora la commissione Stripe}}; il margine è quindi provvisorio.",
+  "chartTitle": "Fatturato e margine di contribuzione",
+  "contributionDefinition": "Margine di contribuzione = fatturato netto − rimborsi (netti) − costo della merce − spese di spedizione del fornitore − commissioni Stripe.",
+  "chart": {
+    "day": "per giorno",
+    "week": "per settimana",
+    "month": "per mese",
+    "year": "per anno"
+  },
+  "bucket": {
+    "day": "Giorno",
+    "week": "Settimana",
+    "month": "Mese",
+    "year": "Anno"
+  },
+  "table": "Valori in tabella",
+  "empty": "Nel periodo non ci sono ancora ordini pagati.",
+  "products": {
+    "title": "Rendimento dei prodotti",
+    "description": "Utile lordo per prodotto = ricavo netto − costo della merce (senza commissioni e spedizione, che maturano per ordine).",
+    "name": "Prodotto",
+    "units": "Pezzi",
+    "orders": "Ordini",
+    "revenue": "Ricavo netto",
+    "cogs": "Costo della merce",
+    "grossProfit": "Utile lordo",
+    "margin": "Margine",
+    "empty": "Nel periodo non sono stati venduti prodotti."
+  }
+}

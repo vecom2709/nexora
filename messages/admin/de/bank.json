@@ -1,0 +1,102 @@
+{
+  "title": "Bank",
+  "description": "Kontoauszüge importieren und Stripe-Auszahlungen den Bankgutschriften zuordnen (gleicher Betrag, höchstens {days} Werktage Abstand, Referenz).",
+  "overview": "Überblick Bank",
+  "balance": "Kontostand laut Auszug",
+  "balanceAsOf": "Schlusssaldo zum {date} · {accounts, plural, one {# Konto} other {# Konten}}",
+  "balanceUnknown": "Noch kein Auszug mit Schlusssaldo importiert.",
+  "unmatchedCredits": "Offene Gutschriften",
+  "unmatchedPayouts": "Auszahlungen ohne Bankgutschrift",
+  "noWritePermission": "Für den Import fehlt Ihnen die Berechtigung „Finanzen bearbeiten“.",
+  "import": {
+    "title": "Kontoauszug importieren",
+    "description": "CSV-Export Ihrer Bank (italienische und deutsche Formate werden erkannt) oder CAMT.053-XML. Bereits importierte Buchungen werden übersprungen.",
+    "file": "Datei",
+    "fileHint": "CSV oder XML, höchstens 5 MB.",
+    "format": "Format",
+    "formatCsv": "CSV (Spalten automatisch erkennen)",
+    "formatCamt": "CAMT.053 (ISO 20022 XML)",
+    "mappingTitle": "Spalten selbst zuordnen (nur nötig, wenn die automatische Erkennung scheitert)",
+    "mappingHint": "Tragen Sie die Spaltenüberschrift Ihrer Datei ein. Leere Felder werden automatisch erkannt.",
+    "fields": {
+      "bookingDate": "Buchungsdatum",
+      "valueDate": "Valutadatum",
+      "amount": "Betrag (mit Vorzeichen)",
+      "credit": "Haben / Gutschrift",
+      "debit": "Soll / Belastung",
+      "creditDebitIndicator": "Soll/Haben-Kennzeichen",
+      "description": "Verwendungszweck",
+      "counterparty": "Auftraggeber / Empfänger",
+      "reference": "Referenz",
+      "balance": "Saldo"
+    },
+    "delimiter": "Trennzeichen",
+    "dateFormat": "Datumsformat",
+    "dateDmy": "TT.MM.JJJJ / GG/MM/AAAA",
+    "dateYmd": "JJJJ-MM-TT",
+    "dateMdy": "MM/TT/JJJJ",
+    "decimal": "Dezimaltrennzeichen",
+    "decimalComma": "Komma (1.234,56)",
+    "decimalDot": "Punkt (1,234.56)",
+    "auto": "automatisch",
+    "submit": "Importieren",
+    "done": "Import abgeschlossen",
+    "summary": "{rows} Buchungen gelesen, {inserted} neu, {duplicates} bereits vorhanden, {matched} Auszahlungen abgeglichen.",
+    "rowErrors": "{count, plural, one {# Zeile} other {# Zeilen}} konnten nicht gelesen werden:",
+    "rowError": "Zeile {line}: {message}",
+    "accountIban": "IBAN des Kontos (optional)",
+    "accountIbanHint": "Nur nötig, wenn der Auszug keine IBAN enthält und mehrere Konten bekannt sind.",
+    "account": "Zugeordnetes Konto: {iban}",
+    "warningsTitle": "Hinweise:",
+    "warnings": {
+      "unassigned_imports_exist": "Es gibt ältere Importe ohne IBAN, die keinem Konto zugeordnet sind; ihr Saldo wird nicht mitgezählt.",
+      "period_overlaps_other_account": "Der Zeitraum überschneidet sich mit einem Auszug eines anderen Kontos. Bitte prüfen, ob das richtige Konto gewählt wurde."
+    },
+    "warningUnknown": "Hinweis: {code}"
+  },
+  "imports": {
+    "title": "Letzte Importe",
+    "empty": "Noch kein Kontoauszug importiert.",
+    "rows": "{rows} Buchungen, {duplicates} Dubletten"
+  },
+  "reconcile": {
+    "run": "Abgleich erneut ausführen",
+    "done": "Abgleich ausgeführt."
+  },
+  "transactions": {
+    "title": "Kontobewegungen",
+    "filter": "Kontobewegungen filtern",
+    "status": {
+      "all": "Alle",
+      "unmatched": "Offen",
+      "matched": "Zugeordnet"
+    },
+    "date": "Datum",
+    "value": "Valuta {date}",
+    "text": "Gegenpartei / Verwendungszweck",
+    "amount": "Betrag",
+    "match": "Zuordnung",
+    "empty": "Noch keine Kontobewegungen.",
+    "emptyFiltered": "Keine Kontobewegungen für diesen Filter."
+  },
+  "match": {
+    "kind": "Art",
+    "payout": "Stripe-Auszahlung",
+    "submit": "Zuordnen",
+    "done": "Zugeordnet.",
+    "remove": "Zuordnung aufheben",
+    "removed": "Zuordnung aufgehoben.",
+    "manual": "manuell zugeordnet",
+    "automatic": "automatisch zugeordnet",
+    "open": "offen",
+    "kinds": {
+      "payout": "Stripe-Auszahlung",
+      "expense": "Ausgabe",
+      "tax_payment": "Steuerzahlung",
+      "supplier": "Lieferant",
+      "other": "Sonstiges"
+    },
+    "confirmAmountMismatch": "Abweichenden Betrag bestätigen",
+    "confirmAmountMismatchHint": "Nur ankreuzen, wenn Gutschrift und Auszahlung bewusst nicht übereinstimmen; die Differenz wird festgehalten."
+  }
+}

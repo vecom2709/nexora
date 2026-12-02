@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "stars": "{average} de 5 estrellas",
+    "count": "{count, plural, one {# valoración} other {# valoraciones}}",
+    "outOf": "de 5"
+  },
+  "section": {
+    "title": "Valoraciones de clientes",
+    "more": "Se muestran las {shown} valoraciones más recientes de {total}.",
+    "empty": "Este producto aún no tiene valoraciones.",
+    "policy": "Solo publicamos valoraciones de clientes que han recibido el producto que nos pidieron. Cada valoración se revisa antes de publicarse; no se ofrecen compensaciones."
+  },
+  "item": {
+    "rating": "{rating} de 5 estrellas",
+    "anonymous": "Cliente verificado",
+    "verified": "Compra verificada"
+  },
+  "form": {
+    "pageTitle": "Valorar el producto",
+    "eyebrow": "Pedido {order}",
+    "heading": "¿Qué te parece «{name}»?",
+    "intro": "Tu opinión ayuda a otros clientes. Valora el producto en sí, no el envío ni el servicio.",
+    "rating": "Puntuación",
+    "required": "obligatorio",
+    "stars": "{count, plural, one {# estrella} other {# estrellas}}",
+    "title": "Título (opcional)",
+    "body": "Tu experiencia (opcional)",
+    "bodyHint": "Sin datos personales, enlaces ni publicidad.",
+    "author": "Nombre visible (opcional)",
+    "authorHint": "Por ejemplo nombre e inicial. Si lo dejas vacío, aparece «Cliente verificado».",
+    "moderationNote": "Tu valoración aparecerá después de que nuestro equipo la revise.",
+    "submit": "Enviar valoración",
+    "sending": "Enviando…",
+    "errors": {
+      "ratingRequired": "Elige de 1 a 5 estrellas.",
+      "tooLong": "El texto es demasiado largo.",
+      "invalid": "Revisa este campo."
+    },
+    "success": {
+      "title": "¡Gracias por tu valoración!",
+      "text": "La publicaremos tras revisarla.",
+      "back": "Volver al producto"
+    },
+    "unavailable": {
+      "title": "Valoración no disponible",
+      "text": "Solo puedes valorar productos de tus pedidos ya entregados, una vez por artículo.",
+      "cta": "Ir a mi cuenta"
+    }
+  }
+}

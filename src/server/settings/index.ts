@@ -4,6 +4,9 @@ import { getDb } from "@/db";
 import { settings as settingsTable } from "@/db/schema";
 import { EU_COUNTRIES, SUPPORTED_LOCALES } from "@/lib/countries";
 
+/** manual = alles von Hand, semi = Vorschlaege mit Freigabe, autopilot = automatisch innerhalb der Limits. */
+const CONTROL_MODES = ["manual", "semi", "autopilot"] as const;
+
 const addressSchema = z.object({
   line1: z.string().default(""),
   postalCode: z.string().default(""),
@@ -15,7 +18,8 @@ const addressSchema = z.object({
 export const shopSettingsSchema = z.object({
   shop: z
     .object({
-      name: z.string().default("Shop"),
+      name: z.string().default("NEXORA"),
+      tagline: z.string().default("Smart Shopping"),
       defaultLocale: z.enum(SUPPORTED_LOCALES).default("it"),
       locales: z.array(z.enum(SUPPORTED_LOCALES)).min(1).default([...SUPPORTED_LOCALES]),
       supportEmail: z.string().default(""),
@@ -71,7 +75,101 @@ export const shopSettingsSchema = z.object({
       extraImprint: z.string().default(""),
     })
     .prefault({}),
+
+  /* ---------------------------------------------------------------- */
+  /* NEXORA 1.0                                                        */
+  /* ---------------------------------------------------------------- */
+
+  /**
+   * Control Center (Modul control). Sicherer Grundzustand: Modus manual, alle Limits 0.
+   * Limit 0 bedeutet "gesperrt, bis der Eigentuemer einen Wert setzt" - ohne ausdrueckliche Freigabe
+   * loest der Autopilot also KEINE Lieferantenbestellung und keine Werbeausgabe aus.
+   */
+  control: z
+    .object({
+      mode: z.enum(CONTROL_MODES).default("manual"),
+      /** Not-Aus: true = Bereich gestoppt. */
+      killSwitches: z
+        .object({
+          purchaseOrders: z.boolean().default(false),
+          sales: z.boolean().default(false),
+          adSpend: z.boolean().default(false),
+        })
+        .prefault({}),
+      /** Ausgabenlimits in Cent; 0 = automatisch nichts erlaubt (manuelle Freigabe noetig). */
+      limits: z
+        .object({
+          dailySpendCents: z.number().int().min(0).default(0),
+          monthlySpendCents: z.number().int().min(0).default(0),
+          maxPurchaseOrderCents: z.number().int().min(0).default(0),
+          /** Mindestreserve auf dem Konto; unterhalb davon keine automatischen Ausgaben. */
+          minLiquidityReserveCents: z.number().int().min(0).default(0),
+        })
+        .prefault({}),
+      requireApproval: z
+        .object({
+          /** Neue Produkte nur nach Freigabe veroeffentlichen. */
+          newProducts: z.boolean().default(true),
+          /** Lieferantenbestellungen ab diesem Betrag (Cent) brauchen eine Freigabe; 0 = jede Bestellung. */
+          purchaseOrdersAboveCents: z.number().int().min(0).default(0),
+        })
+        .prefault({}),
+    })
+    .prefault({}),
+
+  /** Profit Engine: Standardwerte, wenn keine Preisregel greift. null = nicht gesetzt (Rentabilitaet unbekannt). */
+  pricing: z
+    .object({
+      defaultMinProfitCents: z.number().int().min(0).nullable().default(null),
+      defaultMinMarginBp: z.number().int().min(0).max(10_000).nullable().default(null),
+      /** Verkauf mit negativem Deckungsbeitrag sperren. */
+      blockNegativeMargin: z.boolean().default(true),
+    })
+    .prefault({}),
+
+  /**
+   * Ruecklagen (Cashflow) in Basispunkten vom Umsatz bzw. fester Monatsbetrag. 0 = vom Betreiber noch nicht
+   * festgelegt; der Cashflow weist das als "nicht festgelegt" aus statt eine Zahl zu erfinden.
+   */
+  reserves: z
+    .object({
+      taxReserveBp: z.number().int().min(0).max(10_000).default(0),
+      socialReserveBp: z.number().int().min(0).max(10_000).default(0),
+      refundReserveBp: z.number().int().min(0).max(10_000).default(0),
+      chargebackReserveBp: z.number().int().min(0).max(10_000).default(0),
+      fixedCostsMonthlyCents: z.number().int().min(0).default(0),
+    })
+    .prefault({}),
+
+  /** Benachrichtigungen. Der Telegram-Bot-Token steht NICHT hier, sondern in TELEGRAM_BOT_TOKEN (Umgebung). */
+  notifications: z
+    .object({
+      telegramEnabled: z.boolean().default(false),
+      telegramChatId: z.string().max(64).default(""),
+      /** Empfaenger fuer Verwaltungsbenachrichtigungen; leer = shop.supportEmail bzw. company.email. */
+      emailAdmin: z.string().max(254).default(""),
+    })
+    .prefault({}),
+
+  marketing: z
+    .object({
+      /** Warenkorbabbruch-Mails: nur an Adressen mit gueltiger Werbeeinwilligung. */
+      abandonedCartEnabled: z.boolean().default(false),
+      abandonedCartDelayMinutes: z.number().int().min(30).max(10_080).default(180),
+    })
+    .prefault({}),
+
+  compliance: z
+    .object({
+      /** Produkte ohne vollstaendige GPSR-Angaben nicht verkaufen. */
+      blockWithoutGpsr: z.boolean().default(true),
+    })
+    .prefault({}),
 });
+
+/** Betriebsmodi des Control Centers. */
+export { CONTROL_MODES };
+export type ControlMode = (typeof CONTROL_MODES)[number];
 
 export type ShopSettings = z.infer<typeof shopSettingsSchema>;
 

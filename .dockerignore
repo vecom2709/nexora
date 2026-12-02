@@ -1,0 +1,27 @@
+# Nichts davon gehoert in den Build-Kontext oder ins Image.
+.git
+.github
+node_modules
+.next
+.data
+storage
+backups
+coverage
+*.tsbuildinfo
+next-env.d.ts
+
+# Geheimnisse und lokale Konfiguration
+.env
+.env.*
+!.env.example
+docker-compose.override.yml
+
+# Nur fuer Betrieb und Dokumentation, nicht fuer den Bau
+docs
+deploy/systemd
+deploy/windows
+deploy/nginx.conf.example
+deploy/Caddyfile
+Dockerfile
+docker-compose*.yml
+README.md

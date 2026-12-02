@@ -1,0 +1,45 @@
+{
+  "title": "Panier",
+  "itemCount": "{count, plural, one {# article} other {# articles}}",
+  "itemsHeading": "Articles dans le panier",
+  "continueShopping": "Continuer mes achats",
+  "checkout": "Passer à la caisse",
+  "checkoutBlocked": "Veuillez retirer ou modifier les articles indisponibles pour passer à la caisse.",
+  "empty": {
+    "title": "Votre panier est vide",
+    "text": "Vous n'avez encore ajouté aucun article. Parcourez notre assortiment.",
+    "action": "Découvrir les produits"
+  },
+  "unavailable": {
+    "title": "Certains articles ne sont plus disponibles",
+    "text": "{count, plural, one {Un article de votre panier n'est plus disponible dans la quantité souhaitée.} other {# articles de votre panier ne sont plus disponibles dans la quantité souhaitée.}} Veuillez ajuster la quantité ou retirer les articles concernés pour continuer."
+  },
+  "line": {
+    "unitPrice": "Prix unitaire : {price}",
+    "total": "Total de la ligne",
+    "unavailable": "Indisponible",
+    "unavailableHint": "Cet article ne peut plus être commandé. Veuillez le retirer pour continuer.",
+    "insufficientStock": "Quantité indisponible",
+    "insufficientStockHint": "{count, plural, one {Il ne reste que # pièce.} other {Il ne reste que # pièces.}}",
+    "quantityOf": "Quantité de {name}",
+    "reduceTo": "{count, plural, one {Réduire à # pièce} other {Réduire à # pièces}}",
+    "removeItem": "Retirer {name} du panier"
+  },
+  "discount": {
+    "label": "Code de réduction",
+    "placeholder": "Saisir le code",
+    "apply": "Appliquer",
+    "applied": "Code de réduction appliqué",
+    "remove": "Retirer le code de réduction {code}",
+    "empty": "Veuillez saisir un code de réduction."
+  },
+  "summary": {
+    "title": "Récapitulatif",
+    "subtotal": "Sous-total",
+    "discount": "Réduction ({code})",
+    "shipping": "Livraison",
+    "shippingAtCheckout": "Calculée à la caisse",
+    "total": "Total provisoire",
+    "note": "Les frais de livraison et le montant final, taxes éventuelles comprises, sont calculés à la caisse en fonction du pays de livraison."
+  }
+}

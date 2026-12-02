@@ -1,0 +1,111 @@
+{
+  "card": {
+    "unavailable": "Unavailable",
+    "sale": "Sale",
+    "noImage": "No image available"
+  },
+  "listing": {
+    "products": "Products",
+    "count": "{count, plural, one {# product} other {# products}}",
+    "sort": {
+      "label": "Sort by",
+      "newest": "Newest",
+      "price_asc": "Price: low to high",
+      "price_desc": "Price: high to low",
+      "name": "Name",
+      "relevance": "Relevance"
+    }
+  },
+  "category": {
+    "subcategories": "Subcategories",
+    "metaTitlePage": "{name} – Page {page}",
+    "metaDescription": "All products in the {name} category at a glance.",
+    "empty": {
+      "title": "No products in this category yet",
+      "text": "Nothing is available here at the moment. Feel free to browse the rest of our range.",
+      "home": "Back to home"
+    }
+  },
+  "search": {
+    "title": "Search",
+    "metaTitle": "Search for “{query}”",
+    "heading": "Results for “{query}”",
+    "prompt": {
+      "title": "What are you looking for?",
+      "text": "Enter a product name, a brand or an item number."
+    },
+    "empty": {
+      "title": "No results for “{query}”",
+      "text": "Check the spelling or try a more general term.",
+      "home": "Back to home"
+    },
+    "beyond": {
+      "title": "There are no more results on this page",
+      "first": "Go to the first page of results"
+    }
+  },
+  "gallery": {
+    "label": "Product images",
+    "zoom": "Enlarge image",
+    "thumbnail": "Show image {index} of {total}",
+    "previous": "Previous image",
+    "next": "Next image",
+    "position": "Image {index} of {total}",
+    "dialogTitle": "{name} – enlarged view"
+  },
+  "detail": {
+    "brand": "Brand",
+    "sku": "Item number",
+    "description": "Description",
+    "variant": "Variant",
+    "optionUnavailable": "unavailable",
+    "quantity": "Quantity",
+    "addToCart": "Add to cart",
+    "adding": "Adding …",
+    "soldOut": "Currently unavailable",
+    "added": {
+      "title": "Added to cart",
+      "text": "{quantity} × {name}",
+      "viewCart": "View cart"
+    },
+    "deliverySingle": "Estimated delivery time: {days, plural, one {# day} other {# days}}",
+    "deliveryRange": "Estimated delivery time, depending on the destination country: {min}–{max} days"
+  },
+  "tax": {
+    "inclVat": "incl. VAT, plus <link>shipping</link>",
+    "exclVat": "excl. VAT and <link>shipping</link>",
+    "finalPrice": "Final price, plus <link>shipping</link>",
+    "atCheckout": "plus <link>shipping</link>; any applicable taxes are shown at checkout"
+  },
+  "safety": {
+    "title": "Product safety",
+    "manufacturer": "Manufacturer",
+    "euResponsible": "Responsible person in the EU",
+    "ce": "CE marking",
+    "ceYes": "The product bears the CE marking.",
+    "document": "Documents",
+    "documentLink": "Safety sheet / declaration of conformity",
+    "newWindow": "opens in a new window",
+    "warnings": "Safety warnings",
+    "care": "Care instructions"
+  },
+  "shipping": {
+    "title": "Shipping and delivery",
+    "none": "Shipping costs are calculated at checkout for your delivery country.",
+    "caption": "Shipping methods with costs and delivery times",
+    "method": "Method",
+    "countries": "Countries",
+    "cost": "Cost",
+    "delivery": "Delivery",
+    "allCountries": "All delivery countries",
+    "free": "Free",
+    "freeAbove": "free from {amount}",
+    "days": "{days, plural, one {# day} other {# days}}",
+    "daysRange": "{min}–{max} days",
+    "leadTimeNote": "Times include {days, plural, one {# day} other {# days}} of processing by the supplier.",
+    "noLeadTimeNote": "Estimated transit times from dispatch."
+  },
+  "related": {
+    "title": "Related products"
+  }
+}

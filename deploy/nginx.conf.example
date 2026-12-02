@@ -1,0 +1,63 @@
+# Beispiel fuer nginx als Reverse Proxy vor dem Shop (Alternative zu Caddy).
+# Nach /etc/nginx/sites-available/shop kopieren, "shop.example.com" ersetzen, Zertifikat einrichten
+# (z. B. mit certbot --nginx), dann: nginx -t && systemctl reload nginx
+#
+# HINWEIS: Vorlage, auf dem Entwicklungsrechner nicht ausgefuehrt. "nginx -t" prueft die Syntax.
+#
+# Voraussetzung in der .env des Shops: TRUST_PROXY=true und APP_URL=https://shop.example.com
+
+# Grosszuegige Obergrenze je Besucheradresse gegen Ueberlastung (zusaetzlich zum Rate-Limit der
+# Anwendung fuer Anmeldung und Formulare). Eine Seite laedt viele Dateien gleichzeitig, daher der hohe "burst".
+limit_req_zone $binary_remote_addr zone=shop_general:10m rate=50r/s;
+
+upstream shop_app {
+    server 127.0.0.1:3000;
+    keepalive 16;
+}
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name shop.example.com;
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl;
+    http2 on;
+    server_name shop.example.com;
+
+    ssl_certificate     /etc/letsencrypt/live/shop.example.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/shop.example.com/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+
+    client_max_body_size 10m;
+    server_tokens off;
+
+    # Der Cron-Endpunkt wird nicht gebraucht, wenn der Worker als Dienst laeuft.
+    location = /api/cron {
+        return 404;
+    }
+
+    location / {
+        limit_req zone=shop_general burst=200 nodelay;
+
+        proxy_pass http://shop_app;
+        proxy_http_version 1.1;
+        proxy_set_header Connection "";
+
+        proxy_set_header Host              $host;
+        proxy_set_header X-Forwarded-Host  $host;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        # WICHTIG: $remote_addr, NICHT $proxy_add_x_forwarded_for. Die Anwendung wertet den ersten
+        # Eintrag von X-Forwarded-For aus; mit $proxy_add_x_forwarded_for koennte ein Besucher
+        # diesen Eintrag selbst vorgeben und so das Rate-Limit umgehen.
+        proxy_set_header X-Forwarded-For   $remote_addr;
+        proxy_set_header X-Real-IP         $remote_addr;
+
+        # Streaming (React Server Components) nicht zwischenpuffern.
+        proxy_buffering off;
+        proxy_read_timeout 75s;
+    }
+}

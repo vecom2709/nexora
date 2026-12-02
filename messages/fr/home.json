@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "description": "Découvrez notre assortiment : des prix clairs, un paiement sécurisé et une livraison directement chez vous."
+  },
+  "hero": {
+    "eyebrow": "Boutique en ligne",
+    "text": "Découvrez notre assortiment, avec des prix clairs, un paiement sécurisé et une livraison directement chez vous.",
+    "cta": "Voir les produits",
+    "categories": "Parcourir les catégories"
+  },
+  "featured": {
+    "eyebrow": "À la une",
+    "title": "Nos recommandations",
+    "description": "Les produits de notre assortiment que nous mettons en avant."
+  },
+  "categories": {
+    "title": "Catégories",
+    "description": "Trouvez plus vite ce que vous cherchez."
+  },
+  "latest": {
+    "title": "Nouveautés",
+    "description": "Les derniers produits ajoutés à notre assortiment."
+  },
+  "trust": {
+    "heading": "Bon à savoir",
+    "payment": {
+      "title": "Paiement sécurisé",
+      "text": "Le paiement est traité par Stripe. Vos données de carte ne sont pas enregistrées dans notre boutique."
+    },
+    "withdrawal": {
+      "title": "Droit de rétractation de {days} jours",
+      "text": "En tant que consommateur, vous pouvez vous rétracter dans un délai de {days} jours. <link>Lire les conditions de rétractation</link>"
+    },
+    "shipping": {
+      "titleEu": "Livraison dans toute l’UE",
+      "textEu": "Nous livrons dans tous les États membres de l’Union européenne. <link>Livraison et paiement</link>",
+      "title": "Livraison",
+      "text": "Nous livrons dans les pays suivants : {countries}. <link>Livraison et paiement</link>"
+    }
+  },
+  "empty": {
+    "title": "Notre assortiment est en cours de préparation",
+    "text": "Aucun produit n’est disponible pour le moment. Revenez nous voir bientôt."
+  },
+  "bestsellers": {
+    "title": "Meilleures ventes",
+    "description": "D'après les commandes payées des {days} derniers jours.",
+    "all": "Toutes les meilleures ventes"
+  },
+  "offers": {
+    "title": "Promotions",
+    "description": "Produits à prix réduit.",
+    "all": "{count, plural, one {Voir la promotion} other {Voir les # promotions}}"
+  }
+}

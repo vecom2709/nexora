@@ -1,0 +1,26 @@
+{
+  "main": "Main navigation",
+  "categories": "Categories",
+  "home": "Home",
+  "homeLabel": "{shop} – go to homepage",
+  "search": {
+    "label": "Search products",
+    "placeholder": "Search…",
+    "submit": "Start search",
+    "open": "Open search"
+  },
+  "account": "Account",
+  "cart": "Cart",
+  "cartCount": "{count, plural, =0 {Cart, empty} one {Cart, # item} other {Cart, # items}}",
+  "wishlist": "Wishlist",
+  "wishlistCount": "{count, plural, =0 {Wishlist, empty} one {Wishlist, # product} other {Wishlist, # products}}",
+  "compare": "Compare products",
+  "bestsellers": "Bestsellers",
+  "offers": "Deals",
+  "menu": {
+    "open": "Open menu",
+    "close": "Close menu",
+    "title": "Menu"
+  },
+  "settings": "Settings"
+}

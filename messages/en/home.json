@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "description": "Explore our range: clear prices, secure payment and delivery straight to your door."
+  },
+  "hero": {
+    "eyebrow": "Online shop",
+    "text": "Explore our range – with clear prices, secure payment and delivery straight to your door.",
+    "cta": "View products",
+    "categories": "Browse categories"
+  },
+  "featured": {
+    "eyebrow": "In focus",
+    "title": "Our picks",
+    "description": "Products from our range that we would like to highlight."
+  },
+  "categories": {
+    "title": "Categories",
+    "description": "Find what you are looking for more quickly."
+  },
+  "latest": {
+    "title": "New in",
+    "description": "The latest additions to our range."
+  },
+  "trust": {
+    "heading": "Good to know",
+    "payment": {
+      "title": "Secure payment",
+      "text": "Payments are processed by Stripe. Your card details are not stored in our shop."
+    },
+    "withdrawal": {
+      "title": "{days}-day right of withdrawal",
+      "text": "As a consumer, you can withdraw from your purchase within {days} days. <link>Read the withdrawal policy</link>"
+    },
+    "shipping": {
+      "titleEu": "Delivery across the EU",
+      "textEu": "We deliver to all member states of the European Union. <link>Shipping and payment</link>",
+      "title": "Shipping",
+      "text": "We deliver to {countries}. <link>Shipping and payment</link>"
+    }
+  },
+  "empty": {
+    "title": "We are setting up our range",
+    "text": "There are no products available yet. Please check back soon."
+  },
+  "bestsellers": {
+    "title": "Bestsellers",
+    "description": "From paid orders in the last {days} days.",
+    "all": "All bestsellers"
+  },
+  "offers": {
+    "title": "Deals",
+    "description": "Products at a reduced price.",
+    "all": "{count, plural, one {View the deal} other {View all # deals}}"
+  }
+}

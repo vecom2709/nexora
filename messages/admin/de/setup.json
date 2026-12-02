@@ -1,0 +1,187 @@
+{
+  "title": "Installation Center",
+  "description": "Geführte Ersteinrichtung: Was erledigt ist, was fehlt und wo es eingerichtet wird. Alle Angaben stammen aus dieser Installation.",
+  "progress": "{done} von {total} Schritten erledigt",
+  "progressLabel": "Fortschritt der Einrichtung: {percent} Prozent",
+  "readyTitle": "Alle Pflichtschritte erledigt",
+  "readyText": "Der Shop erfüllt die technischen Voraussetzungen für den Verkauf. Offene Empfehlungen verbessern Sicherheit und Betrieb.",
+  "missingTitle": "{count, plural, one {Es fehlt noch # Voraussetzung:} other {Es fehlen noch # Voraussetzungen:}}",
+  "noPurchases": "Das Installation Center schließt keine Verträge ab, kauft nichts und schaltet keine LIVE-Zahlungen frei. Zugangsdaten tragen Sie selbst in die .env ein.",
+  "groups": {
+    "company": "Unternehmen und Adresse",
+    "connections": "Verbindungen",
+    "commerce": "Verkauf und Steuern",
+    "automation": "Automatisierung und Benachrichtigungen",
+    "security": "Sicherheit und Betrieb"
+  },
+  "state": {
+    "done": "Erledigt",
+    "required": "Pflicht",
+    "recommended": "Empfohlen"
+  },
+  "open": "Öffnen",
+  "edit": "Bearbeiten",
+  "setUpNow": "Jetzt einrichten",
+  "save": "Speichern",
+  "saved": "Gespeichert.",
+  "checkDomain": "Domain prüfen",
+  "domainOk": "Erreichbar: [url] antwortet (HTTP [status]).",
+  "testStripe": "Stripe-Verbindung testen",
+  "stripeOk": "Verbunden (Modus [mode]), Konto [account]. Zahlungen: [charges], Auszahlungen: [payouts], Webhook-Geheimnis: [webhook].",
+  "testEmail": "Testnachricht senden",
+  "emailOk": "Testnachricht an [to] übergeben. Ohne SMTP wird sie nur protokolliert, nicht zugestellt.",
+  "limitsNow": "Aktuell: Tag {daily} EUR, Monat {monthly} EUR, je Lieferantenbestellung {po} EUR.",
+  "regime": {
+    "forfettario": "Forfettario",
+    "ordinario": "Ordinario"
+  },
+  "fields": {
+    "legalName": "Firma (Ragione sociale / Name)",
+    "vatNumber": "Partita IVA",
+    "vatNumberHint": "11 Ziffern, ohne IT.",
+    "codiceFiscale": "Codice Fiscale",
+    "codiceFiscaleHint": "16 Zeichen (Einzelunternehmen) oder 11 Ziffern.",
+    "line1": "Straße und Hausnummer",
+    "postalCode": "CAP",
+    "city": "Ort",
+    "province": "Provinz",
+    "provinceHint": "Zwei Buchstaben, z. B. RM.",
+    "country": "Sitz in Italien",
+    "email": "E-Mail-Adresse des Unternehmens",
+    "pec": "PEC",
+    "phone": "Telefon",
+    "reaNumber": "REA-Nummer",
+    "countryNote": "Sitz des Unternehmens: Italien.",
+    "supportEmail": "Kontaktadresse für Kunden",
+    "iban": "IBAN",
+    "ibanHint": "Nur zur Anzeige auf Rechnungen. Es wird keine Bankverbindung hergestellt."
+  },
+  "steps": {
+    "company": {
+      "title": "Unternehmensdaten",
+      "done": "Vollständig: Firma, Partita IVA, Codice Fiscale, Adresse und E-Mail sind hinterlegt.",
+      "open": "Es fehlt: {fields}."
+    },
+    "support_email": {
+      "title": "Kontaktadresse",
+      "done": "Kunden und Systemmeldungen haben eine Adresse.",
+      "open": "Ohne Support- oder Firmen-E-Mail können Systemmeldungen nicht zugestellt werden."
+    },
+    "domain": {
+      "title": "Domain und APP_URL",
+      "done": "APP_URL: {url}. Mit „Domain prüfen“ testen, ob der Shop dort antwortet.",
+      "open": "APP_URL prüfen: {url}",
+      "variants": {
+        "invalid": "APP_URL ist keine gültige Adresse ({url}).",
+        "not_https": "Im Produktivbetrieb muss APP_URL mit https:// beginnen ({url}). HTTPS stellt der Reverse Proxy (Caddy) bereit.",
+        "localhost": "APP_URL zeigt auf localhost oder eine IP-Adresse ({url}). Für den Produktivbetrieb die echte Domain eintragen."
+      }
+    },
+    "bank": {
+      "title": "Bankkonto (IBAN)",
+      "done": "IBAN hinterlegt; sie erscheint auf Rechnungen.",
+      "open": "Optional: IBAN für die Anzeige auf Rechnungen.",
+      "variants": {
+        "invalid": "Die hinterlegte IBAN ist ungültig. Bitte korrigieren."
+      }
+    },
+    "stripe": {
+      "title": "Stripe-Zahlung",
+      "done": "Stripe ist verbunden.",
+      "open": "Stripe ist nicht verbunden.",
+      "variants": {
+        "test": "Testmodus: Es werden keine echten Zahlungen angenommen.",
+        "live": "LIVE-Modus aktiv (vom Eigentümer freigegeben).",
+        "live_blocked": "Ein LIVE-Schlüssel ist hinterlegt, aber nicht freigegeben (STRIPE_LIVE_MODE_CONFIRMED). Die Kasse bleibt gesperrt.",
+        "missing": "STRIPE_SECRET_KEY fehlt in der .env (für den Anfang einen Testschlüssel sk_test_… verwenden)."
+      }
+    },
+    "stripe_webhook": {
+      "title": "Stripe-Webhook",
+      "done": "Webhook-Geheimnis gesetzt.",
+      "open": "STRIPE_WEBHOOK_SECRET fehlt: Zahlungen werden ohne Webhook (/api/stripe/webhook) nicht verbucht."
+    },
+    "email": {
+      "title": "E-Mail-Versand",
+      "done": "SMTP-Server und Absender sind eingerichtet. Mit der Testnachricht prüfen, ob die Zustellung klappt.",
+      "open": "E-Mail ist nicht eingerichtet.",
+      "variants": {
+        "no_host": "SMTP_HOST fehlt: E-Mails werden nur protokolliert, nicht versendet.",
+        "no_sender": "Absender fehlt: SMTP_FROM oder die Firmen-E-Mail-Adresse setzen."
+      }
+    },
+    "suppliers": {
+      "title": "Lieferanten",
+      "done": "{count, plural, one {# aktiver Lieferant} other {# aktive Lieferanten}}.",
+      "open": "Noch kein aktiver Lieferant. Lieferanten werden nur mit eigenem Händlerkonto angebunden."
+    },
+    "tax": {
+      "title": "Steuereinstellungen",
+      "done": "Geprüft und gespeichert: Regime {regime}.",
+      "open": "Noch nicht bestätigt. Voreingestellt ist {regime} - mit dem Commercialista prüfen und im Reiter Steuern speichern."
+    },
+    "shipping": {
+      "title": "Versandländer und Tarife",
+      "done": "{countries} Lieferländer, {rates} aktive Tarife.",
+      "open": "{countries} Lieferländer, {rates} aktive Tarife. Ohne aktiven Tarif kann keine Bestellung abgeschlossen werden."
+    },
+    "vat_rates": {
+      "title": "Umsatzsteuersätze",
+      "done": "{count} Sätze in der Datenbank.",
+      "open": "Tabelle leer; es gilt die eingebaute Satztabelle. „npm run setup“ trägt die Sätze ein."
+    },
+    "products": {
+      "title": "Aktive Produkte",
+      "done": "{count, plural, one {# verkäufliches Produkt} other {# verkäufliche Produkte}}.",
+      "open": "Noch kein aktives Produkt mit aktiver Variante."
+    },
+    "profit": {
+      "title": "Gewinnvorgaben",
+      "done": "Mindestgewinn bzw. Mindestmarge sind festgelegt.",
+      "open": "Nicht festgelegt: Ohne Vorgabe gilt die Rentabilität neuer Produkte als unbekannt."
+    },
+    "automation": {
+      "title": "Automatisierungsregeln",
+      "done": "Modus {mode} geprüft und gespeichert.",
+      "open": "Modus {mode} (Standard). Bitte bewusst prüfen und speichern."
+    },
+    "limits": {
+      "title": "Ausgabenlimits",
+      "done": "Tages-, Monats- und Bestelllimit sind gesetzt.",
+      "open": "Im Modus {mode} sind Limits Pflicht: Tageslimit, Monatslimit und Höchstbetrag je Lieferantenbestellung setzen.",
+      "variants": {
+        "manual": "Im manuellen Modus nicht nötig: Ohne Limit (0) löst der Shop keine Ausgabe selbst aus."
+      }
+    },
+    "notifications": {
+      "title": "Benachrichtigungen",
+      "done": "Verwaltungsmeldungen gehen per E-Mail.",
+      "open": "Keine eigene Adresse für Verwaltungsmeldungen und Telegram nicht verbunden.",
+      "variants": {
+        "telegram": "Telegram ist verbunden."
+      }
+    },
+    "app_secret": {
+      "title": "APP_SECRET",
+      "done": "Gesetzt (mindestens 32 Zeichen).",
+      "open": "APP_SECRET mit mindestens 32 zufälligen Zeichen in der .env setzen (install.ps1 bzw. install.sh erzeugen es automatisch)."
+    },
+    "cron": {
+      "title": "Automatisierung (Cron/Worker)",
+      "done": "CRON_SECRET gesetzt.",
+      "open": "CRON_SECRET fehlt: /api/cron ist deaktiviert; Jobs laufen dann nur über den Worker."
+    },
+    "admin_account": {
+      "title": "Eigentümer-/Administratorkonto",
+      "done": "Vorhanden.",
+      "open": "Mit „npm run admin:create“ anlegen."
+    },
+    "admin_mfa": {
+      "title": "Zwei-Faktor-Anmeldung der Administratoren",
+      "done": "Alle {total} Konten mit Verwaltungsvollmacht nutzen einen zweiten Faktor.",
+      "open": "{missing} von {total} Konten ohne zweiten Faktor."
+    }
+  },
+  "envTitle": "Zugangsdaten in der Umgebung",
+  "envText": "Schlüssel und Passwörter stehen nur in der Datei .env auf dem Server - nie in der Datenbank und nie im Browser. Nach einer Änderung Shop und Worker neu starten."
+}

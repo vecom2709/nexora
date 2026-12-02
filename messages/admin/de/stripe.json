@@ -1,0 +1,84 @@
+{
+  "title": "Stripe",
+  "description": "Guthaben, Auszahlungen, Zahlungsanfechtungen und Gebühren – gespiegelt aus Ihrem Stripe-Konto.",
+  "connection": {
+    "title": "Verbindung",
+    "mode": "Modus",
+    "modeLive": "Live",
+    "modeTest": "Testmodus",
+    "testText": "Es werden keine echten Zahlungen abgewickelt; Guthaben und Auszahlungen stammen aus dem Testkonto.",
+    "notConnected": "Stripe ist nicht verbunden",
+    "notConnectedText": "Ohne Stripe-Schlüssel (STRIPE_SECRET_KEY) werden weder Guthaben noch Auszahlungen abgerufen. Werte erscheinen als „nicht verbunden“.",
+    "liveBlocked": "Ein Live-Schlüssel ist hinterlegt, aber nicht freigegeben (STRIPE_LIVE_MODE_CONFIRMED). Bis zur Freigabe bleibt die Verbindung gesperrt.",
+    "webhook": "Webhook-Geheimnis",
+    "webhookSet": "hinterlegt",
+    "webhookMissing": "fehlt",
+    "account": "Konto",
+    "chargesEnabled": "Zahlungen aktiviert",
+    "payoutsEnabled": "Auszahlungen aktiviert",
+    "accountError": "Das Stripe-Konto konnte nicht abgerufen werden. Bitte den Schlüssel prüfen.",
+    "webhookEvents": "Für sofortige Aktualisierung im Stripe-Dashboard zusätzlich die Ereignisse payout.* und charge.dispute.* für den Webhook aktivieren. Ohne diese Ereignisse gleicht der Hintergrundjob stündlich ab."
+  },
+  "balance": {
+    "title": "Guthaben",
+    "available": "Verfügbar",
+    "pending": "Ausstehend",
+    "takenAt": "Stand: {time}",
+    "none": "Noch kein Abgleich.",
+    "stale": "älter als 24 Std.",
+    "history": "Verfügbares Guthaben (30 Tage)",
+    "day": "Tag",
+    "table": "Werte als Tabelle",
+    "historyEmpty": "Noch keine Momentaufnahmen."
+  },
+  "sync": {
+    "title": "Jetzt abgleichen",
+    "description": "Liest die Daten bei Stripe und aktualisiert die Übersicht. Automatisch alle 30 bzw. 60 Minuten.",
+    "balance": "Guthaben abrufen",
+    "payouts": "Auszahlungen abrufen",
+    "disputes": "Anfechtungen abrufen",
+    "done": "Abgleich abgeschlossen.",
+    "notConnected": "Ohne Stripe-Verbindung ist kein Abgleich möglich."
+  },
+  "payouts": {
+    "title": "Auszahlungen",
+    "inTransit": "Auszahlungen unterwegs",
+    "unmatchedCount": "{count, plural, =0 {alle mit Bankgutschrift abgeglichen} one {# ohne Bankgutschrift} other {# ohne Bankgutschrift}}",
+    "created": "Erstellt",
+    "arrival": "Ankunft",
+    "status": "Status",
+    "amount": "Betrag",
+    "bank": "Bank",
+    "empty": "Noch keine Auszahlungen.",
+    "matched": "abgeglichen",
+    "unmatched": "abgleichen",
+    "statuses": {
+      "pending": "ausstehend",
+      "in_transit": "unterwegs",
+      "paid": "ausgezahlt",
+      "failed": "fehlgeschlagen",
+      "canceled": "storniert"
+    }
+  },
+  "disputes": {
+    "title": "Zahlungsanfechtungen (Chargebacks)",
+    "description": "Offene Anfechtungen halten Geld zurück und fließen als Rücklage in den Cashflow ein.",
+    "open": "Offene Anfechtungen",
+    "created": "Eingang",
+    "order": "Bestellung",
+    "reason": "Grund",
+    "status": "Status",
+    "due": "Nachweise bis",
+    "amount": "Betrag",
+    "empty": "Keine Anfechtungen."
+  },
+  "fees": {
+    "title": "Stripe-Gebühren",
+    "description": "Laut Balance-Transaktionen der Zahlungen. Laufender Monat: {amount}.",
+    "missing": "{count, plural, one {Bei # Zahlung fehlt die Gebühr noch} other {Bei # Zahlungen fehlt die Gebühr noch}} – die Summe ist daher vorläufig.",
+    "month": "Monat",
+    "count": "Zahlungen",
+    "amount": "Gebühren",
+    "empty": "Noch keine Gebühren erfasst."
+  }
+}

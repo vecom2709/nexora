@@ -1,0 +1,49 @@
+# Worker fuer die Job-Warteschlange als systemd-Dienst - Betrieb OHNE Docker auf einem VPS.
+# Einrichtung: docs/INSTALLATION.md, Variante C. Annahmen wie in shop-app.service.
+#
+# Der Worker beendet sich bei SIGTERM sauber: der laufende Durchgang wird abgeschlossen.
+#
+# HINWEIS: Vorlage, auf dem Entwicklungsrechner (Windows) nicht ausgefuehrt. Der Startbefehl
+# (node --conditions=react-server --import tsx scripts/worker.ts) wurde dort ausprobiert.
+
+[Unit]
+Description=Shop Worker (Job-Warteschlange)
+After=network-online.target postgresql.service
+Wants=network-online.target
+# Hoechstens 10 Starts in 5 Minuten, danach bleibt der Dienst gestoppt (journalctl -u ... zeigt den Grund).
+StartLimitIntervalSec=300
+StartLimitBurst=10
+
+[Service]
+Type=simple
+User=shop
+Group=shop
+WorkingDirectory=/opt/shop
+EnvironmentFile=/opt/shop/.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node --conditions=react-server --import tsx scripts/worker.ts
+# Automatischer Neustart auch nach sauberem Beenden (z. B. durch einen Fehler im Startpfad, der mit Code 0 endet);
+# StartLimit* verhindert eine Endlosschleife bei dauerhaft kaputter Konfiguration.
+Restart=always
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=90
+
+# Absicherung
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+# Sicherungen des Jobs backup.run (taeglich ab 03:00 Uhr und "Jetzt sichern"); derselbe Ordner wie shop-backup.service.
+# pg_dump in der Hauptversion des Datenbankservers installieren (Paket postgresql-client-17).
+Environment=BACKUP_DIR=/var/backups/shop
+ReadWritePaths=-/var/backups/shop
+
+[Install]
+WantedBy=multi-user.target

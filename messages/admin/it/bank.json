@@ -1,0 +1,102 @@
+{
+  "title": "Banca",
+  "description": "Importare estratti conto e abbinare i bonifici Stripe agli accrediti bancari (stesso importo, al massimo {days} giorni lavorativi di distanza, riferimento).",
+  "overview": "Panoramica banca",
+  "balance": "Saldo secondo l'estratto",
+  "balanceAsOf": "Saldo finale al {date} · {accounts, plural, one {# conto} other {# conti}}",
+  "balanceUnknown": "Nessun estratto con saldo finale ancora importato.",
+  "unmatchedCredits": "Accrediti da abbinare",
+  "unmatchedPayouts": "Bonifici Stripe senza accredito bancario",
+  "noWritePermission": "Per l'importazione manca l'autorizzazione „Modificare le finanze“.",
+  "import": {
+    "title": "Importare estratto conto",
+    "description": "Esportazione CSV della sua banca (i formati italiani e tedeschi vengono riconosciuti) oppure XML CAMT.053. I movimenti già importati vengono saltati.",
+    "file": "File",
+    "fileHint": "CSV o XML, al massimo 5 MB.",
+    "format": "Formato",
+    "formatCsv": "CSV (riconoscimento automatico delle colonne)",
+    "formatCamt": "CAMT.053 (ISO 20022 XML)",
+    "mappingTitle": "Abbinare le colonne manualmente (solo se il riconoscimento automatico non riesce)",
+    "mappingHint": "Inserisca l'intestazione della colonna del suo file. I campi vuoti vengono riconosciuti automaticamente.",
+    "fields": {
+      "bookingDate": "Data contabile",
+      "valueDate": "Data valuta",
+      "amount": "Importo (con segno)",
+      "credit": "Avere / accredito",
+      "debit": "Dare / addebito",
+      "creditDebitIndicator": "Indicatore dare/avere",
+      "description": "Causale",
+      "counterparty": "Ordinante / beneficiario",
+      "reference": "Riferimento",
+      "balance": "Saldo"
+    },
+    "delimiter": "Separatore",
+    "dateFormat": "Formato data",
+    "dateDmy": "GG/MM/AAAA / TT.MM.JJJJ",
+    "dateYmd": "AAAA-MM-GG",
+    "dateMdy": "MM/GG/AAAA",
+    "decimal": "Separatore decimale",
+    "decimalComma": "Virgola (1.234,56)",
+    "decimalDot": "Punto (1,234.56)",
+    "auto": "automatico",
+    "submit": "Importa",
+    "done": "Importazione completata",
+    "summary": "{rows} movimenti letti, {inserted} nuovi, {duplicates} già presenti, {matched} bonifici abbinati.",
+    "rowErrors": "{count, plural, one {# riga non è stata letta} other {# righe non sono state lette}}:",
+    "rowError": "Riga {line}: {message}",
+    "accountIban": "IBAN del conto (facoltativo)",
+    "accountIbanHint": "Necessario solo se l'estratto non contiene un IBAN e sono noti più conti.",
+    "account": "Conto assegnato: {iban}",
+    "warningsTitle": "Avvisi:",
+    "warnings": {
+      "unassigned_imports_exist": "Esistono importazioni precedenti senza IBAN non assegnate a un conto; il loro saldo non viene conteggiato.",
+      "period_overlaps_other_account": "Il periodo si sovrappone a un estratto di un altro conto. Verifichi di aver scelto il conto corretto."
+    },
+    "warningUnknown": "Avviso: {code}"
+  },
+  "imports": {
+    "title": "Ultime importazioni",
+    "empty": "Nessun estratto conto importato finora.",
+    "rows": "{rows} movimenti, {duplicates} duplicati"
+  },
+  "reconcile": {
+    "run": "Ripeti l'abbinamento",
+    "done": "Abbinamento eseguito."
+  },
+  "transactions": {
+    "title": "Movimenti del conto",
+    "filter": "Filtra movimenti",
+    "status": {
+      "all": "Tutti",
+      "unmatched": "Da abbinare",
+      "matched": "Abbinati"
+    },
+    "date": "Data",
+    "value": "Valuta {date}",
+    "text": "Controparte / causale",
+    "amount": "Importo",
+    "match": "Abbinamento",
+    "empty": "Ancora nessun movimento.",
+    "emptyFiltered": "Nessun movimento per questo filtro."
+  },
+  "match": {
+    "kind": "Tipo",
+    "payout": "Bonifico Stripe",
+    "submit": "Abbina",
+    "done": "Abbinato.",
+    "remove": "Annulla abbinamento",
+    "removed": "Abbinamento annullato.",
+    "manual": "abbinato manualmente",
+    "automatic": "abbinato automaticamente",
+    "open": "da abbinare",
+    "kinds": {
+      "payout": "Bonifico Stripe",
+      "expense": "Spesa",
+      "tax_payment": "Pagamento imposte",
+      "supplier": "Fornitore",
+      "other": "Altro"
+    },
+    "confirmAmountMismatch": "Conferma importo divergente",
+    "confirmAmountMismatchHint": "Selezionare solo se accredito e bonifico differiscono consapevolmente; la differenza viene registrata."
+  }
+}

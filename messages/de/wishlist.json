@@ -1,0 +1,20 @@
+{
+  "button": {
+    "add": "Merken",
+    "remove": "Nicht mehr merken",
+    "added": "{name} ist auf Ihrer Wunschliste",
+    "removed": "{name} von der Wunschliste entfernt",
+    "view": "Zur Wunschliste"
+  },
+  "page": {
+    "title": "Wunschliste",
+    "count": "{count, plural, one {# gemerktes Produkt} other {# gemerkte Produkte}}",
+    "guestHint": "Ohne Anmeldung wird die Liste nur in diesem Browser gespeichert. Melden Sie sich an, um sie auf allen Geräten zu sehen – sie wird dann automatisch übernommen.",
+    "empty": {
+      "title": "Ihre Wunschliste ist leer",
+      "text": "Merken Sie sich Produkte über das Herz auf der Produktseite.",
+      "cta": "Produkte entdecken"
+    },
+    "remove": "Entfernen"
+  }
+}

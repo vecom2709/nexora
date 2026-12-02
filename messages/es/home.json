@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "description": "Descubre nuestro surtido: precios claros, pago seguro y entrega directamente en tu casa."
+  },
+  "hero": {
+    "eyebrow": "Tienda online",
+    "text": "Descubre nuestro surtido, con precios claros, pago seguro y entrega directamente en tu casa.",
+    "cta": "Ver productos",
+    "categories": "Ir a las categorías"
+  },
+  "featured": {
+    "eyebrow": "Destacados",
+    "title": "Nuestras recomendaciones",
+    "description": "Los productos de nuestro surtido que queremos destacar."
+  },
+  "categories": {
+    "title": "Categorías",
+    "description": "Encuentra antes lo que buscas."
+  },
+  "latest": {
+    "title": "Novedades",
+    "description": "Las últimas incorporaciones a nuestro surtido."
+  },
+  "trust": {
+    "heading": "Conviene saber",
+    "payment": {
+      "title": "Pago seguro",
+      "text": "El pago se procesa a través de Stripe. Los datos de tu tarjeta no se guardan en nuestra tienda."
+    },
+    "withdrawal": {
+      "title": "{days} días de derecho de desistimiento",
+      "text": "Como consumidor, puedes desistir de tu compra en un plazo de {days} días. <link>Consultar el derecho de desistimiento</link>"
+    },
+    "shipping": {
+      "titleEu": "Entrega en toda la UE",
+      "textEu": "Enviamos a todos los Estados miembros de la Unión Europea. <link>Envío y pago</link>",
+      "title": "Envío",
+      "text": "Enviamos a los siguientes países: {countries}. <link>Envío y pago</link>"
+    }
+  },
+  "empty": {
+    "title": "Estamos preparando nuestro surtido",
+    "text": "Todavía no hay productos disponibles. Vuelve a visitarnos pronto."
+  },
+  "bestsellers": {
+    "title": "Los más vendidos",
+    "description": "Según los pedidos pagados de los últimos {days} días.",
+    "all": "Todos los más vendidos"
+  },
+  "offers": {
+    "title": "Ofertas",
+    "description": "Productos a precio rebajado.",
+    "all": "{count, plural, one {Ver la oferta} other {Ver las # ofertas}}"
+  }
+}

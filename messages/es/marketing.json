@@ -1,0 +1,39 @@
+{
+  "newsletter": {
+    "metaTitle": "Newsletter",
+    "eyebrow": "Newsletter",
+    "title": "Novedades y ofertas por correo electrónico",
+    "intro": "Suscríbete para recibir novedades de productos y ofertas. Primero recibirás un correo para confirmar la suscripción (doble opt-in).",
+    "emailLabel": "Correo electrónico",
+    "consentLabel": "Acepto recibir comunicaciones comerciales por correo electrónico. Puedo retirar mi consentimiento en cualquier momento mediante el enlace incluido en cada correo.",
+    "privacyHint": "Información sobre el tratamiento de datos:",
+    "privacyLink": "Política de privacidad",
+    "submit": "Suscribirse",
+    "successTitle": "Revisa tu bandeja de entrada",
+    "successText": "Si la dirección es válida, te hemos enviado un correo con un enlace de confirmación. La suscripción solo se activa tras la confirmación.",
+    "honeypot": "Deja este campo vacío"
+  },
+  "confirm": {
+    "metaTitle": "Confirmar suscripción",
+    "title": "Confirma tu suscripción",
+    "intro": "Confirma que deseas recibir comunicaciones comerciales por correo electrónico.",
+    "button": "Confirmar suscripción",
+    "successTitle": "Suscripción confirmada",
+    "successText": "¡Gracias! A partir de ahora recibirás nuestros correos. Puedes darte de baja en cualquier momento mediante el enlace incluido en cada correo.",
+    "missingTitle": "Enlace no válido",
+    "missingText": "El enlace de confirmación está incompleto. Abre el enlace directamente desde el correo o suscríbete de nuevo.",
+    "newsletterLink": "Ir a la suscripción",
+    "homeLink": "Volver a la tienda"
+  },
+  "unsubscribe": {
+    "metaTitle": "Darse de baja",
+    "title": "Darse de baja de las comunicaciones comerciales",
+    "intro": "Ya no recibirás comunicaciones comerciales por correo electrónico. Seguirás recibiendo los correos relacionados con tus pedidos.",
+    "button": "Darse de baja",
+    "successTitle": "Baja realizada",
+    "successText": "Hemos registrado la retirada de tu consentimiento. Ya no recibirás comunicaciones comerciales.",
+    "missingTitle": "Enlace no válido",
+    "missingText": "El enlace para darse de baja está incompleto. Ábrelo directamente desde el último correo recibido.",
+    "homeLink": "Volver a la tienda"
+  }
+}

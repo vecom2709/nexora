@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "stars": "{average} su 5 stelle",
+    "count": "{count, plural, one {# valutazione} other {# valutazioni}}",
+    "outOf": "su 5"
+  },
+  "section": {
+    "title": "Valutazioni dei clienti",
+    "more": "Mostrate le {shown} valutazioni più recenti su {total}.",
+    "empty": "Questo prodotto non ha ancora valutazioni.",
+    "policy": "Pubblichiamo solo valutazioni di clienti che hanno ricevuto il prodotto ordinato da noi. Ogni valutazione viene controllata prima della pubblicazione; non vengono offerti compensi."
+  },
+  "item": {
+    "rating": "{rating} su 5 stelle",
+    "anonymous": "Cliente verificato",
+    "verified": "Acquisto verificato"
+  },
+  "form": {
+    "pageTitle": "Valuta il prodotto",
+    "eyebrow": "Ordine {order}",
+    "heading": "Come ti trovi con «{name}»?",
+    "intro": "La tua opinione aiuta gli altri clienti. Valuta solo il prodotto, non la spedizione o il servizio.",
+    "rating": "Valutazione",
+    "required": "obbligatorio",
+    "stars": "{count, plural, one {# stella} other {# stelle}}",
+    "title": "Titolo (facoltativo)",
+    "body": "La tua esperienza (facoltativo)",
+    "bodyHint": "Niente dati personali, link o pubblicità.",
+    "author": "Nome visualizzato (facoltativo)",
+    "authorHint": "Ad es. nome e iniziale del cognome. Senza nome compare «Cliente verificato».",
+    "moderationNote": "La valutazione sarà visibile dopo un controllo da parte del nostro team.",
+    "submit": "Invia valutazione",
+    "sending": "Invio in corso…",
+    "errors": {
+      "ratingRequired": "Scegli da 1 a 5 stelle.",
+      "tooLong": "Il testo è troppo lungo.",
+      "invalid": "Controlla questo campo."
+    },
+    "success": {
+      "title": "Grazie per la tua valutazione!",
+      "text": "La pubblicheremo dopo il controllo.",
+      "back": "Torna al prodotto"
+    },
+    "unavailable": {
+      "title": "Valutazione non possibile",
+      "text": "Puoi valutare solo prodotti dei tuoi ordini già consegnati e una sola volta per articolo.",
+      "cta": "Al mio account"
+    }
+  }
+}

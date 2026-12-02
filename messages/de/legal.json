@@ -1,0 +1,411 @@
+{
+  "ui": {
+    "eyebrow": "Rechtliches",
+    "updated": "Stand: {date}",
+    "toc": "Inhalt",
+    "print": "Drucken",
+    "home": "Startseite",
+    "sectionLink": "Direkter Link zum Abschnitt „{title}“",
+    "toTop": "Nach oben",
+    "more": "Weitere rechtliche Informationen",
+    "loading": "Der Text wird geladen …"
+  },
+  "labels": {
+    "address": "Anschrift",
+    "vatNumber": "Partita IVA (USt-IdNr.)",
+    "codiceFiscale": "Codice Fiscale (Steuernummer)",
+    "rea": "REA (Unternehmensregister)",
+    "pec": "PEC (zertifizierte E-Mail)",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "companyMissingTitle": "Anbieterangaben noch nicht hinterlegt",
+    "companyMissingText": "Die Angaben zum Anbieter wurden für diesen Shop noch nicht eingetragen."
+  },
+  "imprint": {
+    "title": "Impressum",
+    "description": "Anbieterkennzeichnung, Kontaktdaten und Hinweise zur Verbraucherstreitbeilegung.",
+    "provider": {
+      "title": "Anbieter",
+      "p1": "Betreiber des Onlineshops {shop} und Vertragspartner bei allen Bestellungen (Angaben nach Art. 7 des italienischen Gesetzesdekrets Nr. 70/2003 und Art. 49 des Codice del Consumo):"
+    },
+    "contact": {
+      "title": "Kontakt",
+      "p1": "Über die folgenden Wege erreichen Sie uns schnell und unmittelbar – auch für Reklamationen, Fragen zu einer Bestellung oder die Ausübung Ihres Widerrufsrechts:"
+    },
+    "additional": {
+      "title": "Weitere Angaben"
+    },
+    "disputes": {
+      "title": "Verbraucherstreitbeilegung",
+      "p1": "Sollte es einmal ein Problem mit einer Bestellung geben, wenden Sie sich bitte zuerst an uns; in aller Regel finden wir gemeinsam schnell eine Lösung.",
+      "p2": "Verbraucher können außerdem ein Verfahren der alternativen Streitbeilegung (ADR) nach Art. 141 ff. des Codice del Consumo bei einer der Stellen einleiten, die im Verzeichnis des italienischen Ministeriums für Unternehmen und Made in Italy geführt werden. Wir haben uns nicht im Voraus verpflichtet, an einem Verfahren vor einer bestimmten Stelle teilzunehmen, und prüfen eine Teilnahme im Einzelfall. Verbraucher mit Wohnsitz in einem anderen EU-Mitgliedstaat können sich bei grenzüberschreitenden Fragen kostenlos an das Europäische Verbraucherzentrum ihres Landes (ECC-Net) wenden.",
+      "p3": "Die Online-Streitbeilegungsplattform der Europäischen Kommission (OS-Plattform) wurde durch die Verordnung (EU) 2024/3228 zum 20. Juli 2025 eingestellt und steht nicht mehr zur Verfügung."
+    },
+    "content": {
+      "title": "Inhalte und Urheberrecht",
+      "p1": "Texte, Bilder und Gestaltung dieses Shops sind urheberrechtlich geschützt. Eine Verwendung über den privaten Gebrauch hinaus bedarf unserer vorherigen Zustimmung bzw. der Zustimmung der jeweiligen Rechteinhaber.",
+      "p2": "Produktabbildungen und -beschreibungen stellen wir mit größter Sorgfalt zusammen. Geringfügige Abweichungen der Darstellung, etwa bei Farben aufgrund unterschiedlicher Bildschirmeinstellungen, lassen sich nicht ganz ausschließen; Ihre gesetzlichen Rechte bleiben davon unberührt."
+    }
+  },
+  "terms": {
+    "title": "Allgemeine Geschäftsbedingungen",
+    "description": "Bedingungen für Bestellungen in unserem Onlineshop: Vertragsschluss, Preise, Zahlung, Lieferung, Gewährleistung und anwendbares Recht.",
+    "scope": {
+      "title": "Geltungsbereich und Vertragspartner",
+      "p1": "Diese Allgemeinen Geschäftsbedingungen gelten für alle Bestellungen über den Onlineshop {shop}. Ihr Vertragspartner ist der im <imprint>Impressum</imprint> genannte Anbieter (im Folgenden „Verkäufer“ oder „wir“).",
+      "p2": "Verbraucher ist jede natürliche Person, die zu Zwecken handelt, die nicht ihrer gewerblichen, handwerklichen oder beruflichen Tätigkeit zugerechnet werden können (Art. 3 Codice del Consumo). Die verbraucherschützenden Regelungen dieser Bedingungen – insbesondere Widerrufsrecht und gesetzliche Gewährleistung für Verbraucher – gelten nur für Verbraucher. Für Unternehmer gelten die Bedingungen im Übrigen entsprechend.",
+      "p3": "Maßgeblich ist die zum Zeitpunkt der Bestellung auf dieser Seite veröffentlichte Fassung. Abweichende Bedingungen des Kunden werden nicht Vertragsbestandteil, es sei denn, wir stimmen ihnen ausdrücklich zu."
+    },
+    "contract": {
+      "title": "Vertragsschluss",
+      "p1": "Die Darstellung der Produkte im Shop ist noch kein rechtlich bindendes Angebot, sondern eine Einladung, eine Bestellung abzugeben.",
+      "p2": "Die Bestellung läuft in folgenden Schritten ab:",
+      "steps": {
+        "cart": "Sie legen die gewünschten Produkte in den Warenkorb.",
+        "data": "Sie geben Ihre Kontaktdaten sowie Rechnungs- und Lieferanschrift an.",
+        "shipping": "Sie wählen die Versandart; Versandkosten, Steuern und Gesamtpreis werden angezeigt.",
+        "review": "Sie prüfen alle Angaben in der Bestellübersicht, können sie korrigieren und bestätigen diese Bedingungen sowie die Widerrufsbelehrung.",
+        "pay": "Mit dem Klick auf die Schaltfläche zum zahlungspflichtigen Bestellen geben Sie ein verbindliches Angebot ab und werden zur sicheren Zahlungsseite weitergeleitet."
+      },
+      "p3": "Bis zum Absenden der Bestellung können Sie Ihre Eingaben jederzeit prüfen und berichtigen, indem Sie in der Bestellübersicht zurückgehen oder den Warenkorb ändern.",
+      "p4": "Der Vertrag kommt zustande, sobald wir Ihre Bestellung nach erfolgreicher Zahlung per E-Mail bestätigen (Bestellbestätigung). Diese E-Mail enthält die Einzelheiten Ihrer Bestellung auf einem dauerhaften Datenträger.",
+      "p5": "Wird die Zahlung nicht innerhalb von {timeoutMinutes} Minuten nach Absenden der Bestellung abgeschlossen, wird die Bestellung automatisch storniert; ein Vertrag kommt in diesem Fall nicht zustande, und reservierte Ware wird wieder freigegeben.",
+      "p6": "Der Vertrag kann in italienischer, deutscher, englischer, französischer oder spanischer Sprache geschlossen werden; maßgeblich ist die Sprache, in der Sie die Bestellung durchführen.",
+      "p7": "Wir speichern die Bestelldaten. Sie erhalten sie mit der Bestellbestätigung und können sie – als registrierter Kunde – jederzeit im <account>Kundenkonto</account> einsehen. Diese Bedingungen können Sie auf dieser Seite jederzeit abrufen, speichern und ausdrucken."
+    },
+    "prices": {
+      "title": "Preise und Steuern",
+      "ordinarioGross": "Alle Preise sind Endpreise in Euro und enthalten die gesetzliche Umsatzsteuer (IVA).",
+      "ordinarioNet": "Alle Preise verstehen sich in Euro zuzüglich der gesetzlichen Umsatzsteuer (IVA). Die Umsatzsteuer und der Gesamtpreis einschließlich aller Steuern werden im Bestellvorgang ausgewiesen, bevor Sie die Bestellung absenden.",
+      "forfettarioGross": "Alle Preise sind Endpreise in Euro. Der Verkäufer unterliegt der italienischen Pauschalbesteuerung (regime forfettario, Art. 1 Abs. 54–89 des Gesetzes Nr. 190/2014); auf Verkäufe, die der italienischen Besteuerung unterliegen, wird deshalb keine Umsatzsteuer (IVA) berechnet und ausgewiesen.",
+      "forfettarioNet": "Alle Preise verstehen sich in Euro. Der Verkäufer unterliegt der italienischen Pauschalbesteuerung (regime forfettario, Art. 1 Abs. 54–89 des Gesetzes Nr. 190/2014); auf Verkäufe, die der italienischen Besteuerung unterliegen, wird deshalb keine Umsatzsteuer (IVA) berechnet. Fällt für eine Lieferung in einen anderen Mitgliedstaat Umsatzsteuer des Bestimmungslandes an, wird sie zusammen mit dem Gesamtpreis im Bestellvorgang ausgewiesen, bevor Sie die Bestellung absenden.",
+      "oss": "Bei Lieferungen an Verbraucher in anderen EU-Mitgliedstaaten wird die Umsatzsteuer des Bestimmungslandes berechnet und über das One-Stop-Shop-Verfahren (OSS) abgeführt. Maßgeblich ist der im Bestellvorgang ausgewiesene Gesamtpreis.",
+      "ossThreshold": "Lieferungen an Verbraucher in anderen EU-Mitgliedstaaten unterliegen der italienischen Besteuerung, solange die EU-weite Umsatzschwelle für Fernverkäufe von {ossThreshold} im Kalenderjahr nicht überschritten ist. Ab Überschreiten der Schwelle wird die Umsatzsteuer des Bestimmungslandes berechnet. Maßgeblich ist der im Bestellvorgang ausgewiesene Gesamtpreis.",
+      "business": "Bei Lieferungen an Unternehmer in anderen EU-Mitgliedstaaten mit gültiger, über das MIAS/VIES-System bestätigter Umsatzsteuer-Identifikationsnummer wird keine italienische Umsatzsteuer berechnet; die Steuer schuldet der Empfänger (Reverse-Charge-Verfahren).",
+      "shipping": "Zusätzlich fallen Versandkosten an. Sie richten sich nach Lieferland und Gewicht, sind unter <shipping>Versand und Zahlung</shipping> aufgeführt und werden im Warenkorb und im Bestellvorgang vor Abgabe der Bestellung angezeigt.",
+      "invoice": "Nach Zahlungseingang stellen wir Ihnen den gesetzlich vorgesehenen Beleg bzw. die Rechnung elektronisch zur Verfügung."
+    },
+    "payment": {
+      "title": "Zahlung",
+      "p1": "Die Zahlung wird über den Zahlungsdienstleister Stripe (Stripe Payments Europe, Ltd., Irland) abgewickelt. Zur Verfügung stehen Kredit- und Debitkarten sowie die weiteren Zahlungsarten, die Ihnen auf der Zahlungsseite für Ihr Land angeboten werden.",
+      "p2": "Der Kaufpreis ist mit Abschluss der Bestellung fällig und wird über die gewählte Zahlungsart sofort eingezogen. Für die Nutzung der Zahlungsarten berechnen wir kein zusätzliches Entgelt.",
+      "p3": "Ihre Zahlungsdaten geben Sie ausschließlich auf der Seite des Zahlungsdienstleisters ein; wir erhalten und speichern keine Kartendaten."
+    },
+    "delivery": {
+      "title": "Lieferung",
+      "p1": "Wir liefern in die unter <shipping>Versand und Zahlung</shipping> genannten Länder an die von Ihnen angegebene Lieferanschrift.",
+      "p2": "Die Ware wird in unserem Auftrag direkt vom Lager unseres jeweiligen Lieferanten an Sie versandt. Enthält eine Bestellung Artikel verschiedener Lieferanten, kann sie in mehreren Teilsendungen eintreffen; zusätzliche Versandkosten entstehen Ihnen dadurch nicht.",
+      "p3": "Die voraussichtlichen Lieferzeiten sind bei den Versandarten angegeben und beginnen mit dem Zahlungseingang. Sofern nichts anderes angegeben ist, liefern wir spätestens innerhalb von 30 Tagen nach Vertragsschluss (Art. 61 Codice del Consumo).",
+      "p4": "Ist ein bestellter Artikel ausnahmsweise nicht lieferbar, informieren wir Sie unverzüglich und erstatten bereits geleistete Zahlungen für diesen Artikel umgehend.",
+      "p5": "Bei Verbrauchern geht die Gefahr des zufälligen Untergangs oder der Beschädigung der Ware erst über, wenn Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die Ware in Besitz genommen haben.",
+      "p6": "Bitte prüfen Sie die Sendung bei Erhalt und melden Sie uns erkennbare Transportschäden möglichst bald. Das hilft uns, Ansprüche gegenüber dem Transportunternehmen geltend zu machen; Ihre gesetzlichen Rechte hängen davon nicht ab."
+    },
+    "retention": {
+      "title": "Eigentumsvorbehalt",
+      "p1": "Die gelieferte Ware bleibt bis zur vollständigen Bezahlung des Kaufpreises unser Eigentum."
+    },
+    "withdrawal": {
+      "title": "Widerrufsrecht",
+      "p1": "Verbrauchern steht ein Widerrufsrecht von {days} Tagen zu. Voraussetzungen, Ausnahmen und Folgen sowie das Muster-Widerrufsformular finden Sie in der <withdrawal>Widerrufsbelehrung</withdrawal>."
+    },
+    "warranty": {
+      "title": "Gesetzliche Gewährleistung",
+      "p1": "Für Verbraucher gilt die gesetzliche Gewährleistung für Vertragswidrigkeiten nach Art. 128 ff. des Codice del Consumo. Wir haften für jede Vertragswidrigkeit, die zum Zeitpunkt der Lieferung besteht und sich innerhalb von zwei Jahren ab Lieferung zeigt.",
+      "p2": "Bei einer Vertragswidrigkeit können Sie nach Ihrer Wahl kostenlose Nachbesserung oder Ersatzlieferung verlangen, soweit die gewählte Abhilfe nicht unmöglich oder unverhältnismäßig ist. Unter den gesetzlichen Voraussetzungen können Sie stattdessen den Preis angemessen mindern oder den Vertrag beenden.",
+      "p3": "Zeigt sich eine Vertragswidrigkeit innerhalb eines Jahres ab Lieferung, wird vermutet, dass sie bereits bei Lieferung bestand, sofern dies nicht mit der Art der Ware oder der Vertragswidrigkeit unvereinbar ist. Ihre Ansprüche verjähren 26 Monate nach Lieferung.",
+      "p4": "Um Ihre Rechte geltend zu machen, wenden Sie sich bitte mit der Bestellnummer und einer kurzen Beschreibung des Mangels an uns (Kontaktdaten im <imprint>Impressum</imprint>). Eine etwaige Herstellergarantie besteht zusätzlich und schränkt die gesetzliche Gewährleistung nicht ein.",
+      "p5": "Für Unternehmer gelten die Art. 1490 ff. des italienischen Codice Civile: Mängel sind innerhalb von acht Tagen nach ihrer Entdeckung anzuzeigen; die Ansprüche verjähren ein Jahr nach Lieferung."
+    },
+    "liability": {
+      "title": "Haftung",
+      "p1": "Wir haften unbeschränkt bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit sowie in allen Fällen, in denen das Gesetz eine Haftung zwingend vorsieht, insbesondere nach den Vorschriften über die Produkthaftung.",
+      "p2": "Im Übrigen ist unsere Haftung, soweit gesetzlich zulässig, auf den bei Vertragsschluss vorhersehbaren Schaden begrenzt. Die Rechte, die Verbrauchern nach dem Codice del Consumo zustehen, bleiben in jedem Fall unberührt.",
+      "p3": "Für Verzögerungen oder Ausfälle, die auf Ereignisse außerhalb unseres Einflussbereichs zurückgehen (höhere Gewalt), haften wir nicht; wir informieren Sie in diesem Fall unverzüglich."
+    },
+    "disputes": {
+      "title": "Reklamationen und Streitbeilegung",
+      "p1": "Reklamationen richten Sie bitte an die im <imprint>Impressum</imprint> genannten Kontaktdaten. Wir antworten so schnell wie möglich.",
+      "p2": "Verbraucher können ein Verfahren der alternativen Streitbeilegung (ADR) nach Art. 141 ff. des Codice del Consumo bei einer der Stellen einleiten, die im Verzeichnis des italienischen Ministeriums für Unternehmen und Made in Italy geführt werden. Wir haben uns nicht im Voraus verpflichtet, an einem Verfahren vor einer bestimmten Stelle teilzunehmen, und prüfen eine Teilnahme im Einzelfall. Das Recht, die ordentlichen Gerichte anzurufen, bleibt unberührt.",
+      "p3": "Die Online-Streitbeilegungsplattform der Europäischen Kommission (OS-Plattform) wurde zum 20. Juli 2025 eingestellt."
+    },
+    "law": {
+      "title": "Anwendbares Recht und Gerichtsstand",
+      "p1": "Es gilt italienisches Recht unter Ausschluss des UN-Kaufrechts (CISG).",
+      "p2": "Gegenüber Verbrauchern gilt diese Rechtswahl nur, soweit ihnen dadurch nicht der Schutz entzogen wird, den ihnen die zwingenden Bestimmungen des Staates gewähren, in dem sie ihren gewöhnlichen Aufenthalt haben (Art. 6 der Verordnung (EG) Nr. 593/2008).",
+      "p3": "Für Streitigkeiten mit Verbrauchern ist das Gericht am Wohnsitz bzw. gewählten Domizil des Verbrauchers zuständig (Art. 66-bis Codice del Consumo); Verbraucher mit Wohnsitz in einem anderen EU-Mitgliedstaat können auch vor den Gerichten ihres Wohnsitzstaates klagen. Für Streitigkeiten mit Unternehmern ist das Gericht am Sitz des Verkäufers zuständig."
+    },
+    "final": {
+      "title": "Schlussbestimmungen",
+      "p1": "Sollte eine Bestimmung dieser Bedingungen unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt; an die Stelle der unwirksamen Bestimmung tritt die gesetzliche Regelung.",
+      "p2": "Wir können diese Bedingungen für die Zukunft ändern. Für Ihre Bestellung gilt stets die Fassung, die zum Zeitpunkt der Bestellung veröffentlicht war."
+    }
+  },
+  "withdrawal": {
+    "title": "Widerrufsbelehrung",
+    "description": "Ihr Widerrufsrecht als Verbraucher: Frist, Ausübung, Folgen, Ausnahmen und Muster-Widerrufsformular.",
+    "intro": "Das folgende Widerrufsrecht steht Verbrauchern zu, also natürlichen Personen, die zu Zwecken bestellen, die nicht ihrer gewerblichen oder beruflichen Tätigkeit zugerechnet werden können (Art. 52 ff. Codice del Consumo, Richtlinie 2011/83/EU).",
+    "right": {
+      "title": "Widerrufsrecht",
+      "p1": "Sie haben das Recht, binnen {days} Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.",
+      "p2": "Die Widerrufsfrist beträgt {days} Tage ab dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die Waren in Besitz genommen haben bzw. hat. Wenn Sie mehrere Waren im Rahmen einer einheitlichen Bestellung bestellt haben und diese getrennt geliefert werden, beginnt die Frist an dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Ware in Besitz genommen haben bzw. hat.",
+      "p3": "Um Ihr Widerrufsrecht auszuüben, müssen Sie uns mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren.",
+      "p4": "Sie können dafür das unten stehende Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.",
+      "p5": "Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden."
+    },
+    "consequences": {
+      "title": "Folgen des Widerrufs",
+      "p1": "Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.",
+      "p2": "Wir können die Rückzahlung verweigern, bis wir die Waren wieder zurückerhalten haben oder bis Sie den Nachweis erbracht haben, dass Sie die Waren zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist.",
+      "returnWithAddress": "Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unterrichten, an unsere oben genannte Anschrift zurückzusenden oder zu übergeben, sofern wir Ihnen nach Eingang Ihres Widerrufs keine andere Rücksendeanschrift (etwa das Lager des Lieferanten) mitteilen. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist von vierzehn Tagen absenden.",
+      "returnWithoutAddress": "Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unterrichten, an die Rücksendeanschrift zurückzusenden oder zu übergeben, die wir Ihnen nach Eingang Ihres Widerrufs mitteilen. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist von vierzehn Tagen absenden.",
+      "costsConsumer": "Sie tragen die unmittelbaren Kosten der Rücksendung der Waren.",
+      "costsSeller": "Wir tragen die Kosten der Rücksendung der Waren.",
+      "p3": "Sie müssen für einen etwaigen Wertverlust der Waren nur aufkommen, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, Eigenschaften und Funktionsweise der Waren nicht notwendigen Umgang mit ihnen zurückzuführen ist."
+    },
+    "exceptions": {
+      "title": "Ausschluss des Widerrufsrechts",
+      "p1": "Das Widerrufsrecht besteht nach Art. 59 Codice del Consumo unter anderem nicht bei Verträgen",
+      "items": {
+        "custom": "zur Lieferung von Waren, die nach Kundenspezifikation angefertigt werden oder eindeutig auf die persönlichen Bedürfnisse zugeschnitten sind;",
+        "perishable": "zur Lieferung von Waren, die schnell verderben können oder deren Verfallsdatum schnell überschritten würde;",
+        "sealedHygiene": "zur Lieferung versiegelter Waren, die aus Gründen des Gesundheitsschutzes oder der Hygiene nicht zur Rückgabe geeignet sind, wenn ihre Versiegelung nach der Lieferung entfernt wurde;",
+        "mixed": "zur Lieferung von Waren, die nach der Lieferung aufgrund ihrer Beschaffenheit untrennbar mit anderen Gütern vermischt wurden;",
+        "sealedMedia": "zur Lieferung von Ton- oder Videoaufnahmen oder Computersoftware in einer versiegelten Packung, wenn die Versiegelung nach der Lieferung entfernt wurde;",
+        "press": "zur Lieferung von Zeitungen, Zeitschriften oder Illustrierten mit Ausnahme von Abonnement-Verträgen."
+      },
+      "p2": "Trifft eine dieser Ausnahmen auf einen Artikel zu, weisen wir darauf vor Abgabe der Bestellung hin."
+    },
+    "form": {
+      "title": "Muster-Widerrufsformular",
+      "p1": "Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück."
+    },
+    "formFields": {
+      "heading": "Widerrufsformular",
+      "to": "An",
+      "statement": "Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*):",
+      "ordered": "Bestellt am (*)",
+      "received": "Erhalten am (*)",
+      "name": "Name des/der Verbraucher(s)",
+      "address": "Anschrift des/der Verbraucher(s)",
+      "signature": "Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)",
+      "date": "Datum",
+      "footnote": "(*) Unzutreffendes streichen."
+    },
+    "warranty": {
+      "title": "Gewährleistung bleibt bestehen",
+      "p1": "Unabhängig vom Widerrufsrecht steht Ihnen die gesetzliche Gewährleistung von zwei Jahren zu. Einzelheiten finden Sie in den <terms>Allgemeinen Geschäftsbedingungen</terms>."
+    }
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "description": "Welche personenbezogenen Daten dieser Shop verarbeitet, zu welchen Zwecken, wie lange – und welche Rechte Sie haben.",
+    "intro": "Mit dieser Erklärung informieren wir Sie nach Art. 13 und 14 der Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung, DSGVO) und dem italienischen Datenschutzgesetz (D.Lgs. 196/2003) darüber, wie wir Ihre personenbezogenen Daten verarbeiten, wenn Sie diesen Shop besuchen und bei uns bestellen.",
+    "controller": {
+      "title": "Verantwortlicher",
+      "p1": "Verantwortlich für die Datenverarbeitung ist der Betreiber dieses Shops:",
+      "p2": "Für alle Anliegen zum Datenschutz – einschließlich der Ausübung Ihrer Rechte – erreichen Sie uns über die im <imprint>Impressum</imprint> genannten Kontaktdaten."
+    },
+    "principles": {
+      "title": "Das Wichtigste in Kürze",
+      "p1": "Wir verarbeiten nur die Daten, die für den Betrieb des Shops, die Abwicklung Ihrer Bestellung und die Erfüllung gesetzlicher Pflichten erforderlich sind.",
+      "p2": "Dieser Shop verwendet keine Analyse- oder Tracking-Werkzeuge, keine Werbe-Cookies, keine Social-Media-Plugins und keine extern geladenen Schriften. Alle Seiteninhalte werden von unserem eigenen Server ausgeliefert; ein Profil Ihres Surfverhaltens wird nicht erstellt."
+    },
+    "server": {
+      "title": "Besuch des Shops",
+      "p1": "Bei jedem Seitenaufruf verarbeitet unser Server technisch notwendige Verbindungsdaten: IP-Adresse, Datum und Uhrzeit, aufgerufene Adresse sowie Angaben zu Browser und Betriebssystem. Ohne diese Daten kann die Seite nicht an Ihr Gerät ausgeliefert werden.",
+      "p2": "Zum Schutz vor Missbrauch (etwa automatisierten Anmeldeversuchen) zählen wir Zugriffe auf Anmelde-, Bestell- und Formularfunktionen kurzzeitig je IP-Adresse; diese Zähler werden nach spätestens rund einem Tag gelöscht.",
+      "p3": "Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren und stabilen Betrieb des Shops (Art. 6 Abs. 1 lit. f DSGVO)."
+    },
+    "cookies": {
+      "title": "Cookies und lokaler Speicher",
+      "p1": "Wir setzen ausschließlich technisch notwendige Cookies ein. Sie dienen allein dazu, den von Ihnen gewünschten Dienst bereitzustellen; eine Einwilligung ist dafür nicht erforderlich (Art. 122 D.Lgs. 196/2003).",
+      "p2": "Sie können Cookies in den Einstellungen Ihres Browsers löschen oder blockieren. Warenkorb und Anmeldung funktionieren dann allerdings nicht mehr."
+    },
+    "cookieTable": {
+      "caption": "Verwendete Cookies und lokale Speichereinträge",
+      "name": "Name",
+      "purpose": "Zweck",
+      "duration": "Speicherdauer",
+      "cart": {
+        "purpose": "Ordnet Ihrem Browser den Warenkorb zu.",
+        "duration": "30 Tage"
+      },
+      "session": {
+        "purpose": "Hält Sie nach der Anmeldung im Kundenkonto angemeldet.",
+        "duration": "Bis zur Abmeldung; endet nach 30 Tagen ohne Aktivität, spätestens nach 180 Tagen"
+      },
+      "wishlist": {
+        "purpose": "Ordnet Ihrem Browser die Wunschliste ohne Kundenkonto zu. Wird erst gesetzt, wenn Sie ein Produkt merken (von Ihnen angeforderte Funktion); nach der Anmeldung wird die Liste in Ihr Konto übernommen.",
+        "duration": "180 Tage"
+      },
+      "locale": {
+        "purpose": "Merkt sich die gewählte Sprache.",
+        "duration": "Bis zum Schließen des Browsers"
+      },
+      "theme": {
+        "purpose": "Merkt sich die gewählte Darstellung (hell oder dunkel); wird nur gesetzt, wenn Sie die Darstellung umstellen.",
+        "duration": "1 Jahr"
+      },
+      "notice": {
+        "purpose": "Eintrag im lokalen Speicher Ihres Browsers (kein Cookie): merkt sich, dass Sie den Cookie-Hinweis geschlossen haben. Er wird nicht an uns übertragen.",
+        "duration": "Bis Sie ihn im Browser löschen"
+      },
+      "compare": {
+        "purpose": "Eintrag im lokalen Speicher Ihres Browsers (kein Cookie): merkt sich höchstens 4 Produkte für den Vergleich. Die Produktkennungen werden nur beim Aufruf der Vergleichsseite an uns übertragen.",
+        "duration": "Bis Sie den Vergleich leeren oder den Eintrag im Browser löschen"
+      }
+    },
+    "orders": {
+      "title": "Bestellungen",
+      "p1": "Wenn Sie bestellen, verarbeiten wir Ihren Namen, Ihre E-Mail-Adresse, Rechnungs- und Lieferanschrift, gegebenenfalls Ihre Telefonnummer, die bestellten Artikel, Ihre Mitteilungen zur Bestellung sowie den Zahlungs- und Lieferstatus. Bei Bestellungen von Unternehmen kommen Firma, Umsatzsteuer-Identifikationsnummer und – für die italienische elektronische Rechnung – Codice Fiscale, Empfängercode (SdI) oder PEC-Adresse hinzu.",
+      "p2": "Wir halten außerdem fest, wann Sie die Allgemeinen Geschäftsbedingungen und die Widerrufsbelehrung bestätigt haben. Den Status Ihrer Bestellung können Sie über einen persönlichen Link aus der Bestellbestätigung abrufen.",
+      "p3": "Rechtsgrundlagen sind die Erfüllung des Kaufvertrags (Art. 6 Abs. 1 lit. b DSGVO) und unsere gesetzlichen Pflichten, insbesondere zur Rechnungsstellung und Buchführung (Art. 6 Abs. 1 lit. c DSGVO)."
+    },
+    "account": {
+      "title": "Kundenkonto",
+      "p1": "Wenn Sie ein Kundenkonto anlegen, speichern wir Ihre E-Mail-Adresse, Ihren Namen, Ihre Sprache, Ihre gespeicherten Adressen und Ihr Passwort – dieses ausschließlich als nicht umkehrbaren Hashwert. Zur Bestätigung der E-Mail-Adresse und zum Zurücksetzen des Passworts versenden wir Nachrichten mit zeitlich begrenzten Einmal-Links.",
+      "p2": "Zu jeder Anmeldung speichern wir aus Sicherheitsgründen Zeitpunkt, IP-Adresse und Browserkennung, damit Sie Ihre aktiven Sitzungen einsehen und beenden können; sicherheitsrelevante Vorgänge wie Anmeldungen und Passwortänderungen werden protokolliert.",
+      "p3": "Rechtsgrundlagen sind die Bereitstellung des Kontos auf Ihren Wunsch (Art. 6 Abs. 1 lit. b DSGVO) und unser berechtigtes Interesse an der Sicherheit der Konten (Art. 6 Abs. 1 lit. f DSGVO). Werbliche E-Mails erhalten Sie nur, wenn Sie ausdrücklich eingewilligt haben (Art. 6 Abs. 1 lit. a DSGVO); die Einwilligung können Sie jederzeit im Kundenkonto widerrufen."
+    },
+    "payment": {
+      "title": "Zahlung über Stripe",
+      "p1": "Zahlungen wickelt die Stripe Payments Europe, Ltd., 1 Grand Canal Street Lower, Grand Canal Dock, Dublin, Irland, ab. Für die Zahlung werden Sie auf die Zahlungsseite von Stripe weitergeleitet. Wir übermitteln dorthin Ihre E-Mail-Adresse, die Bestellnummer, die bestellten Positionen und den Betrag.",
+      "p2": "Karten- und sonstige Zahlungsdaten geben Sie ausschließlich bei Stripe ein; wir erhalten sie nicht. Von Stripe erfahren wir lediglich das Ergebnis der Zahlung, die verwendete Zahlungsart und eine Transaktionskennung.",
+      "p3": "Rechtsgrundlage ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO). Stripe verarbeitet Ihre Daten auch in eigener Verantwortung, unter anderem zur Betrugsprävention und zur Erfüllung eigener gesetzlicher Pflichten; Einzelheiten enthält die Datenschutzerklärung von Stripe."
+    },
+    "fulfilment": {
+      "title": "Lieferung durch Lieferanten und Paketdienste",
+      "p1": "Die Ware wird direkt von unseren Lieferanten versandt. Dafür geben wir Namen, Lieferanschrift, die bestellten Artikel und – soweit für die Zustellung erforderlich – Telefonnummer oder E-Mail-Adresse an den jeweiligen Lieferanten und das beauftragte Transportunternehmen weiter.",
+      "p2": "Rechtsgrundlage ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO). Die Empfänger dürfen die Daten nur für die Zustellung Ihrer Bestellung verwenden."
+    },
+    "email": {
+      "title": "E-Mails",
+      "p1": "Wir senden Ihnen die E-Mails, die für Bestellung und Konto nötig sind: Bestellbestätigung, Versandmitteilung, Rechnung, Erstattungsmitteilung sowie Nachrichten zur Bestätigung der E-Mail-Adresse und zum Zurücksetzen des Passworts. Der Versand erfolgt über einen E-Mail-Dienstleister (SMTP), der die Nachrichten in unserem Auftrag übermittelt; den Versand protokollieren wir.",
+      "p2": "Wenn Sie uns per E-Mail schreiben, verarbeiten wir Ihre Angaben, um Ihr Anliegen zu bearbeiten (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO)."
+    },
+    "vatCheck": {
+      "title": "Prüfung der Umsatzsteuer-Identifikationsnummer",
+      "p1": "Geben Unternehmen eine Umsatzsteuer-Identifikationsnummer an, prüfen wir deren Gültigkeit über das Mehrwertsteuer-Informationsaustauschsystem (MIAS/VIES) der Europäischen Kommission und übermitteln dazu die Nummer. Dazu sind wir steuerrechtlich verpflichtet (Art. 6 Abs. 1 lit. c DSGVO)."
+    },
+    "recipients": {
+      "title": "Empfänger der Daten",
+      "p1": "Ihre Daten erhalten nur Stellen, die sie für die genannten Zwecke benötigen:",
+      "items": {
+        "hosting": "der Hosting-Anbieter, auf dessen Servern Shop und Datenbank betrieben werden (Auftragsverarbeiter nach Art. 28 DSGVO);",
+        "email": "der E-Mail-Dienstleister für den Versand der Nachrichten (Auftragsverarbeiter);",
+        "stripe": "Stripe als Zahlungsdienstleister;",
+        "suppliers": "die Lieferanten, die Ihre Bestellung versenden;",
+        "carriers": "die Paket- und Transportdienste, die Ihre Bestellung zustellen;",
+        "advisors": "unsere Steuer- und Buchhaltungsberatung (Commercialista), soweit für Buchführung und Steuererklärungen erforderlich;",
+        "authorities": "Behörden, soweit wir gesetzlich dazu verpflichtet sind – insbesondere die italienische Finanzverwaltung, an die elektronische Rechnungen über das Sistema di Interscambio übermittelt werden."
+      },
+      "p2": "Wir verkaufen Ihre Daten nicht und geben sie nicht zu Werbezwecken an Dritte weiter."
+    },
+    "thirdCountries": {
+      "title": "Übermittlung in Drittländer",
+      "p1": "Wir verarbeiten Ihre Daten grundsätzlich innerhalb der Europäischen Union bzw. des Europäischen Wirtschaftsraums. Stripe kann Daten an verbundene Unternehmen in den USA übermitteln; dies geschieht auf Grundlage des Angemessenheitsbeschlusses zum EU-US-Datenschutzrahmen bzw. der Standardvertragsklauseln der Europäischen Kommission.",
+      "p2": "Hat ein Lieferant oder Transportunternehmen seinen Sitz außerhalb des Europäischen Wirtschaftsraums, übermitteln wir nur die für die Zustellung Ihrer Bestellung erforderlichen Daten, weil dies für die Erfüllung des Vertrags mit Ihnen notwendig ist (Art. 49 Abs. 1 lit. b DSGVO), oder auf Grundlage geeigneter Garantien nach Art. 46 DSGVO."
+    },
+    "retention": {
+      "title": "Speicherdauer",
+      "p1": "Wir speichern Ihre Daten nur so lange, wie es für den jeweiligen Zweck erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen:",
+      "items": {
+        "accounting": "Bestellungen, Rechnungen und Buchungsbelege: zehn Jahre (Art. 2220 Codice Civile und steuerrechtliche Vorschriften);",
+        "account": "Kundenkonto und gespeicherte Adressen: bis zur Löschung des Kontos;",
+        "erasure": "bei Löschung des Kontos werden Ihre Kontodaten anonymisiert und Adressen, Sitzungen und Warenkörbe gelöscht; Bestellungen und Rechnungen bleiben für die gesetzliche Aufbewahrungsfrist erhalten, sind aber nicht mehr mit einem Konto verknüpft;",
+        "carts": "Warenkörbe ohne Bestellung: 30 Tage nach der letzten Änderung;",
+        "sessions": "Anmeldesitzungen: bis zur Abmeldung bzw. bis zu ihrem Ablauf;",
+        "technical": "Zähler zum Schutz vor Missbrauch: höchstens rund einen Tag."
+      }
+    },
+    "rights": {
+      "title": "Ihre Rechte",
+      "p1": "Sie haben nach der DSGVO folgende Rechte:",
+      "items": {
+        "access": "Auskunft über die zu Ihrer Person gespeicherten Daten (Art. 15);",
+        "rectification": "Berichtigung unrichtiger Daten (Art. 16);",
+        "erasure": "Löschung, soweit keine gesetzliche Aufbewahrungspflicht entgegensteht (Art. 17);",
+        "restriction": "Einschränkung der Verarbeitung (Art. 18);",
+        "portability": "Datenübertragbarkeit – Herausgabe Ihrer Daten in einem strukturierten, maschinenlesbaren Format (Art. 20);",
+        "objection": "Widerspruch gegen Verarbeitungen, die auf unserem berechtigten Interesse beruhen (Art. 21)."
+      },
+      "p2": "Als registrierter Kunde können Sie im <account>Kundenkonto</account> Ihre Daten berichtigen, einen Export Ihrer Daten herunterladen und die Löschung Ihres Kontos beantragen.",
+      "p3": "Sie können sich außerdem jederzeit an uns wenden; wir beantworten Ihre Anfrage innerhalb eines Monats. Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen."
+    },
+    "complaint": {
+      "title": "Beschwerderecht",
+      "p1": "Sind Sie der Ansicht, dass die Verarbeitung Ihrer Daten gegen das Datenschutzrecht verstößt, können Sie sich bei der italienischen Datenschutzaufsichtsbehörde beschweren: Garante per la protezione dei dati personali, Piazza Venezia 11, 00187 Roma, Italien – www.garanteprivacy.it.",
+      "p2": "Sie können sich stattdessen auch an die Aufsichtsbehörde des Mitgliedstaats wenden, in dem Sie wohnen oder arbeiten."
+    },
+    "obligation": {
+      "title": "Erforderlichkeit der Angaben",
+      "p1": "Die im Bestellvorgang als Pflichtfelder gekennzeichneten Angaben sind für Abschluss und Erfüllung des Kaufvertrags erforderlich; ohne sie können wir Ihre Bestellung nicht ausführen.",
+      "p2": "Eine automatisierte Entscheidungsfindung einschließlich Profiling im Sinne von Art. 22 DSGVO findet nicht statt."
+    },
+    "security": {
+      "title": "Sicherheit",
+      "p1": "Die Verbindung zu diesem Shop ist verschlüsselt (TLS). Passwörter sowie Zugangstoken für Sitzung, Warenkorb und Bestellstatus speichern wir ausschließlich als Hashwerte; Zugriff auf Kundendaten haben nur berechtigte Personen mit persönlichem, gesichertem Zugang."
+    },
+    "changes": {
+      "title": "Änderungen dieser Erklärung",
+      "p1": "Wir passen diese Erklärung an, wenn sich der Shop oder die Rechtslage ändert. Es gilt die jeweils hier veröffentlichte Fassung mit dem oben angegebenen Stand."
+    }
+  },
+  "shippingPayment": {
+    "title": "Versand und Zahlung",
+    "description": "Lieferländer, Versandkosten, Lieferzeiten und Zahlungsarten im Überblick.",
+    "intro": "Hier finden Sie die aktuell gültigen Lieferländer, Versandtarife und Zahlungsarten. Die für Ihre Bestellung maßgeblichen Versandkosten sehen Sie im Warenkorb und im Bestellvorgang, bevor Sie die Bestellung absenden.",
+    "countries": {
+      "title": "Lieferländer",
+      "p1": "Wir liefern an Anschriften in folgenden Ländern:",
+      "p2": "Lieferungen in andere Länder sind derzeit nicht möglich.",
+      "emptyTitle": "Derzeit keine Lieferländer",
+      "emptyText": "Im Augenblick sind keine Lieferländer freigeschaltet."
+    },
+    "rates": {
+      "title": "Versandkosten und Lieferzeiten",
+      "p1": "Die Versandkosten richten sich nach Lieferland und Gesamtgewicht der Bestellung:",
+      "gross": "Die genannten Versandkosten sind Endpreise.",
+      "net": "Die genannten Versandkosten verstehen sich zuzüglich der gegebenenfalls anfallenden Umsatzsteuer; der Gesamtbetrag wird im Bestellvorgang ausgewiesen.",
+      "p2": "Die Lieferzeiten sind Richtwerte in Werktagen ab Zahlungseingang."
+    },
+    "table": {
+      "caption": "Versandtarife",
+      "method": "Versandart",
+      "countries": "Lieferländer",
+      "weight": "Gewicht",
+      "price": "Versandkosten",
+      "delivery": "Lieferzeit",
+      "allCountries": "Alle Lieferländer",
+      "weightAny": "jedes Gewicht",
+      "weightUpTo": "bis {max}",
+      "weightFrom": "ab {min}",
+      "weightRange": "{min} bis {max}",
+      "free": "kostenlos",
+      "freeAbove": "kostenlos ab {amount} Bestellwert",
+      "days": "{days, plural, one {# Werktag} other {# Werktage}}",
+      "daysRange": "{min}–{max} Werktage",
+      "emptyTitle": "Derzeit keine Versandtarife veröffentlicht",
+      "emptyText": "Die Versandkosten für Ihre Bestellung werden im Bestellvorgang angezeigt, bevor Sie die Bestellung absenden."
+    },
+    "delivery": {
+      "title": "Versand und Zustellung",
+      "p1": "Ihre Bestellung wird in unserem Auftrag direkt vom Lager des jeweiligen Lieferanten versandt.",
+      "p2": "Enthält Ihre Bestellung Artikel verschiedener Lieferanten, kann sie in mehreren Sendungen eintreffen. Zusätzliche Versandkosten entstehen Ihnen dadurch nicht.",
+      "p3": "Sobald eine Sendung unterwegs ist, erhalten Sie eine Versandmitteilung per E-Mail – soweit verfügbar mit Sendungsnummer zur Nachverfolgung.",
+      "p4": "Sollte sich eine Lieferung verzögern oder ein Artikel nicht lieferbar sein, informieren wir Sie umgehend."
+    },
+    "customs": {
+      "title": "Zoll und Einfuhrabgaben",
+      "p1": "Bei Lieferungen innerhalb der Europäischen Union fallen für Sie keine Zölle oder Einfuhrabgaben an.",
+      "p2": "Für Gebiete mit steuerlichem oder zollrechtlichem Sonderstatus (zum Beispiel die Kanarischen Inseln, Ceuta, Melilla, Livigno oder die Åland-Inseln) können abweichende Regeln gelten. Bitte sprechen Sie uns vor einer Bestellung in solche Gebiete an."
+    },
+    "payment": {
+      "title": "Zahlungsarten",
+      "p1": "Sie bezahlen sicher über unseren Zahlungsdienstleister Stripe. Zur Verfügung stehen Kredit- und Debitkarten sowie die weiteren Zahlungsarten, die Ihnen auf der Zahlungsseite für Ihr Land angeboten werden.",
+      "p2": "Der Betrag wird mit Abschluss der Bestellung eingezogen. Alle Preise und Zahlungen lauten auf Euro.",
+      "p3": "Kartenzahlungen werden – soweit vorgeschrieben – durch eine starke Kundenauthentifizierung (z. B. 3-D Secure) Ihrer Bank bestätigt. Ihre Zahlungsdaten geben Sie ausschließlich bei Stripe ein; wir speichern keine Kartendaten.",
+      "p4": "Erstattungen, etwa nach einem Widerruf, erfolgen auf das ursprünglich verwendete Zahlungsmittel."
+    }
+  }
+}

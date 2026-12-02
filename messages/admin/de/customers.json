@@ -1,0 +1,83 @@
+{
+  "list": {
+    "metaTitle": "Kunden",
+    "title": "Kunden",
+    "description": "Registrierte Kundenkonten mit Bestellungen, Umsatz und offenen Anfragen.",
+    "filterLabel": "Kunden suchen",
+    "search": "Suche",
+    "searchPlaceholder": "Name oder E-Mail",
+    "filter": "Suchen",
+    "reset": "Zurücksetzen",
+    "emptyTitle": "Noch keine Kunden",
+    "emptyFiltered": "Kein Kunde passt zur Suche.",
+    "emptyText": "Registrierte Kundenkonten erscheinen hier.",
+    "unverified": "E-Mail nicht bestätigt",
+    "none": "–",
+    "guestOrders": "Zusätzlich {count, plural, one {# bezahlte Gastbestellung} other {# bezahlte Gastbestellungen}} ohne Kundenkonto (nicht in dieser Liste).",
+    "revenueHint": "Umsatz = bezahlte Bestellungen abzüglich Erstattungen, ohne stornierte und unbezahlte.",
+    "results": "{count, plural, =0 {Keine Kunden} one {# Kunde} other {# Kunden}}",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "pageOf": "Seite {page} von {pages}",
+    "columns": {
+      "customer": "Kunde",
+      "since": "Kunde seit",
+      "orders": "Bestellungen",
+      "revenue": "Umsatz",
+      "lastOrder": "Letzte Bestellung",
+      "tickets": "Offene Anfragen"
+    }
+  },
+  "detail": {
+    "metaTitle": "Kunde",
+    "back": "Kunden",
+    "profile": "Stammdaten",
+    "email": "E-Mail",
+    "name": "Name",
+    "noName": "nicht angegeben",
+    "since": "Kunde seit",
+    "verified": "E-Mail-Bestätigung",
+    "verifiedAt": "bestätigt am {date}",
+    "notVerified": "nicht bestätigt",
+    "language": "Sprache für E-Mails",
+    "preferredLanguage": "Gewählte Shop-Sprache",
+    "notChosen": "nicht gewählt",
+    "marketing": "Werbeeinwilligung",
+    "marketingSince": "erteilt am {date}",
+    "marketingNone": "keine",
+    "kpis": {
+      "revenue": "Umsatz",
+      "revenueHint": "bezahlt abzüglich Erstattungen",
+      "paidOrders": "Bezahlte Bestellungen",
+      "refunded": "Erstattet",
+      "openTickets": "Offene Anfragen"
+    },
+    "orders": "Bestellungen",
+    "ordersEmpty": "Keine Bestellungen.",
+    "tickets": "Anfragen",
+    "ticketsEmpty": "Keine Anfragen.",
+    "returns": "Retouren und Reklamationen",
+    "returnsEmpty": "Keine Retouren.",
+    "columns": {
+      "number": "Nummer",
+      "date": "Datum",
+      "status": "Status",
+      "total": "Summe",
+      "refunded": "Erstattet",
+      "subject": "Betreff",
+      "type": "Art",
+      "order": "Bestellung",
+      "lastActivity": "Letzte Aktivität"
+    },
+    "orderStatus": {
+      "pending_payment": "Wartet auf Zahlung",
+      "paid": "Bezahlt",
+      "processing": "In Bearbeitung",
+      "shipped": "Versendet",
+      "delivered": "Zugestellt",
+      "cancelled": "Storniert",
+      "refunded": "Erstattet",
+      "partially_refunded": "Teilweise erstattet"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "filters": {
+    "title": "Filtros",
+    "titleCount": "Filtros ({count} activos)",
+    "category": "Categoría",
+    "allCategories": "Todas las categorías",
+    "price": "Precio",
+    "priceRange": "Precios de {min} a {max}",
+    "priceMin": "Desde (€)",
+    "priceMax": "Hasta (€)",
+    "availability": "Disponibilidad",
+    "inStock": "Solo disponibles",
+    "delivery": "Plazo de entrega",
+    "deliveryAny": "Cualquiera",
+    "deliveryUpTo": "Hasta {days, plural, one {# día} other {# días}}",
+    "deliveryNote": "Tiempo de preparación del proveedor más el envío más largo a los países de entrega.",
+    "apply": "Aplicar filtros",
+    "reset": "Quitar todos los filtros",
+    "active": "Filtros activos:",
+    "remove": "Quitar filtro",
+    "chipMin": "desde {price}",
+    "chipMax": "hasta {price}",
+    "empty": {
+      "title": "Ningún producto con estos filtros",
+      "text": "Amplía o quita algunos filtros para ver más productos."
+    }
+  },
+  "search": {
+    "corrected": "Sin resultados para «{original}». Se muestran resultados para «{corrected}»."
+  },
+  "compare": {
+    "title": "Comparar productos",
+    "description": "Compara hasta 4 productos. La lista solo se guarda en este navegador.",
+    "add": "Comparar",
+    "remove": "Quitar de la comparación",
+    "full": "Puedes comparar como máximo {max} productos. Quita uno primero.",
+    "view": "Ver comparación ({count})",
+    "loading": "Cargando la comparación…",
+    "empty": {
+      "title": "Aún no hay productos para comparar",
+      "text": "Añade productos con el botón «Comparar» en la página del producto.",
+      "cta": "Ver productos"
+    },
+    "unavailable": "{count, plural, one {# producto ya no está disponible y se oculta.} other {# productos ya no están disponibles y se ocultan.}}",
+    "caption": "Comparación de las características de los productos seleccionados",
+    "removeItem": "Quitar",
+    "rows": {
+      "price": "Precio",
+      "availability": "Disponibilidad",
+      "brand": "Marca",
+      "category": "Categoría",
+      "rating": "Valoraciones"
+    },
+    "fromPrice": "desde {price}",
+    "available": "Disponible",
+    "notAvailable": "No disponible actualmente",
+    "ratingLabel": "{average} de 5 estrellas, {count} valoraciones",
+    "noRating": "Aún sin valoraciones",
+    "clear": "Vaciar la comparación",
+    "noValue": "sin indicar"
+  },
+  "bestsellers": {
+    "title": "Los más vendidos",
+    "description": "Calculados únicamente a partir de los pedidos pagados de los últimos {days} días."
+  },
+  "offers": {
+    "title": "Ofertas",
+    "description": "Productos con precio rebajado respecto al precio anterior indicado.",
+    "empty": {
+      "title": "Ahora mismo no hay ofertas",
+      "text": "Vuelve más tarde: aquí aparecen los productos rebajados.",
+      "cta": "Volver al inicio"
+    }
+  },
+  "returnsInfo": {
+    "title": "Devoluciones y desistimiento",
+    "description": "Cómo devolver un artículo y cuándo recibes el reembolso.",
+    "period": {
+      "title": "{days} días para desistir",
+      "text": "Puedes desistir de la compra sin indicar el motivo en un plazo de {days} días desde el día en que tú, o un tercero que indiques, recibisteis la mercancía."
+    },
+    "steps": {
+      "title": "Cómo funciona",
+      "notify": {
+        "title": "Comunícanos el desistimiento",
+        "text": "Envíanos una declaración inequívoca en un plazo de {days} días, por ejemplo por correo electrónico o desde tu cuenta."
+      },
+      "send": {
+        "title": "Devuelve la mercancía",
+        "text": "Devuelve los artículos sin demora y, a más tardar, 14 días después de comunicarnos el desistimiento."
+      },
+      "refund": {
+        "title": "Recibe el reembolso",
+        "text": "Reembolsamos todos los pagos recibidos, incluidos los gastos de envío estándar, en un plazo de 14 días por el mismo medio de pago. Podemos retener el reembolso hasta recibir la mercancía o una prueba del envío."
+      }
+    },
+    "account": "Con una cuenta puedes gestionar pedidos y solicitudes en <link>tu cuenta</link>.",
+    "costs": {
+      "title": "Gastos de devolución",
+      "consumer": "Los costes directos de la devolución corren de tu cuenta.",
+      "seller": "Nosotros asumimos los gastos de devolución."
+    },
+    "address": {
+      "title": "Dirección de devolución",
+      "missing": "La dirección de devolución aún no está registrada. Contáctanos antes de enviar nada.",
+      "contact": "Preguntas sobre devoluciones:"
+    },
+    "defects": {
+      "title": "Artículos defectuosos",
+      "text": "Además del desistimiento, se aplica la garantía legal de conformidad de al menos 2 años. Comunícanos el defecto con una breve descripción, si es posible con una foto."
+    },
+    "legal": "Prevalece el texto completo de la <link>información sobre el desistimiento</link>, con el formulario modelo."
+  }
+}

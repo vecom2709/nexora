@@ -1,0 +1,411 @@
+{
+  "ui": {
+    "eyebrow": "Legal",
+    "updated": "Last updated: {date}",
+    "toc": "Contents",
+    "print": "Print",
+    "home": "Home",
+    "sectionLink": "Direct link to the section “{title}”",
+    "toTop": "Back to top",
+    "more": "More legal information",
+    "loading": "Loading the text…"
+  },
+  "labels": {
+    "address": "Address",
+    "vatNumber": "VAT number (Partita IVA)",
+    "codiceFiscale": "Tax code (Codice Fiscale)",
+    "rea": "REA (Italian Business Register)",
+    "pec": "PEC (certified email)",
+    "email": "Email",
+    "phone": "Phone",
+    "companyMissingTitle": "Seller details not yet provided",
+    "companyMissingText": "The seller’s details have not yet been entered for this shop."
+  },
+  "imprint": {
+    "title": "Legal notice",
+    "description": "Seller identification, contact details and information on consumer dispute resolution.",
+    "provider": {
+      "title": "Seller",
+      "p1": "Operator of the online shop {shop} and your contracting party for all orders (information pursuant to Art. 7 of Italian Legislative Decree 70/2003 and Art. 49 of the Italian Consumer Code):"
+    },
+    "contact": {
+      "title": "Contact",
+      "p1": "You can reach us quickly and directly through the following channels – including for complaints, questions about an order or to exercise your right of withdrawal:"
+    },
+    "additional": {
+      "title": "Further information"
+    },
+    "disputes": {
+      "title": "Consumer dispute resolution",
+      "p1": "If there is ever a problem with an order, please contact us first; we can usually find a solution together quickly.",
+      "p2": "Consumers may also initiate an alternative dispute resolution (ADR) procedure under Art. 141 et seq. of the Italian Consumer Code before one of the bodies included in the list kept by the Italian Ministry of Enterprise and Made in Italy. We have not committed in advance to take part in proceedings before any particular body and will consider participation case by case. Consumers resident in another EU Member State can contact the European Consumer Centre in their country (ECC-Net) free of charge for cross-border matters.",
+      "p3": "The European Commission’s Online Dispute Resolution platform (ODR platform) was discontinued by Regulation (EU) 2024/3228 with effect from 20 July 2025 and is no longer available."
+    },
+    "content": {
+      "title": "Content and copyright",
+      "p1": "The texts, images and design of this shop are protected by copyright. Any use beyond private use requires our prior consent or that of the respective rights holders.",
+      "p2": "We prepare product images and descriptions with the greatest care. Minor differences in appearance – in colours, for example, due to different screen settings – cannot be ruled out entirely; your statutory rights remain unaffected."
+    }
+  },
+  "terms": {
+    "title": "Terms and conditions of sale",
+    "description": "The terms that apply to orders in our online shop: conclusion of the contract, prices, payment, delivery, legal guarantee and governing law.",
+    "scope": {
+      "title": "Scope and contracting parties",
+      "p1": "These terms and conditions apply to all orders placed through the online shop {shop}. Your contracting party is the seller named in the <imprint>legal notice</imprint> (hereinafter the “seller” or “we”).",
+      "p2": "A consumer is any natural person acting for purposes outside their trade, business, craft or profession (Art. 3 of the Italian Consumer Code). The consumer protection provisions of these terms – in particular the right of withdrawal and the legal guarantee of conformity – apply to consumers only. For business customers, the terms otherwise apply accordingly.",
+      "p3": "The version published on this page at the time of the order applies. Any differing terms of the customer do not become part of the contract unless we expressly agree to them."
+    },
+    "contract": {
+      "title": "Conclusion of the contract",
+      "p1": "The presentation of products in the shop is not a legally binding offer but an invitation to place an order.",
+      "p2": "An order is placed in the following steps:",
+      "steps": {
+        "cart": "You add the products you want to the cart.",
+        "data": "You enter your contact details and your billing and delivery addresses.",
+        "shipping": "You choose the shipping method; shipping costs, taxes and the total price are displayed.",
+        "review": "You check all details in the order summary, correct them if necessary and accept these terms and the withdrawal policy.",
+        "pay": "By clicking the button to place an order with an obligation to pay, you submit a binding offer and are redirected to the secure payment page."
+      },
+      "p3": "Until you submit the order, you can review and correct your entries at any time by going back from the order summary or changing the cart.",
+      "p4": "The contract is concluded when, after successful payment, we confirm your order by email (order confirmation). This email contains the details of your order on a durable medium.",
+      "p5": "If payment is not completed within {timeoutMinutes} minutes of submitting the order, the order is cancelled automatically; in that case no contract is concluded and reserved goods are released again.",
+      "p6": "The contract may be concluded in Italian, German, English, French or Spanish; the language in which you place the order is decisive.",
+      "p7": "We store the order data. You receive it with the order confirmation and – as a registered customer – can view it at any time in your <account>account</account>. You can access, save and print these terms on this page at any time."
+    },
+    "prices": {
+      "title": "Prices and taxes",
+      "ordinarioGross": "All prices are final prices in euros and include statutory value added tax (VAT).",
+      "ordinarioNet": "All prices are in euros and exclude statutory value added tax (VAT). The VAT and the total price including all taxes are shown during checkout before you submit the order.",
+      "forfettarioGross": "All prices are final prices in euros. The seller operates under the Italian flat-rate tax scheme (regime forfettario, Art. 1(54)–(89) of Law No. 190/2014); no VAT is therefore charged or shown on sales that are taxable in Italy.",
+      "forfettarioNet": "All prices are in euros. The seller operates under the Italian flat-rate tax scheme (regime forfettario, Art. 1(54)–(89) of Law No. 190/2014); no VAT is therefore charged on sales that are taxable in Italy. Where VAT of the country of destination is due on a delivery to another Member State, it is shown together with the total price during checkout before you submit the order.",
+      "oss": "For deliveries to consumers in other EU Member States, the VAT of the country of destination is charged and remitted through the One-Stop Shop (OSS) scheme. The total price shown during checkout is decisive.",
+      "ossThreshold": "Deliveries to consumers in other EU Member States are taxed in Italy as long as the EU-wide distance selling threshold of {ossThreshold} per calendar year has not been exceeded. Once the threshold is exceeded, the VAT of the country of destination is charged. The total price shown during checkout is decisive.",
+      "business": "No Italian VAT is charged on deliveries to businesses in other EU Member States that hold a valid VAT identification number confirmed through the VIES system; the tax is owed by the recipient (reverse charge).",
+      "shipping": "Shipping costs are charged in addition. They depend on the country of delivery and weight, are listed under <shipping>Shipping and payment</shipping> and are displayed in the cart and during checkout before you submit the order.",
+      "invoice": "Once payment has been received, we provide you electronically with the receipt or invoice required by law."
+    },
+    "payment": {
+      "title": "Payment",
+      "p1": "Payment is processed by the payment service provider Stripe (Stripe Payments Europe, Ltd., Ireland). You can pay by credit or debit card and by the other payment methods offered for your country on the payment page.",
+      "p2": "The purchase price is due on completion of the order and is collected immediately via the chosen payment method. We do not charge any additional fee for the use of payment methods.",
+      "p3": "You enter your payment details exclusively on the payment service provider’s page; we neither receive nor store card details."
+    },
+    "delivery": {
+      "title": "Delivery",
+      "p1": "We deliver to the countries listed under <shipping>Shipping and payment</shipping>, to the delivery address you provide.",
+      "p2": "The goods are shipped to you on our behalf directly from the warehouse of the relevant supplier. If an order contains items from different suppliers, it may arrive in several separate shipments; this does not result in additional shipping costs for you.",
+      "p3": "Estimated delivery times are stated for each shipping method and run from receipt of payment. Unless otherwise stated, we deliver no later than 30 days after conclusion of the contract (Art. 61 of the Italian Consumer Code).",
+      "p4": "If, exceptionally, an item ordered is not available, we will inform you without delay and promptly refund any payment already made for that item.",
+      "p5": "For consumers, the risk of loss of or damage to the goods passes only when you, or a third party indicated by you other than the carrier, have acquired physical possession of the goods.",
+      "p6": "Please check the parcel on receipt and report any visible transport damage to us as soon as possible. This helps us assert claims against the carrier; your statutory rights do not depend on it."
+    },
+    "retention": {
+      "title": "Retention of title",
+      "p1": "The goods delivered remain our property until the purchase price has been paid in full."
+    },
+    "withdrawal": {
+      "title": "Right of withdrawal",
+      "p1": "Consumers have a right of withdrawal of {days} days. The conditions, exceptions and effects, as well as the model withdrawal form, are set out in the <withdrawal>withdrawal policy</withdrawal>."
+    },
+    "warranty": {
+      "title": "Legal guarantee of conformity",
+      "p1": "Consumers benefit from the legal guarantee of conformity under Art. 128 et seq. of the Italian Consumer Code. We are liable for any lack of conformity that exists at the time of delivery and becomes apparent within two years of delivery.",
+      "p2": "In the event of a lack of conformity you may, at your choice, require repair or replacement free of charge, unless the remedy chosen is impossible or disproportionate. Subject to the statutory conditions, you may instead obtain a proportionate price reduction or terminate the contract.",
+      "p3": "Any lack of conformity that becomes apparent within one year of delivery is presumed to have existed at the time of delivery, unless this is incompatible with the nature of the goods or of the lack of conformity. Your claims become time-barred 26 months after delivery.",
+      "p4": "To assert your rights, please contact us with the order number and a brief description of the defect (contact details in the <imprint>legal notice</imprint>). Any manufacturer’s commercial guarantee applies in addition to, and does not restrict, the legal guarantee.",
+      "p5": "For business customers, Art. 1490 et seq. of the Italian Civil Code apply: defects must be reported within eight days of discovery, and claims become time-barred one year after delivery."
+    },
+    "liability": {
+      "title": "Liability",
+      "p1": "We are liable without limitation for intent and gross negligence, for injury to life, body or health, and in all cases in which liability is mandatory by law, in particular under product liability rules.",
+      "p2": "Otherwise, to the extent permitted by law, our liability is limited to the damage foreseeable when the contract was concluded. The rights of consumers under the Italian Consumer Code remain unaffected in every case.",
+      "p3": "We are not liable for delays or failures caused by events beyond our control (force majeure); in such a case we will inform you without delay."
+    },
+    "disputes": {
+      "title": "Complaints and dispute resolution",
+      "p1": "Please send complaints to the contact details given in the <imprint>legal notice</imprint>. We will reply as quickly as possible.",
+      "p2": "Consumers may initiate an alternative dispute resolution (ADR) procedure under Art. 141 et seq. of the Italian Consumer Code before one of the bodies included in the list kept by the Italian Ministry of Enterprise and Made in Italy. We have not committed in advance to take part in proceedings before any particular body and will consider participation case by case. The right to bring proceedings before the ordinary courts remains unaffected.",
+      "p3": "The European Commission’s Online Dispute Resolution platform (ODR platform) was discontinued with effect from 20 July 2025."
+    },
+    "law": {
+      "title": "Governing law and jurisdiction",
+      "p1": "Italian law applies, to the exclusion of the United Nations Convention on Contracts for the International Sale of Goods (CISG).",
+      "p2": "For consumers, this choice of law does not deprive them of the protection afforded by the mandatory provisions of the country in which they have their habitual residence (Art. 6 of Regulation (EC) No 593/2008).",
+      "p3": "For disputes with consumers, the court of the consumer’s place of residence or elected domicile has jurisdiction (Art. 66-bis of the Italian Consumer Code); consumers resident in another EU Member State may also bring proceedings before the courts of their country of residence. For disputes with business customers, the court at the seller’s registered office has jurisdiction."
+    },
+    "final": {
+      "title": "Final provisions",
+      "p1": "Should any provision of these terms be invalid, the validity of the remaining provisions is not affected; the statutory rules apply in place of the invalid provision.",
+      "p2": "We may amend these terms for the future. The version published at the time of your order always applies to that order."
+    }
+  },
+  "withdrawal": {
+    "title": "Right of withdrawal",
+    "description": "Your right of withdrawal as a consumer: period, how to exercise it, effects, exceptions and the model withdrawal form.",
+    "intro": "The following right of withdrawal applies to consumers, that is, natural persons who order for purposes outside their trade, business or profession (Art. 52 et seq. of the Italian Consumer Code, Directive 2011/83/EU).",
+    "right": {
+      "title": "Right of withdrawal",
+      "p1": "You have the right to withdraw from this contract within {days} days without giving any reason.",
+      "p2": "The withdrawal period will expire after {days} days from the day on which you acquire, or a third party other than the carrier and indicated by you acquires, physical possession of the goods. In the case of a contract relating to multiple goods ordered in one order and delivered separately, the period runs from the day on which you acquire, or a third party other than the carrier and indicated by you acquires, physical possession of the last good.",
+      "p3": "To exercise the right of withdrawal, you must inform us of your decision to withdraw from this contract by an unequivocal statement (e.g. a letter sent by post or an email).",
+      "p4": "You may use the model withdrawal form below, but it is not obligatory.",
+      "p5": "To meet the withdrawal deadline, it is sufficient for you to send your communication concerning your exercise of the right of withdrawal before the withdrawal period has expired."
+    },
+    "consequences": {
+      "title": "Effects of withdrawal",
+      "p1": "If you withdraw from this contract, we shall reimburse to you all payments received from you, including the costs of delivery (with the exception of the supplementary costs resulting from your choice of a type of delivery other than the least expensive type of standard delivery offered by us), without undue delay and in any event not later than fourteen days from the day on which we are informed about your decision to withdraw from this contract. We will carry out such reimbursement using the same means of payment as you used for the initial transaction, unless you have expressly agreed otherwise; in any event, you will not incur any fees as a result of such reimbursement.",
+      "p2": "We may withhold reimbursement until we have received the goods back or you have supplied evidence of having sent back the goods, whichever is the earliest.",
+      "returnWithAddress": "You shall send back the goods or hand them over to our address stated above – unless, after receiving your withdrawal, we give you a different return address (for example the supplier’s warehouse) – without undue delay and in any event not later than fourteen days from the day on which you communicate your withdrawal from this contract to us. The deadline is met if you send back the goods before the period of fourteen days has expired.",
+      "returnWithoutAddress": "You shall send back the goods or hand them over to the return address we give you after receiving your withdrawal, without undue delay and in any event not later than fourteen days from the day on which you communicate your withdrawal from this contract to us. The deadline is met if you send back the goods before the period of fourteen days has expired.",
+      "costsConsumer": "You will have to bear the direct cost of returning the goods.",
+      "costsSeller": "We will bear the cost of returning the goods.",
+      "p3": "You are only liable for any diminished value of the goods resulting from handling other than what is necessary to establish the nature, characteristics and functioning of the goods."
+    },
+    "exceptions": {
+      "title": "Exceptions to the right of withdrawal",
+      "p1": "Under Art. 59 of the Italian Consumer Code, the right of withdrawal does not apply, among other things, to contracts for",
+      "items": {
+        "custom": "the supply of goods made to the consumer’s specifications or clearly personalised;",
+        "perishable": "the supply of goods which are liable to deteriorate or expire rapidly;",
+        "sealedHygiene": "the supply of sealed goods which are not suitable for return due to health protection or hygiene reasons and were unsealed after delivery;",
+        "mixed": "the supply of goods which are, after delivery, according to their nature, inseparably mixed with other items;",
+        "sealedMedia": "the supply of sealed audio or sealed video recordings or sealed computer software which were unsealed after delivery;",
+        "press": "the supply of newspapers, periodicals or magazines, with the exception of subscription contracts."
+      },
+      "p2": "If one of these exceptions applies to an item, we point this out before you submit the order."
+    },
+    "form": {
+      "title": "Model withdrawal form",
+      "p1": "Complete and return this form only if you wish to withdraw from the contract."
+    },
+    "formFields": {
+      "heading": "Withdrawal form",
+      "to": "To",
+      "statement": "I/We (*) hereby give notice that I/We (*) withdraw from my/our (*) contract of sale of the following goods (*):",
+      "ordered": "Ordered on (*)",
+      "received": "Received on (*)",
+      "name": "Name of consumer(s)",
+      "address": "Address of consumer(s)",
+      "signature": "Signature of consumer(s) (only if this form is notified on paper)",
+      "date": "Date",
+      "footnote": "(*) Delete as appropriate."
+    },
+    "warranty": {
+      "title": "Your legal guarantee remains in place",
+      "p1": "Irrespective of the right of withdrawal, you benefit from the two-year legal guarantee of conformity. Details can be found in the <terms>terms and conditions of sale</terms>."
+    }
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "description": "Which personal data this shop processes, for what purposes and for how long – and what rights you have.",
+    "intro": "In this policy we inform you, in accordance with Art. 13 and 14 of Regulation (EU) 2016/679 (General Data Protection Regulation, GDPR) and the Italian Data Protection Code (Legislative Decree 196/2003), how we process your personal data when you visit this shop and place an order with us.",
+    "controller": {
+      "title": "Controller",
+      "p1": "The controller responsible for data processing is the operator of this shop:",
+      "p2": "For all data protection matters – including the exercise of your rights – you can reach us using the contact details given in the <imprint>legal notice</imprint>."
+    },
+    "principles": {
+      "title": "The essentials in brief",
+      "p1": "We process only the data needed to operate the shop, handle your order and comply with legal obligations.",
+      "p2": "This shop uses no analytics or tracking tools, no advertising cookies, no social media plug-ins and no externally loaded fonts. All page content is delivered from our own server; no profile of your browsing behaviour is created."
+    },
+    "server": {
+      "title": "Visiting the shop",
+      "p1": "Each time a page is requested, our server processes technically necessary connection data: IP address, date and time, the address requested and information about your browser and operating system. Without this data the page cannot be delivered to your device.",
+      "p2": "To protect against misuse (such as automated login attempts), we briefly count requests to login, order and form functions per IP address; these counters are deleted after about one day at the latest.",
+      "p3": "The legal basis is our legitimate interest in operating the shop securely and reliably (Art. 6(1)(f) GDPR)."
+    },
+    "cookies": {
+      "title": "Cookies and local storage",
+      "p1": "We use only technically necessary cookies. Their sole purpose is to provide the service you have requested; no consent is required for them (Art. 122 of Legislative Decree 196/2003).",
+      "p2": "You can delete or block cookies in your browser settings. The cart and login will then no longer work, however."
+    },
+    "cookieTable": {
+      "caption": "Cookies and local storage entries used",
+      "name": "Name",
+      "purpose": "Purpose",
+      "duration": "Storage period",
+      "cart": {
+        "purpose": "Links the cart to your browser.",
+        "duration": "30 days"
+      },
+      "session": {
+        "purpose": "Keeps you signed in to your account after login.",
+        "duration": "Until you sign out; expires after 30 days without activity and after 180 days at the latest"
+      },
+      "wishlist": {
+        "purpose": "Links the wishlist to your browser without a customer account. It is only set when you save a product (a function you requested); after you sign in, the list is moved to your account.",
+        "duration": "180 days"
+      },
+      "locale": {
+        "purpose": "Remembers the language you have chosen.",
+        "duration": "Until you close the browser"
+      },
+      "theme": {
+        "purpose": "Remembers the appearance you have chosen (light or dark); only set if you change the appearance.",
+        "duration": "1 year"
+      },
+      "notice": {
+        "purpose": "Entry in your browser’s local storage (not a cookie): remembers that you have closed the cookie notice. It is not transmitted to us.",
+        "duration": "Until you delete it in your browser"
+      },
+      "compare": {
+        "purpose": "Entry in your browser's local storage (not a cookie): remembers up to 4 products to compare. The product IDs are only transmitted to us when you open the comparison page.",
+        "duration": "Until you clear the comparison or delete it in your browser"
+      }
+    },
+    "orders": {
+      "title": "Orders",
+      "p1": "When you place an order, we process your name, email address, billing and delivery addresses, your phone number where provided, the items ordered, your messages about the order and the payment and delivery status. For orders from businesses, we also process the company name, VAT identification number and – for Italian electronic invoicing – the tax code (Codice Fiscale), recipient code (SdI) or PEC address.",
+      "p2": "We also record when you accepted the terms and conditions and the withdrawal policy. You can check the status of your order through a personal link contained in the order confirmation.",
+      "p3": "The legal bases are the performance of the contract of sale (Art. 6(1)(b) GDPR) and our legal obligations, in particular regarding invoicing and bookkeeping (Art. 6(1)(c) GDPR)."
+    },
+    "account": {
+      "title": "Customer account",
+      "p1": "If you create a customer account, we store your email address, name, language, saved addresses and your password – the latter exclusively as a non-reversible hash. To confirm your email address and to reset your password, we send messages containing single-use links of limited validity.",
+      "p2": "For security reasons we record the time, IP address and browser identifier of each login so that you can view and end your active sessions; security-relevant events such as logins and password changes are logged.",
+      "p3": "The legal bases are the provision of the account at your request (Art. 6(1)(b) GDPR) and our legitimate interest in the security of accounts (Art. 6(1)(f) GDPR). You will receive promotional emails only if you have given your express consent (Art. 6(1)(a) GDPR); you can withdraw this consent at any time in your account."
+    },
+    "payment": {
+      "title": "Payment via Stripe",
+      "p1": "Payments are processed by Stripe Payments Europe, Ltd., 1 Grand Canal Street Lower, Grand Canal Dock, Dublin, Ireland. To pay, you are redirected to Stripe’s payment page. We transmit your email address, the order number, the items ordered and the amount to Stripe.",
+      "p2": "You enter card and other payment details exclusively with Stripe; we do not receive them. Stripe informs us only of the outcome of the payment, the payment method used and a transaction identifier.",
+      "p3": "The legal basis is the performance of the contract (Art. 6(1)(b) GDPR). Stripe also processes your data as an independent controller, among other things for fraud prevention and to comply with its own legal obligations; details can be found in Stripe’s privacy policy."
+    },
+    "fulfilment": {
+      "title": "Delivery by suppliers and carriers",
+      "p1": "The goods are shipped directly by our suppliers. For this purpose we pass on your name, delivery address, the items ordered and – where needed for delivery – your phone number or email address to the relevant supplier and the carrier commissioned.",
+      "p2": "The legal basis is the performance of the contract (Art. 6(1)(b) GDPR). The recipients may use the data only to deliver your order."
+    },
+    "email": {
+      "title": "Emails",
+      "p1": "We send you the emails needed for your order and account: order confirmation, shipping notification, invoice, refund notification and messages to confirm your email address and reset your password. They are sent through an email service provider (SMTP) that transmits the messages on our behalf; we keep a log of the messages sent.",
+      "p2": "If you write to us by email, we process the information you provide in order to deal with your request (Art. 6(1)(b) or (f) GDPR)."
+    },
+    "vatCheck": {
+      "title": "VAT number validation",
+      "p1": "If a business provides a VAT identification number, we check its validity through the European Commission’s VAT Information Exchange System (VIES) and transmit the number for that purpose. We are required to do so under tax law (Art. 6(1)(c) GDPR)."
+    },
+    "recipients": {
+      "title": "Recipients of the data",
+      "p1": "Your data is disclosed only to parties that need it for the purposes stated:",
+      "items": {
+        "hosting": "the hosting provider on whose servers the shop and database are operated (processor under Art. 28 GDPR);",
+        "email": "the email service provider that sends the messages (processor);",
+        "stripe": "Stripe as payment service provider;",
+        "suppliers": "the suppliers that ship your order;",
+        "carriers": "the parcel and transport services that deliver your order;",
+        "advisors": "our tax and accounting adviser (commercialista), where needed for bookkeeping and tax returns;",
+        "authorities": "public authorities where we are legally obliged to do so – in particular the Italian tax authorities, to which electronic invoices are transmitted via the Sistema di Interscambio."
+      },
+      "p2": "We do not sell your data or pass it on to third parties for advertising purposes."
+    },
+    "thirdCountries": {
+      "title": "Transfers to third countries",
+      "p1": "As a rule, we process your data within the European Union or the European Economic Area. Stripe may transfer data to affiliated companies in the United States; this takes place on the basis of the adequacy decision for the EU-US Data Privacy Framework or the European Commission’s standard contractual clauses.",
+      "p2": "If a supplier or carrier is established outside the European Economic Area, we transfer only the data needed to deliver your order, because this is necessary for the performance of the contract with you (Art. 49(1)(b) GDPR), or on the basis of appropriate safeguards under Art. 46 GDPR."
+    },
+    "retention": {
+      "title": "Storage period",
+      "p1": "We store your data only for as long as is necessary for the respective purpose or as statutory retention obligations require:",
+      "items": {
+        "accounting": "orders, invoices and accounting records: ten years (Art. 2220 of the Italian Civil Code and tax law);",
+        "account": "customer account and saved addresses: until the account is deleted;",
+        "erasure": "when the account is deleted, your account data is anonymised and addresses, sessions and carts are deleted; orders and invoices are kept for the statutory retention period but are no longer linked to an account;",
+        "carts": "carts without an order: 30 days after the last change;",
+        "sessions": "login sessions: until you sign out or they expire;",
+        "technical": "counters used to protect against misuse: about one day at most."
+      }
+    },
+    "rights": {
+      "title": "Your rights",
+      "p1": "Under the GDPR you have the following rights:",
+      "items": {
+        "access": "access to the data stored about you (Art. 15);",
+        "rectification": "rectification of inaccurate data (Art. 16);",
+        "erasure": "erasure, unless a statutory retention obligation prevents it (Art. 17);",
+        "restriction": "restriction of processing (Art. 18);",
+        "portability": "data portability – receiving your data in a structured, machine-readable format (Art. 20);",
+        "objection": "objection to processing based on our legitimate interest (Art. 21)."
+      },
+      "p2": "As a registered customer you can correct your data, download an export of your data and request the deletion of your account in your <account>account</account>.",
+      "p3": "You can also contact us at any time; we will respond to your request within one month. Any consent given can be withdrawn at any time with effect for the future."
+    },
+    "complaint": {
+      "title": "Right to lodge a complaint",
+      "p1": "If you believe that the processing of your data infringes data protection law, you can lodge a complaint with the Italian data protection authority: Garante per la protezione dei dati personali, Piazza Venezia 11, 00187 Rome, Italy – www.garanteprivacy.it.",
+      "p2": "Alternatively, you can contact the supervisory authority of the Member State in which you live or work."
+    },
+    "obligation": {
+      "title": "Whether you must provide data",
+      "p1": "The details marked as mandatory during checkout are necessary to conclude and perform the contract of sale; without them we cannot carry out your order.",
+      "p2": "No automated decision-making, including profiling, within the meaning of Art. 22 GDPR takes place."
+    },
+    "security": {
+      "title": "Security",
+      "p1": "The connection to this shop is encrypted (TLS). Passwords and access tokens for the session, cart and order status are stored exclusively as hashes; only authorised persons with personal, secured access can access customer data."
+    },
+    "changes": {
+      "title": "Changes to this policy",
+      "p1": "We update this policy when the shop or the legal situation changes. The version published here, with the date shown above, applies."
+    }
+  },
+  "shippingPayment": {
+    "title": "Shipping and payment",
+    "description": "Delivery countries, shipping costs, delivery times and payment methods at a glance.",
+    "intro": "Here you will find the delivery countries, shipping rates and payment methods currently in force. The shipping costs that apply to your order are shown in the cart and during checkout before you submit the order.",
+    "countries": {
+      "title": "Delivery countries",
+      "p1": "We deliver to addresses in the following countries:",
+      "p2": "Deliveries to other countries are not currently possible.",
+      "emptyTitle": "No delivery countries at present",
+      "emptyText": "No delivery countries are enabled at the moment."
+    },
+    "rates": {
+      "title": "Shipping costs and delivery times",
+      "p1": "Shipping costs depend on the delivery country and the total weight of the order:",
+      "gross": "The shipping costs stated are final prices.",
+      "net": "The shipping costs stated exclude any VAT that may be due; the total amount is shown during checkout.",
+      "p2": "Delivery times are estimates in working days from receipt of payment."
+    },
+    "table": {
+      "caption": "Shipping rates",
+      "method": "Shipping method",
+      "countries": "Delivery countries",
+      "weight": "Weight",
+      "price": "Shipping cost",
+      "delivery": "Delivery time",
+      "allCountries": "All delivery countries",
+      "weightAny": "any weight",
+      "weightUpTo": "up to {max}",
+      "weightFrom": "from {min}",
+      "weightRange": "{min} to {max}",
+      "free": "free",
+      "freeAbove": "free for orders of {amount} or more",
+      "days": "{days, plural, one {# working day} other {# working days}}",
+      "daysRange": "{min}–{max} working days",
+      "emptyTitle": "No shipping rates published at present",
+      "emptyText": "The shipping costs for your order are shown during checkout before you submit the order."
+    },
+    "delivery": {
+      "title": "Dispatch and delivery",
+      "p1": "Your order is shipped on our behalf directly from the warehouse of the relevant supplier.",
+      "p2": "If your order contains items from different suppliers, it may arrive in several shipments. This does not result in additional shipping costs for you.",
+      "p3": "As soon as a shipment is on its way, you will receive a shipping notification by email – with a tracking number where available.",
+      "p4": "If a delivery is delayed or an item is unavailable, we will let you know promptly."
+    },
+    "customs": {
+      "title": "Customs and import duties",
+      "p1": "For deliveries within the European Union, you do not have to pay any customs or import duties.",
+      "p2": "Different rules may apply to territories with a special tax or customs status (for example the Canary Islands, Ceuta, Melilla, Livigno or the Åland Islands). Please contact us before ordering to such territories."
+    },
+    "payment": {
+      "title": "Payment methods",
+      "p1": "You pay securely through our payment service provider Stripe. You can pay by credit or debit card and by the other payment methods offered for your country on the payment page.",
+      "p2": "The amount is collected on completion of the order. All prices and payments are in euros.",
+      "p3": "Where required, card payments are confirmed by your bank’s strong customer authentication (for example 3-D Secure). You enter your payment details exclusively with Stripe; we do not store card details.",
+      "p4": "Refunds, for example after a withdrawal, are made to the means of payment originally used."
+    }
+  }
+}

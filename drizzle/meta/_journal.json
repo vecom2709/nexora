@@ -8,6 +8,41 @@
       "when": 1796068527568,
       "tag": "0000_init",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796071258848,
+      "tag": "0001_integration",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796148728914,
+      "tag": "0002_indexes",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796173207327,
+      "tag": "0003_nexora",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796179914801,
+      "tag": "0004_nexora_integration",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796196688338,
+      "tag": "0005_price_history",
+      "breakpoints": true
     }
   ]
 }

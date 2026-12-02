@@ -1,0 +1,39 @@
+{
+  "newsletter": {
+    "metaTitle": "Newsletter",
+    "eyebrow": "Newsletter",
+    "title": "Neuigkeiten und Angebote per E-Mail",
+    "intro": "Melden Sie sich an, um Neuigkeiten zu Produkten und Angebote zu erhalten. Sie bekommen zuerst eine E-Mail, mit der Sie die Anmeldung bestätigen (Double-Opt-in).",
+    "emailLabel": "E-Mail-Adresse",
+    "consentLabel": "Ich willige ein, Werbung per E-Mail zu erhalten. Ich kann die Einwilligung jederzeit über den Link in jeder E-Mail widerrufen.",
+    "privacyHint": "Informationen zur Datenverarbeitung:",
+    "privacyLink": "Datenschutzerklärung",
+    "submit": "Anmelden",
+    "successTitle": "Bitte prüfen Sie Ihr Postfach",
+    "successText": "Wenn die Adresse gültig ist, haben wir Ihnen eine E-Mail mit einem Bestätigungslink geschickt. Die Anmeldung gilt erst nach der Bestätigung.",
+    "honeypot": "Dieses Feld bitte leer lassen"
+  },
+  "confirm": {
+    "metaTitle": "Anmeldung bestätigen",
+    "title": "Anmeldung bestätigen",
+    "intro": "Bitte bestätigen Sie, dass Sie Werbung per E-Mail erhalten möchten.",
+    "button": "Anmeldung bestätigen",
+    "successTitle": "Anmeldung bestätigt",
+    "successText": "Vielen Dank! Ab jetzt erhalten Sie unsere E-Mails. Sie können sich jederzeit über den Link in jeder E-Mail abmelden.",
+    "missingTitle": "Ungültiger Link",
+    "missingText": "Der Bestätigungslink ist unvollständig. Öffnen Sie den Link direkt aus der E-Mail oder melden Sie sich erneut an.",
+    "newsletterLink": "Zur Anmeldung",
+    "homeLink": "Zurück zum Shop"
+  },
+  "unsubscribe": {
+    "metaTitle": "Abmelden",
+    "title": "Vom Newsletter abmelden",
+    "intro": "Sie erhalten danach keine Werbung mehr per E-Mail. E-Mails zu Ihren Bestellungen bekommen Sie weiterhin.",
+    "button": "Abmelden",
+    "successTitle": "Abmeldung erfolgt",
+    "successText": "Ihr Widerruf ist gespeichert. Sie erhalten keine Werbung mehr per E-Mail.",
+    "missingTitle": "Ungültiger Link",
+    "missingText": "Der Abmeldelink ist unvollständig. Öffnen Sie den Link direkt aus der zuletzt erhaltenen E-Mail.",
+    "homeLink": "Zurück zum Shop"
+  }
+}

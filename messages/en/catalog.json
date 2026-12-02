@@ -1,0 +1,114 @@
+{
+  "filters": {
+    "title": "Filters",
+    "titleCount": "Filters ({count} active)",
+    "category": "Category",
+    "allCategories": "All categories",
+    "price": "Price",
+    "priceRange": "Prices from {min} to {max}",
+    "priceMin": "From (€)",
+    "priceMax": "To (€)",
+    "availability": "Availability",
+    "inStock": "Available only",
+    "delivery": "Delivery time",
+    "deliveryAny": "Any",
+    "deliveryUpTo": "Up to {days, plural, one {# day} other {# days}}",
+    "deliveryNote": "Supplier processing time plus the longest shipping time to our delivery countries.",
+    "apply": "Apply filters",
+    "reset": "Clear all filters",
+    "active": "Active filters:",
+    "remove": "Remove filter",
+    "chipMin": "from {price}",
+    "chipMax": "up to {price}",
+    "empty": {
+      "title": "No products match these filters",
+      "text": "Loosen or remove some filters to see more products."
+    }
+  },
+  "search": {
+    "corrected": "No results for “{original}”. Showing results for “{corrected}”."
+  },
+  "compare": {
+    "title": "Product comparison",
+    "description": "Compare up to 4 products. The list is stored only in this browser.",
+    "add": "Compare",
+    "remove": "Remove from comparison",
+    "full": "You can compare up to {max} products. Remove one first.",
+    "view": "View comparison ({count})",
+    "loading": "Loading comparison…",
+    "empty": {
+      "title": "Nothing to compare yet",
+      "text": "Add products with the “Compare” button on a product page.",
+      "cta": "Browse products"
+    },
+    "unavailable": "{count, plural, one {# product is no longer available and is hidden.} other {# products are no longer available and are hidden.}}",
+    "caption": "Comparison of the selected products' features",
+    "removeItem": "Remove",
+    "rows": {
+      "price": "Price",
+      "availability": "Availability",
+      "brand": "Brand",
+      "category": "Category",
+      "rating": "Reviews"
+    },
+    "fromPrice": "from {price}",
+    "available": "Available",
+    "notAvailable": "Currently unavailable",
+    "ratingLabel": "{average} out of 5 stars, {count} reviews",
+    "noRating": "No reviews yet",
+    "clear": "Clear comparison",
+    "noValue": "not specified"
+  },
+  "bestsellers": {
+    "title": "Bestsellers",
+    "description": "Based solely on paid orders from the last {days} days."
+  },
+  "offers": {
+    "title": "Deals",
+    "description": "Products reduced from their stated previous price.",
+    "empty": {
+      "title": "No deals right now",
+      "text": "Check back later – reduced products appear here.",
+      "cta": "Back to home"
+    }
+  },
+  "returnsInfo": {
+    "title": "Returns and withdrawal",
+    "description": "How to return an item and when you get your money back.",
+    "period": {
+      "title": "{days}-day right of withdrawal",
+      "text": "You can withdraw from the purchase without giving a reason within {days} days of the day you, or a third party you named, received the goods."
+    },
+    "steps": {
+      "title": "How it works",
+      "notify": {
+        "title": "Tell us you are withdrawing",
+        "text": "Send us a clear statement within {days} days, for example by email or from your account."
+      },
+      "send": {
+        "title": "Send the goods back",
+        "text": "Return the items without delay and no later than 14 days after telling us."
+      },
+      "refund": {
+        "title": "Get your refund",
+        "text": "We refund all payments received, including standard delivery costs, within 14 days using the same payment method. We may withhold the refund until we receive the goods or proof of return."
+      }
+    },
+    "account": "With an account you can manage orders and requests in <link>your account</link>.",
+    "costs": {
+      "title": "Return costs",
+      "consumer": "You bear the direct cost of returning the goods.",
+      "seller": "We cover the cost of returning the goods."
+    },
+    "address": {
+      "title": "Return address",
+      "missing": "The return address has not been entered yet. Please contact us before sending anything.",
+      "contact": "Questions about returns:"
+    },
+    "defects": {
+      "title": "Faulty items",
+      "text": "Independently of withdrawal, the statutory guarantee of conformity of at least 2 years applies. Report the defect to us with a short description, ideally with a photo."
+    },
+    "legal": "The full <link>withdrawal notice</link>, including the model form, is authoritative."
+  }
+}

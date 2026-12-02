@@ -1,0 +1,20 @@
+{
+  "button": {
+    "add": "Aggiungi ai preferiti",
+    "remove": "Rimuovi dai preferiti",
+    "added": "{name} è nei tuoi preferiti",
+    "removed": "{name} rimosso dai preferiti",
+    "view": "Vai ai preferiti"
+  },
+  "page": {
+    "title": "I miei preferiti",
+    "count": "{count, plural, one {# prodotto salvato} other {# prodotti salvati}}",
+    "guestHint": "Senza accesso la lista è salvata solo in questo browser. Accedi per ritrovarla su tutti i dispositivi: la riprendiamo automaticamente.",
+    "empty": {
+      "title": "La lista dei preferiti è vuota",
+      "text": "Salva i prodotti che ti interessano con il cuore nella pagina prodotto.",
+      "cta": "Scopri i prodotti"
+    },
+    "remove": "Rimuovi"
+  }
+}

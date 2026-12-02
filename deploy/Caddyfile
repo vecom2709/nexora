@@ -1,0 +1,37 @@
+# Caddy als Reverse Proxy mit automatischem HTTPS (Let's Encrypt).
+# SHOP_DOMAIN und ACME_EMAIL kommen aus der .env (siehe docker-compose.yml).
+#
+# Caddy setzt X-Forwarded-For, X-Forwarded-Host und X-Forwarded-Proto selbst und verwirft
+# gleichnamige Header, die ein Besucher mitschickt (solange keine trusted_proxies eingetragen sind).
+# Deshalb darf die Anwendung mit TRUST_PROXY=true diesen Headern vertrauen.
+#
+# HINWEIS: Bis zum ersten Lauf ungeprueft.
+# Syntaxpruefung: docker compose run --rm caddy caddy validate --config /etc/caddy/Caddyfile
+
+{
+	email {$ACME_EMAIL}
+}
+
+{$SHOP_DOMAIN} {
+	encode zstd gzip
+
+	# Der Cron-Endpunkt wird im Docker-Betrieb nicht gebraucht (der Worker laeuft als eigener Dienst)
+	# und ist deshalb von aussen gesperrt.
+	@cron path /api/cron /api/cron/*
+	respond @cron 404
+
+	# Obergrenze fuer hochgeladene Inhalte (Formulare, Feed-Dateien).
+	request_body {
+		max_size 10MB
+	}
+
+	reverse_proxy app:3000 {
+		# Antworten sofort weiterreichen (Streaming von React Server Components).
+		flush_interval -1
+	}
+
+	log {
+		output stdout
+		format json
+	}
+}
