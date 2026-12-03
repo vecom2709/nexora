@@ -478,6 +478,11 @@ gelöscht, die neuesten 7 bleiben immer). Ziel: Ordner `backups` im Projekt bzw.
 - Variante B täglich automatisch: als root `crontab -e` und eintragen
   `15 3 * * * cd /opt/shop && scripts/backup.sh docker >> /var/log/shop-backup.log 2>&1`.
 - Zu jeder Sicherung entsteht eine Prüfsummendatei (`.sha256`).
+- **Sicherung aus der Anwendung (Docker):** Der Worker legt jede Nacht ab 03:00 Uhr (Rom) eine
+  **Vollsicherung** im Volume `backups` an (`nexora-full-<Zeit>/`). Sie enthält den Datenbankabzug
+  (`nexora-db-<Zeit>.dump`) und – sobald Bilder hochgeladen wurden – die **Medienbibliothek**
+  (`nexora-files-<Zeit>.tar.gz` mit dem Ordner `media/`). Von Hand: Verwaltung → Datensicherung.
+  Auf den Host kopieren: `docker compose cp worker:/app/backups ./backups-container`.
 - **Nicht enthalten ist die `.env`.** Sie muss getrennt gesichert werden. Ohne `APP_SECRET` sind
   2FA-Geheimnisse aus der Sicherung nicht mehr nutzbar.
 - Die Sicherung enthält Kundendaten. Eine Kopie gehört **verschlüsselt außer Haus** (anderer Rechner,
@@ -495,6 +500,7 @@ oder einen neueren Programmstand bereitstellen.
 | A | Shop und Cron-Fenster beenden → `scripts/restore.sh pglite backups/shop-pglite-<Zeit>.tar.gz` → `npm run setup` → `npm start`. Der bisherige Stand wird nach `.data.vor-wiederherstellung-<Zeit>` verschoben, nicht gelöscht. |
 | B | `scripts/restore.sh docker backups/shop-db-<Zeit>.dump` (stoppt `app` und `worker` selbst) → `docker compose up -d` (Migration läuft automatisch). |
 | C | `systemctl stop shop-app shop-worker` → `sudo -u shop scripts/restore.sh postgres /var/backups/shop/shop-db-<Zeit>.dump` → Migration wie unter „Aktualisierung“ → `systemctl start shop-app shop-worker`. |
+| Bilder (Docker) | `scripts/restore.sh media-docker backups-container/nexora-full-<Zeit>/nexora-files-<Zeit>.tar.gz` spielt die Bilder der Medienbibliothek in das Volume `media` ein. Vorhandene Bilder bleiben erhalten; der Shop darf weiterlaufen. |
 
 Bei PostgreSQL (B, C) **leert das Skript die Datenbank vor dem Einspielen** (Schemata `public` und `drizzle`
 werden gelöscht und neu aus der Sicherung aufgebaut). Damit verschwinden auch Tabellen, Spalten und Typen,

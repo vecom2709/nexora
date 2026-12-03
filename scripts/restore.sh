@@ -2,7 +2,7 @@
 #
 # Wiederherstellung einer Sicherung aus scripts/backup.sh. UEBERSCHREIBT den aktuellen Datenbestand.
 #
-#   scripts/restore.sh <postgres|docker|pglite|pglite-dump> <Sicherungsdatei> [--yes] [--no-backup]
+#   scripts/restore.sh <postgres|docker|pglite|pglite-dump|media-docker> <Sicherungsdatei> [--yes] [--no-backup]
 #
 #   postgres  spielt eine .dump-Datei in die Datenbank aus DATABASE_URL (Umgebung oder .env) ein.
 #             Shop und Worker vorher stoppen (systemctl stop shop-app shop-worker).
@@ -15,6 +15,10 @@
 #             also .data/pg). Der bisherige Stand wird nach <Ziel>.vor-wiederherstellung-<Zeit> verschoben.
 #             Fuer einen Wiederherstellungstest ein anderes Ziel waehlen (PGLITE_DIR=/tmp/test/.data); dann darf
 #             der Shop weiterlaufen.
+#   media-docker spielt die Bilder der Medienbibliothek aus einer Dateisicherung (nexora-files-*.tar.gz, auch im
+#             Ordner einer Vollsicherung nexora-full-*) in das Volume "media" des Compose-Dienstes "app" ein.
+#             Vorhandene Bilder bleiben erhalten, gleichnamige werden ersetzt (die Namen sind zufaellig und eindeutig).
+#             Der Shop darf dabei weiterlaufen.
 #
 #   --yes        keine Rueckfrage (fuer Uebungen und Automatisierung)
 #   --no-backup  postgres/docker: keine Sicherung des aktuellen Standes vor dem Leeren der Datenbank
@@ -53,7 +57,7 @@ PRE_BACKUP="yes"
 
 case "$MODE" in
   -h | --help | help | '')
-    sed -n '2,34p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'
+    sed -n '2,37p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'
     [ -n "$MODE" ] && exit 0
     exit 1
     ;;
@@ -69,7 +73,7 @@ if [ "$#" -gt 2 ]; then
   done
 fi
 
-[ -n "$FILE" ] || die "Sicherungsdatei fehlt. Aufruf: scripts/restore.sh <postgres|docker|pglite|pglite-dump> <Datei> [--yes] [--no-backup]"
+[ -n "$FILE" ] || die "Sicherungsdatei fehlt. Aufruf: scripts/restore.sh <postgres|docker|pglite|pglite-dump|media-docker> <Datei> [--yes] [--no-backup]"
 [ -f "$FILE" ] || die "Datei nicht gefunden: $FILE"
 [ -s "$FILE" ] || die "Die Datei ist leer: $FILE"
 # Absoluter Pfad, bevor das Verzeichnis gewechselt wird.
@@ -345,7 +349,19 @@ case "$MODE" in
     tar_local -xzf "$FILE" -C "$TARGET_DIR"
     info "Wiederhergestellt nach $TARGET_DIR. Start mit DATABASE_URL=pglite:$TARGET_DIR (Standardziel: ohne DATABASE_URL)."
     ;;
+  media-docker)
+    verify_checksum
+    tar_local -tzf "$FILE" >/dev/null || die "Das Archiv ist nicht lesbar."
+    # grep -c liest die ganze Liste (grep -q braeche ab; tar endete dann unter "pipefail" mit SIGPIPE).
+    COUNT="$(tar_local -tzf "$FILE" 2>/dev/null | grep -Ec '^media/[a-f0-9]{32}[.]webp$' || true)"
+    [ "${COUNT:-0}" -gt 0 ] || die "Das Archiv enthaelt keine Bilder der Medienbibliothek (Ordner media/)."
+    docker compose ps --services --status running 2>/dev/null | grep -qx app || die "Der Compose-Dienst app laeuft nicht (docker compose up -d)."
+    confirm "$COUNT Bild(er) der Medienbibliothek im Volume media"
+    # Nur Eintraege unter media/ entpacken; als Benutzer node, dem das Volume gehoert.
+    docker compose exec -T -u node app tar -xzf - -C /app media <"$FILE"
+    info "Wiederhergestellt: $COUNT Bild(er) in /app/media (Volume media)."
+    ;;
   *)
-    die "Unbekannte Art: $MODE (erlaubt: postgres, docker, pglite, pglite-dump)"
+    die "Unbekannte Art: $MODE (erlaubt: postgres, docker, pglite, pglite-dump, media-docker)"
     ;;
 esac

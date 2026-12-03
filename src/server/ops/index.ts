@@ -115,11 +115,14 @@ registerRecurringTask("ops.heartbeat", async () => {
   await recordHeartbeat("scheduler");
 });
 
-/** Taegliche Datenbanksicherung ab 03:00 Uhr (Rom), einmal je Kalendertag dank dedupeKey. */
+/**
+ * Taegliche Vollsicherung ab 03:00 Uhr (Rom), einmal je Kalendertag dank dedupeKey: Datenbank plus
+ * Medienbibliothek (eigene Bilder) bzw. Dateiablage, soweit vorhanden - ohne Bilder entspricht sie der Datenbanksicherung.
+ */
 registerRecurringTask("ops.daily_backup", async (now) => {
   const { date, hour } = romeDateAndHour(now);
   if (hour < DAILY_BACKUP_HOUR) return;
-  await enqueueJob("backup.run", { kind: "database", triggeredBy: null }, { dedupeKey: `backup.run:daily:${date}`, maxAttempts: 1 });
+  await enqueueJob("backup.run", { kind: "full", triggeredBy: null }, { dedupeKey: `backup.run:daily:${date}`, maxAttempts: 1 });
 });
 
 const _contract: OpsModule = { captureError, listErrors, runBackup, systemStatus };

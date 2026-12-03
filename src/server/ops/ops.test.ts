@@ -189,9 +189,9 @@ describe("Datensicherung", () => {
 
   it("Dateisicherung ohne Dateiablage: ehrlich fehlgeschlagen, protokolliert", async () => {
     const dir = tempDir();
-    const result = await runBackupWith("files", null, { dir, filesDir: path.join(dir, "gibt-es-nicht") });
+    const result = await runBackupWith("files", null, { dir, filesDir: path.join(dir, "gibt-es-nicht"), mediaDir: path.join(dir, "auch-nicht") });
     expect(result.status).toBe("failed");
-    expect(result.error).toMatch(/Keine Dateiablage/);
+    expect(result.error).toMatch(/Weder Dateiablage noch Medienbibliothek/);
     const [run] = await db.select().from(backupRuns);
     expect(run?.status).toBe("failed");
     const errors = await db.select().from(errorEvents);
@@ -203,13 +203,27 @@ describe("Datensicherung", () => {
     const files = path.join(tempDir(), "storage");
     await import("node:fs/promises").then((fs) => fs.mkdir(files, { recursive: true }));
     writeFileSync(path.join(files, "beleg.txt"), "Inhalt");
-    const result = await runBackupWith("full", null, { dir, filesDir: files, now: new Date("2026-12-02T10:00:00Z") });
+    const result = await runBackupWith("full", null, { dir, filesDir: files, mediaDir: path.join(dir, "keine-medien"), now: new Date("2026-12-02T10:00:00Z") });
     expect(result.status, result.error ?? "").toBe("succeeded");
     expect(path.basename(result.path!)).toBe("nexora-full-20261202-110000");
     expect(existsSync(path.join(result.path!, "nexora-pglite-20261202-110000.tar.gz"))).toBe(true);
     expect(existsSync(path.join(result.path!, "nexora-files-20261202-110000.tar.gz"))).toBe(true);
     const list = await listBackupRuns();
     expect(list.items[0]?.fileName).toBe("nexora-full-20261202-110000");
+  });
+
+  it("Dateisicherung enthaelt die Bilder der Medienbibliothek", async () => {
+    const dir = tempDir();
+    const media = path.join(tempDir(), "media");
+    await import("node:fs/promises").then((fs) => fs.mkdir(media, { recursive: true }));
+    const image = "0123456789abcdef0123456789abcdef.webp";
+    writeFileSync(path.join(media, image), "RIFF");
+    const result = await runBackupWith("files", null, { dir, filesDir: path.join(dir, "keine-ablage"), mediaDir: media, now: new Date("2026-12-02T10:00:00Z") });
+    expect(result.status, result.error ?? "").toBe("succeeded");
+    expect(path.basename(result.path!)).toBe("nexora-files-20261202-110000.tar.gz");
+    const { execFileSync } = await import("node:child_process");
+    const listing = execFileSync("tar", ["-tzf", path.basename(result.path!)], { cwd: dir, encoding: "utf8" });
+    expect(listing.split(/\r?\n/)).toContain(`media/${image}`);
   });
 
   it("rotiert nur eigene Sicherungen und behaelt je Art die neuesten", async () => {
@@ -252,6 +266,8 @@ describe("Jobs und wiederkehrende Aufgaben", () => {
     const queued = await db.select().from(jobs);
     expect(queued).toHaveLength(1);
     expect(queued[0]).toMatchObject({ type: "backup.run", dedupeKey: "backup.run:daily:2026-12-02" });
+    // Vollsicherung: Datenbank plus Medienbibliothek.
+    expect(queued[0]?.payload).toMatchObject({ kind: "full" });
   });
 
   it("Herzschlag von Worker und Einplanung", async () => {

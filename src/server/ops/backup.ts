@@ -9,6 +9,7 @@ import { and, count, desc, eq, lt, sql } from "drizzle-orm";
 import { getDb, type Db } from "@/db";
 import { backupRuns } from "@/db/schema";
 import { DomainError, type OpsModule, type Paginated } from "@/server/contracts";
+import { mediaDir } from "@/server/media";
 import { describeErrorSafely, maskSecrets } from "@/server/shared/sanitize";
 import { captureException } from "./errors";
 
@@ -46,6 +47,8 @@ export type BackupOptions = {
   dir?: string;
   /** Dateiablage fuer kind files/full; Standard NEXORA_FILES_DIR bzw. <Projekt>/storage. */
   filesDir?: string;
+  /** Medienbibliothek (eigene Bilder) fuer kind files/full; Standard MEDIA_DIR bzw. <Projekt>/media. */
+  mediaDir?: string;
   now?: Date;
   keepDays?: number;
   keepMin?: number;
@@ -217,13 +220,28 @@ async function dumpDatabase(db: Db, dir: string, stamp: string): Promise<string>
   }
 }
 
-async function archiveFiles(source: string, dir: string, stamp: string): Promise<string | null> {
-  if (!existsSync(source) || !(await stat(source)).isDirectory()) return null;
+/** Vorhandene Quellordner der Dateisicherung: Dateiablage (NEXORA_FILES_DIR) und Medienbibliothek (MEDIA_DIR). */
+async function existingDirectories(sources: readonly string[]): Promise<string[]> {
+  const found: string[] = [];
+  for (const source of new Set(sources.map((entry) => path.resolve(entry)))) {
+    if (existsSync(source) && (await stat(source)).isDirectory()) found.push(source);
+  }
+  return found;
+}
+
+/**
+ * Packt die vorhandenen Quellordner in ein Archiv; jeder Ordner erscheint darin unter seinem Namen
+ * (z. B. "media/<bild>.webp", "storage/..."). Ohne vorhandenen Ordner: null.
+ */
+async function archiveFiles(sources: readonly string[], dir: string, stamp: string): Promise<string | null> {
+  const folders = await existingDirectories(sources);
+  if (folders.length === 0) return null;
   const name = `nexora-files-${stamp}.tar.gz`;
   const target = path.join(dir, name);
+  // Relativer Archivname im Zielordner: GNU tar hielte "C:\..." sonst fuer einen entfernten Rechner.
+  const args = ["-czf", `${name}.partial`, ...folders.flatMap((folder) => ["-C", path.dirname(folder), path.basename(folder)])];
   try {
-    // Relativer Archivname im Zielordner: GNU tar hielte "C:\..." sonst fuer einen entfernten Rechner.
-    await runProgram("tar", ["-czf", `${name}.partial`, "-C", path.dirname(source), path.basename(source)], {
+    await runProgram("tar", args, {
       cwd: dir,
       timeoutMs: PG_DUMP_TIMEOUT_MS,
       missingHint: "Das Programm tar wurde nicht gefunden.",
@@ -277,15 +295,15 @@ export async function rotateBackups(dir: string, keepDays: number, keepMin: numb
   return removed;
 }
 
-async function performBackup(db: Db, kind: BackupKind, dir: string, filesDir: string, stamp: string): Promise<string> {
+async function performBackup(db: Db, kind: BackupKind, dir: string, fileSources: readonly string[], stamp: string): Promise<string> {
   if (kind === "database") {
     const file = await dumpDatabase(db, dir, stamp);
     await writeChecksum(file);
     return file;
   }
   if (kind === "files") {
-    const file = await archiveFiles(filesDir, dir, stamp);
-    if (!file) throw new Error(`Keine Dateiablage vorhanden (${filesDir}). Der Shop speichert seine Daten in der Datenbank; gesichert wird dann mit "Datenbank".`);
+    const file = await archiveFiles(fileSources, dir, stamp);
+    if (!file) throw new Error(`Weder Dateiablage noch Medienbibliothek vorhanden (${fileSources.join(", ")}). Gesichert wird dann mit "Datenbank".`);
     await writeChecksum(file);
     return file;
   }
@@ -293,7 +311,7 @@ async function performBackup(db: Db, kind: BackupKind, dir: string, filesDir: st
   await mkdir(folder, { recursive: true, mode: 0o700 });
   try {
     await writeChecksum(await dumpDatabase(db, folder, stamp));
-    const files = await archiveFiles(filesDir, folder, stamp);
+    const files = await archiveFiles(fileSources, folder, stamp);
     if (files) await writeChecksum(files);
     return folder;
   } catch (error) {
@@ -331,7 +349,7 @@ export async function runBackupWith(kind: BackupKind, actorId: string | null = n
 
   try {
     await mkdir(dir, { recursive: true, mode: 0o700 });
-    const target = await performBackup(db, kind, dir, filesDir, backupStamp(now));
+    const target = await performBackup(db, kind, dir, [filesDir, opts.mediaDir ?? mediaDir()], backupStamp(now));
     const sizeBytes = await pathSize(target);
     await db.update(backupRuns).set({ status: "succeeded", path: target, sizeBytes, finishedAt: new Date(), error: null }).where(eq(backupRuns.id, runId));
     try {

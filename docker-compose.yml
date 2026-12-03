@@ -125,6 +125,8 @@ services:
     # Auf den Host kopieren: docker compose cp worker:/app/backups ./backups-container
     volumes:
       - backups:/app/backups
+      # Nur lesend: die taegliche Vollsicherung nimmt die Bilder der Medienbibliothek mit.
+      - media:/app/media:ro
     # Der Worker hat keinen HTTP-Port; der Healthcheck des Images gilt nur fuer den Shop.
     healthcheck:
       disable: true
